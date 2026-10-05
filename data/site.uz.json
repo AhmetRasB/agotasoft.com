@@ -137,9 +137,9 @@
       "description": "Ishlab chiqarishdan moliyagacha, ombordan xarid qilishgacha barcha biznes jarayonlarini bitta platformada boshqaring.",
       "icon": "/images/v1/icon1.png",
       "link": "/erp",
-      "category": "sofax-solution-erp",
+      "category": "agota-solution-erp",
       "fa_icon": "fas fa-cogs",
-      "page_class": "sofax-solution-erp",
+      "page_class": "agota-solution-erp",
       "long_description": "Ishlab chiqarishdan moliyagacha, ombordan xarid qilishgacha barcha biznes jarayonlarini bitta platformada boshqaring. Integratsiyalashgan ERP yechimimiz bilan operatsion samaradorlikni oshiring.",
       "bullets": [
         "Ombor va zaxira boshqaruvi",
@@ -156,9 +156,9 @@
       "description": "Mijozlar bilan munosabatlarni mustahkamlang, sotuv imkoniyatlarini kuzating va marketing avtomatlashtirish bilan o'sing.",
       "icon": "/images/v1/icon2.png",
       "link": "/crm",
-      "category": "sofax-solution-crm",
+      "category": "agota-solution-crm",
       "fa_icon": "fas fa-handshake",
-      "page_class": "sofax-solution-crm",
+      "page_class": "agota-solution-crm",
       "long_description": "Mijozlar bilan munosabatlarni mustahkamlang, sotuv jarayonlarini optimallashtiring va marketing avtomatlashtirish bilan o'sishni tezlashtiring. 360° mijoz ko'rinishi bilan sotuvlaringizni oshiring.",
       "bullets": [
         "Mijozlar ma'lumotlar bazasi",
@@ -175,9 +175,9 @@
       "description": "TRY, USD va EUR'ni bir vaqtda yurituvchi, shtrix-kod bilan sotuv qiladigan buxgalteriya dasturi; iOS ilovasi va veb-panel.",
       "icon": "/images/v1/icon3.png",
       "link": "/pre-accounting",
-      "category": "sofax-solution-accounting",
+      "category": "agota-solution-accounting",
       "fa_icon": "fas fa-calculator",
-      "page_class": "sofax-solution-accounting",
+      "page_class": "agota-solution-accounting",
       "long_description": "Sotuv, kontragentlar, ombor va kassani bir joyda boshqaradigan buxgalteriya dasturi. TRY, USD va EUR balanslari alohida yuritiladi; iPhone ilovasi va veb-panel bir xil ma'lumot bilan ishlaydi.",
       "bullets": [
         "TRY, USD va EUR ko'p valyuta",
@@ -194,9 +194,9 @@
       "description": "Korporativ ta'lim va rivojlanish platformangiz bilan xodimlar samaradorligini oshiring, onlayn treninglar tashkil qiling.",
       "icon": "/images/v1/icon1.png",
       "link": "/lms",
-      "category": "sofax-solution-lms",
+      "category": "agota-solution-lms",
       "fa_icon": "fas fa-graduation-cap",
-      "page_class": "sofax-solution-lms",
+      "page_class": "agota-solution-lms",
       "long_description": "Kurs boshqaruvi, onlayn imtihon tizimi, samaradorlik hisoboti va sertifikat boshqaruvi bilan xodimlaringiz rivojlanishini qo'llab-quvvatlang.",
       "bullets": [
         "Onlayn kurs boshqaruvi",
@@ -213,9 +213,9 @@
       "description": "Trendyol va Hepsiburada sotuvchilari uchun komissiya, yetkazib berish, ushlab qolinadigan soliq, QQS va reklama ayirilgan haqiqiy sof foydani buyurtma, mahsulot va do'kon bo'yicha ko'rsatuvchi tahlil platformasi.",
       "icon": "/images/v1/icon1.png",
       "link": "/karlilik",
-      "category": "sofax-solution-karlilik",
+      "category": "agota-solution-karlilik",
       "fa_icon": "fas fa-chart-pie",
-      "page_class": "sofax-solution-karlilik",
+      "page_class": "agota-solution-karlilik",
       "long_description": "Marketpleys panellari tushumni ko'rsatadi, foydani emas. Kârlılık.NET do'koningizni API kaliti orqali ulaydi, buyurtmalarni har 15 daqiqada yuklaydi va har bir buyurtmaning sof foydasini hisoblaydi; to'lov hisob-kitobi yakunlangach, haqiqiy ushlanmalar asosida yakuniy foydani ko'rsatadi. 14 kun bepul: karlilik.net",
       "bullets": [
         "Trendyol va Hepsiburada do'konlarini ulash",
@@ -232,9 +232,9 @@
       "description": "Kafe va restoranlar uchun QR menyu, stoldan buyurtma, oshxona ekrani va hisob tizimi.",
       "icon": "/images/v1/icon1.png",
       "link": "/adisyon-qr",
-      "category": "sofax-solution-adisyon-qr",
+      "category": "agota-solution-adisyon-qr",
       "fa_icon": "fas fa-qrcode",
-      "page_class": "sofax-solution-adisyon-qr",
+      "page_class": "agota-solution-adisyon-qr",
       "long_description": "Stoldagi QR'dan kassagacha butun jarayon bitta tizimda: ilova yuklab olmasdan menyu, buyurtma va to'lov; ofitsiant tasdig'i, oshxona ekrani, chek printeri va hisob. qrmenu.agotasoft.com",
       "bullets": [
         "QR orqali ilova yuklab olmasdan menyu, buyurtma va to'lov",
@@ -251,9 +251,9 @@
       "description": "Professional korporativ veb-sayt dizayni va ishlab chiqish. Moslashuvchan, SEO'ga mos, boshqaruv paneli bilan yechimlar.",
       "icon": "/images/v1/icon3.png",
       "link": "/kurumsal-website",
-      "category": "sofax-solution-website",
+      "category": "agota-solution-website",
       "fa_icon": "fas fa-globe",
-      "page_class": "sofax-solution-website",
+      "page_class": "agota-solution-website",
       "long_description": "Professional korporativ veb-sayt dizayni va ishlab chiqish. Zamonaviy, moslashuvchan va SEO'ga mos veb-yechimlar.",
       "bullets": [
         "Moslashuvchan dizayn",
@@ -270,9 +270,9 @@
       "description": "Ombor va do'konlaringizda inventarizatsiya, kirim-chiqim va zaxira kuzatuvini mobil shtrix-kod skanerlari bilan tezlashtiring.",
       "icon": "/images/v1/icon2.png",
       "link": "/mobil-barkod",
-      "category": "sofax-solution-barkod",
+      "category": "agota-solution-barkod",
       "fa_icon": "fas fa-barcode",
-      "page_class": "sofax-solution-barkod",
+      "page_class": "agota-solution-barkod",
       "long_description": "Mobil qurilma yoki qo'lda ushlanadigan terminal bilan shtrix-kodni skanerlab, inventarizatsiya, ombor transferi va mahsulot harakatlarini real vaqtda AgotaSoft ERP'ga kiriting.",
       "bullets": [
         "Mobil shtrix-kod skanerlash",
@@ -289,9 +289,9 @@
       "description": "WhatsApp yoki Telegram orqali yozing, AI koching xarajatlaringiz, byudjetingiz va investitsiyalaringizni boshqarsin.",
       "icon": "/images/v1/icon1.png",
       "link": "https://ceptenevar.com",
-      "category": "sofax-solution-ceptenevar",
+      "category": "agota-solution-ceptenevar",
       "fa_icon": "fas fa-comments-dollar",
-      "page_class": "sofax-solution-ceptenevar",
+      "page_class": "agota-solution-ceptenevar",
       "long_description": "AgotaSoft'ning shaxsiy foydalanuvchilar uchun AI asosidagi shaxsiy moliya yordamchisi. WhatsApp yoki Telegram orqali xabar yozib, xarajatlarni kuzating, byudjetni tahlil qiling va tejash bo'yicha tavsiyalar oling.",
       "bullets": [
         "WhatsApp / Telegram integratsiyasi",
@@ -308,9 +308,9 @@
       "description": "WhatsApp, Telegram, Slack yoki Teams orqali jamoangiz vazifalarini AI bilan yarating, tayinlang va kuzating.",
       "icon": "/images/v1/icon3.png",
       "link": "https://gorevimne.com",
-      "category": "sofax-solution-gorevimne",
+      "category": "agota-solution-gorevimne",
       "fa_icon": "fas fa-tasks",
-      "page_class": "sofax-solution-gorevimne",
+      "page_class": "agota-solution-gorevimne",
       "long_description": "AgotaSoft'ning AI asosidagi ko'p kanalli vazifa boshqaruvi mahsuloti. Xabar almashish platformalaridan vazifa yaratish, avtomatik tayinlash, aqlli eskalatsiya va har kuni ertalab jamoangizga qo'ng'iroq qiladigan AI Daily funksiyasi bilan jamoa samaradorligini oshiring.",
       "bullets": [
         "Ko'p kanalli vazifa boshqaruvi",
@@ -330,7 +330,7 @@
         "title": "Boshlang'ich paket",
         "subtitle": "Kichik bizneslar uchun ideal",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Asosiy ERP modullari",
           "CRM mijozlar boshqaruvi",
@@ -348,7 +348,7 @@
         "title": "Professional paket",
         "subtitle": "O'sib borayotgan bizneslar uchun",
         "icon": "fas fa-rocket",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Barcha ERP modullari",
@@ -367,7 +367,7 @@
         "title": "Korporativ paket",
         "subtitle": "Yirik kompaniyalar uchun",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Barcha modullar, moslashtiriladigan",
           "AI asosidagi tahlil",
@@ -388,7 +388,7 @@
         "title": "Asosiy ERP",
         "subtitle": "Kichik bizneslar uchun",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Ombor boshqaruvi",
           "Asosiy moliya",
@@ -405,7 +405,7 @@
         "title": "Professional ERP",
         "subtitle": "O'sib borayotgan bizneslar uchun",
         "icon": "fas fa-industry",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Barcha ERP modullari",
@@ -422,7 +422,7 @@
         "title": "Korporativ ERP",
         "subtitle": "Yirik kompaniyalar uchun",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Moslashtiriladigan modullar",
           "API integratsiyalari",
@@ -441,7 +441,7 @@
         "title": "Asosiy CRM",
         "subtitle": "Kichik sotuv jamoalari uchun",
         "icon": "fas fa-user-friends",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Mijozlar boshqaruvi",
           "Sotuvni kuzatish",
@@ -458,7 +458,7 @@
         "title": "Professional CRM",
         "subtitle": "O'sib borayotgan sotuv jamoalari uchun",
         "icon": "fas fa-chart-line",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Kengaytirilgan CRM imkoniyatlari",
@@ -475,7 +475,7 @@
         "title": "Korporativ CRM",
         "subtitle": "Yirik sotuv tashkilotlari uchun",
         "icon": "fas fa-trophy",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "AI asosidagi tahlil",
           "Maxsus integratsiyalar",
@@ -494,7 +494,7 @@
         "title": "Asosiy buxgalteriya",
         "subtitle": "Kichik bizneslar uchun",
         "icon": "fas fa-calculator",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "TRY, USD va EUR ko'p valyuta",
           "Asosiy joriy hisob",
@@ -511,7 +511,7 @@
         "title": "Professional buxgalteriya",
         "subtitle": "O'sib borayotgan bizneslar uchun",
         "icon": "fas fa-file-invoice-dollar",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Kengaytirilgan joriy hisob",
@@ -528,7 +528,7 @@
         "title": "Korporativ buxgalteriya",
         "subtitle": "Yirik kompaniyalar uchun",
         "icon": "fas fa-building",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Ko'p kompaniya qo'llab-quvvatlash",
           "API integratsiyalari",
@@ -547,7 +547,7 @@
         "title": "Asosiy LMS",
         "subtitle": "Kichik ta'lim muassasalari uchun",
         "icon": "fas fa-book",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Onlayn kurs boshqaruvi",
           "Asosiy imtihon tizimi",
@@ -564,7 +564,7 @@
         "title": "Professional LMS",
         "subtitle": "O'sib borayotgan ta'lim muassasalari uchun",
         "icon": "fas fa-graduation-cap",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Kengaytirilgan imtihon tizimi",
@@ -581,7 +581,7 @@
         "title": "Korporativ LMS",
         "subtitle": "Yirik ta'lim tashkilotlari uchun",
         "icon": "fas fa-university",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Moslashtiriladigan platforma",
           "API integratsiyalari",
@@ -628,7 +628,7 @@
       "name": "Ahmet Rasim Beyhan",
       "title": "Asoschi va CEO",
       "image": "/images/team/founder-ceo.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "0",
       "bio": "AgotaSoft asoschisi sifatida murakkab biznes muammolarini hal qiluvchi ERP tizimlarini yaratishga e'tibor qaratganman. Hozirda Teklas kompaniyasida Junior Software Developer lavozimida ham ishlayman va tashkilotlar hamda foydalanuvchilar uchun real qiymat yaratadigan miqyoslanuvchi texnologiyalarni doimiy o'rganish orqali yaratishga intilaman.",
       "experience": "",
@@ -646,7 +646,7 @@
       "name": "Mehmet Altekin",
       "title": "Hammuassis",
       "image": "/images/team/mehmet-altekin.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "1",
       "bio": "AgotaSoft hammuassisi. Hozirda Marmara universitetida nemis tilida Biznes boshqaruvi (Moliya) yo'nalishida tahsil olmoqda, moliya, xulq-atvor moliyasi, kapital bozorlari va investitsiya strategiyalariga qiziqadi.",
       "experience": "",
@@ -722,8 +722,8 @@
       "date": "11 April 2024",
       "image": "/images/blog/blogthumb2.png",
       "description": "Businesses better understand their customer base by segmenting them based on various criteria such as demographics, purchasing behavior, and preferences.",
-      "slug": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-",
-      "id": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-"
+      "slug": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-",
+      "id": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-"
     },
     {
       "title": "The importance of logo design in branding strategies development with logo design.",
@@ -2754,7 +2754,7 @@
     "/multi-page/home-one": {
       "path": "/multi-page/home-one",
       "label": "Multi-page home (tema)",
-      "title": "Sofax Multi-page Home",
+      "title": "AgotaSoft Multi-page Home",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2777,7 +2777,7 @@
     "/one-page/home-one": {
       "path": "/one-page/home-one",
       "label": "One-page 1 (tema)",
-      "title": "Sofax One-page 1",
+      "title": "AgotaSoft One-page 1",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2800,7 +2800,7 @@
     "/one-page/home-two": {
       "path": "/one-page/home-two",
       "label": "One-page 2 (tema)",
-      "title": "Sofax One-page 2",
+      "title": "AgotaSoft One-page 2",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2823,7 +2823,7 @@
     "/one-page/home-three": {
       "path": "/one-page/home-three",
       "label": "One-page 3 (tema)",
-      "title": "Sofax One-page 3",
+      "title": "AgotaSoft One-page 3",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2846,7 +2846,7 @@
     "/one-page/home-four": {
       "path": "/one-page/home-four",
       "label": "One-page 4 (tema)",
-      "title": "Sofax One-page 4",
+      "title": "AgotaSoft One-page 4",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2869,7 +2869,7 @@
     "/one-page/home-five": {
       "path": "/one-page/home-five",
       "label": "One-page 5 (tema)",
-      "title": "Sofax One-page 5",
+      "title": "AgotaSoft One-page 5",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2892,7 +2892,7 @@
     "/one-page/home-six": {
       "path": "/one-page/home-six",
       "label": "One-page 6 (tema)",
-      "title": "Sofax One-page 6",
+      "title": "AgotaSoft One-page 6",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2915,7 +2915,7 @@
     "/one-page/home-seven": {
       "path": "/one-page/home-seven",
       "label": "One-page 7 (tema)",
-      "title": "Sofax One-page 7",
+      "title": "AgotaSoft One-page 7",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2938,7 +2938,7 @@
     "/one-page/home-eight": {
       "path": "/one-page/home-eight",
       "label": "One-page 8 (tema)",
-      "title": "Sofax One-page 8",
+      "title": "AgotaSoft One-page 8",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2961,7 +2961,7 @@
     "/one-page/home-nine": {
       "path": "/one-page/home-nine",
       "label": "One-page 9 (tema)",
-      "title": "Sofax One-page 9",
+      "title": "AgotaSoft One-page 9",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2984,7 +2984,7 @@
     "/one-page/home-ten": {
       "path": "/one-page/home-ten",
       "label": "One-page 10 (tema)",
-      "title": "Sofax One-page 10",
+      "title": "AgotaSoft One-page 10",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",

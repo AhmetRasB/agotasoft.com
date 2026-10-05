@@ -137,9 +137,9 @@
       "description": "Manage every business process from production to finance, inventory to procurement, on a single platform.",
       "icon": "/images/v1/icon1.png",
       "link": "/erp",
-      "category": "sofax-solution-erp",
+      "category": "agota-solution-erp",
       "fa_icon": "fas fa-cogs",
-      "page_class": "sofax-solution-erp",
+      "page_class": "agota-solution-erp",
       "long_description": "Manage every business process from production to finance, inventory to procurement, on a single platform. Boost your operational efficiency with our integrated ERP solution.",
       "bullets": [
         "Inventory & Warehouse Management",
@@ -156,9 +156,9 @@
       "description": "Strengthen customer relationships, track sales opportunities and grow with marketing automation.",
       "icon": "/images/v1/icon2.png",
       "link": "/crm",
-      "category": "sofax-solution-crm",
+      "category": "agota-solution-crm",
       "fa_icon": "fas fa-handshake",
-      "page_class": "sofax-solution-crm",
+      "page_class": "agota-solution-crm",
       "long_description": "Strengthen customer relationships, optimize your sales process and accelerate growth with marketing automation. Boost sales with a 360° customer view.",
       "bullets": [
         "Customer Database Management",
@@ -175,9 +175,9 @@
       "description": "Bookkeeping software that tracks TRY, USD and EUR side by side and sells by barcode; iOS app and web panel.",
       "icon": "/images/v1/icon3.png",
       "link": "/pre-accounting",
-      "category": "sofax-solution-accounting",
+      "category": "agota-solution-accounting",
       "fa_icon": "fas fa-calculator",
-      "page_class": "sofax-solution-accounting",
+      "page_class": "agota-solution-accounting",
       "long_description": "Bookkeeping software that manages sales, accounts, stock and cash in one place. TRY, USD and EUR balances are kept separately; the iPhone app and the web panel work on the same data.",
       "bullets": [
         "TRY, USD and EUR multi-currency",
@@ -194,9 +194,9 @@
       "description": "Boost employee performance and run online training with your corporate learning and development platform.",
       "icon": "/images/v1/icon1.png",
       "link": "/lms",
-      "category": "sofax-solution-lms",
+      "category": "agota-solution-lms",
       "fa_icon": "fas fa-graduation-cap",
-      "page_class": "sofax-solution-lms",
+      "page_class": "agota-solution-lms",
       "long_description": "Support your employees' development with course management, online exams, performance reporting and certificate management.",
       "bullets": [
         "Online Course Management",
@@ -213,9 +213,9 @@
       "description": "An analytics platform that shows Trendyol and Hepsiburada sellers their true net profit by order, product and store, after commission, shipping, withholding tax, VAT and ads.",
       "icon": "/images/v1/icon1.png",
       "link": "/karlilik",
-      "category": "sofax-solution-karlilik",
+      "category": "agota-solution-karlilik",
       "fa_icon": "fas fa-chart-pie",
-      "page_class": "sofax-solution-karlilik",
+      "page_class": "agota-solution-karlilik",
       "long_description": "Marketplace dashboards show revenue, not profit. Kârlılık.NET connects your store with an API key, pulls orders every 15 minutes and calculates the net profit of each one; once the payout is finalized, it shows your final profit with the actual deductions. 14 days free: karlilik.net",
       "bullets": [
         "Trendyol and Hepsiburada store connection",
@@ -232,9 +232,9 @@
       "description": "A QR menu, table ordering, kitchen display and billing system for cafés and restaurants.",
       "icon": "/images/v1/icon1.png",
       "link": "/adisyon-qr",
-      "category": "sofax-solution-adisyon-qr",
+      "category": "agota-solution-adisyon-qr",
       "fa_icon": "fas fa-qrcode",
-      "page_class": "sofax-solution-adisyon-qr",
+      "page_class": "agota-solution-adisyon-qr",
       "long_description": "The whole flow from the table QR to the till in one system: menu, ordering and payment with no app to download; waiter approval, kitchen display, receipt printer and billing. qrmenu.agotasoft.com",
       "bullets": [
         "Menu, ordering and payment via QR, no app download",
@@ -251,9 +251,9 @@
       "description": "Professional corporate website design and development. Responsive, SEO-friendly solutions with an admin panel.",
       "icon": "/images/v1/icon3.png",
       "link": "/kurumsal-website",
-      "category": "sofax-solution-website",
+      "category": "agota-solution-website",
       "fa_icon": "fas fa-globe",
-      "page_class": "sofax-solution-website",
+      "page_class": "agota-solution-website",
       "long_description": "Professional corporate website design and development. Modern, responsive and SEO-friendly web solutions.",
       "bullets": [
         "Responsive Design",
@@ -270,9 +270,9 @@
       "description": "Speed up stock counting, check-in/out and inventory tracking in your warehouses and stores with mobile barcode scanners.",
       "icon": "/images/v1/icon2.png",
       "link": "/mobil-barkod",
-      "category": "sofax-solution-barkod",
+      "category": "agota-solution-barkod",
       "fa_icon": "fas fa-barcode",
-      "page_class": "sofax-solution-barkod",
+      "page_class": "agota-solution-barkod",
       "long_description": "Scan barcodes with a mobile device or handheld terminal to record stock counts, warehouse transfers and product movements into AgotaSoft ERP in real time.",
       "bullets": [
         "Mobile Barcode Scanning",
@@ -289,9 +289,9 @@
       "description": "Message on WhatsApp or Telegram and let your AI coach manage your spending, budget and investments.",
       "icon": "/images/v1/icon1.png",
       "link": "https://ceptenevar.com",
-      "category": "sofax-solution-ceptenevar",
+      "category": "agota-solution-ceptenevar",
       "fa_icon": "fas fa-comments-dollar",
-      "page_class": "sofax-solution-ceptenevar",
+      "page_class": "agota-solution-ceptenevar",
       "long_description": "AgotaSoft's AI-powered personal finance assistant for individual users. Message on WhatsApp or Telegram to track spending, analyze your budget and get savings tips.",
       "bullets": [
         "WhatsApp / Telegram Integration",
@@ -308,9 +308,9 @@
       "description": "Create, assign and track your team's tasks with AI over WhatsApp, Telegram, Slack or Teams.",
       "icon": "/images/v1/icon3.png",
       "link": "https://gorevimne.com",
-      "category": "sofax-solution-gorevimne",
+      "category": "agota-solution-gorevimne",
       "fa_icon": "fas fa-tasks",
-      "page_class": "sofax-solution-gorevimne",
+      "page_class": "agota-solution-gorevimne",
       "long_description": "AgotaSoft's AI-powered omnichannel task management product. Create tasks from messaging platforms, auto-assign, escalate intelligently, and boost team productivity with the AI Daily feature that calls your team every morning.",
       "bullets": [
         "Omnichannel Task Management",
@@ -330,7 +330,7 @@
         "title": "Starter Package",
         "subtitle": "Ideal for small businesses",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Basic ERP modules",
           "CRM customer management",
@@ -348,7 +348,7 @@
         "title": "Professional Package",
         "subtitle": "For growing businesses",
         "icon": "fas fa-rocket",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "All ERP modules",
@@ -367,7 +367,7 @@
         "title": "Enterprise Package",
         "subtitle": "For large companies",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "All modules, customizable",
           "AI-powered analytics",
@@ -388,7 +388,7 @@
         "title": "Basic ERP",
         "subtitle": "For small businesses",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Inventory management",
           "Basic finance",
@@ -405,7 +405,7 @@
         "title": "Professional ERP",
         "subtitle": "For growing businesses",
         "icon": "fas fa-industry",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "All ERP modules",
@@ -422,7 +422,7 @@
         "title": "Enterprise ERP",
         "subtitle": "For large companies",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Customizable modules",
           "API integrations",
@@ -441,7 +441,7 @@
         "title": "Basic CRM",
         "subtitle": "For small sales teams",
         "icon": "fas fa-user-friends",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Customer management",
           "Sales tracking",
@@ -458,7 +458,7 @@
         "title": "Professional CRM",
         "subtitle": "For growing sales teams",
         "icon": "fas fa-chart-line",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Advanced CRM features",
@@ -475,7 +475,7 @@
         "title": "Enterprise CRM",
         "subtitle": "For large sales organizations",
         "icon": "fas fa-trophy",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "AI-powered analytics",
           "Custom integrations",
@@ -494,7 +494,7 @@
         "title": "Basic Bookkeeping",
         "subtitle": "For small businesses",
         "icon": "fas fa-calculator",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "TRY, USD and EUR multi-currency",
           "Basic current accounts",
@@ -511,7 +511,7 @@
         "title": "Professional Bookkeeping",
         "subtitle": "For growing businesses",
         "icon": "fas fa-file-invoice-dollar",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Advanced current accounts",
@@ -528,7 +528,7 @@
         "title": "Enterprise Bookkeeping",
         "subtitle": "For large companies",
         "icon": "fas fa-building",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Multi-company support",
           "API integrations",
@@ -547,7 +547,7 @@
         "title": "Basic LMS",
         "subtitle": "For small training institutions",
         "icon": "fas fa-book",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Online course management",
           "Basic exam system",
@@ -564,7 +564,7 @@
         "title": "Professional LMS",
         "subtitle": "For growing training institutions",
         "icon": "fas fa-graduation-cap",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Advanced exam system",
@@ -581,7 +581,7 @@
         "title": "Enterprise LMS",
         "subtitle": "For large training organizations",
         "icon": "fas fa-university",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Customizable platform",
           "API integrations",
@@ -628,7 +628,7 @@
       "name": "Ahmet Rasim Beyhan",
       "title": "Founder & CEO",
       "image": "/images/team/founder-ceo.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "0",
       "bio": "As the founder of AgotaSoft, I'm focused on building ERP systems that solve complex business challenges. I currently also work as a Junior Software Developer at Teklas, and I'm committed to continual learning and building scalable technology that creates real value for organizations and their users.",
       "experience": "",
@@ -646,7 +646,7 @@
       "name": "Mehmet Altekin",
       "title": "Co-Founder",
       "image": "/images/team/mehmet-altekin.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "1",
       "bio": "Co-founder of AgotaSoft. Currently studying Business Administration (Finance) in German at Marmara University, with a focus on finance, behavioral finance, capital markets and investment strategies.",
       "experience": "",
@@ -722,8 +722,8 @@
       "date": "11 April 2024",
       "image": "/images/blog/blogthumb2.png",
       "description": "Businesses better understand their customer base by segmenting them based on various criteria such as demographics, purchasing behavior, and preferences.",
-      "slug": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-",
-      "id": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-"
+      "slug": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-",
+      "id": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-"
     },
     {
       "title": "The importance of logo design in branding strategies development with logo design.",
@@ -2754,7 +2754,7 @@
     "/multi-page/home-one": {
       "path": "/multi-page/home-one",
       "label": "Multi-page home (tema)",
-      "title": "Sofax Multi-page Home",
+      "title": "AgotaSoft Multi-page Home",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2777,7 +2777,7 @@
     "/one-page/home-one": {
       "path": "/one-page/home-one",
       "label": "One-page 1 (tema)",
-      "title": "Sofax One-page 1",
+      "title": "AgotaSoft One-page 1",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2800,7 +2800,7 @@
     "/one-page/home-two": {
       "path": "/one-page/home-two",
       "label": "One-page 2 (tema)",
-      "title": "Sofax One-page 2",
+      "title": "AgotaSoft One-page 2",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2823,7 +2823,7 @@
     "/one-page/home-three": {
       "path": "/one-page/home-three",
       "label": "One-page 3 (tema)",
-      "title": "Sofax One-page 3",
+      "title": "AgotaSoft One-page 3",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2846,7 +2846,7 @@
     "/one-page/home-four": {
       "path": "/one-page/home-four",
       "label": "One-page 4 (tema)",
-      "title": "Sofax One-page 4",
+      "title": "AgotaSoft One-page 4",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2869,7 +2869,7 @@
     "/one-page/home-five": {
       "path": "/one-page/home-five",
       "label": "One-page 5 (tema)",
-      "title": "Sofax One-page 5",
+      "title": "AgotaSoft One-page 5",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2892,7 +2892,7 @@
     "/one-page/home-six": {
       "path": "/one-page/home-six",
       "label": "One-page 6 (tema)",
-      "title": "Sofax One-page 6",
+      "title": "AgotaSoft One-page 6",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2915,7 +2915,7 @@
     "/one-page/home-seven": {
       "path": "/one-page/home-seven",
       "label": "One-page 7 (tema)",
-      "title": "Sofax One-page 7",
+      "title": "AgotaSoft One-page 7",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2938,7 +2938,7 @@
     "/one-page/home-eight": {
       "path": "/one-page/home-eight",
       "label": "One-page 8 (tema)",
-      "title": "Sofax One-page 8",
+      "title": "AgotaSoft One-page 8",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2961,7 +2961,7 @@
     "/one-page/home-nine": {
       "path": "/one-page/home-nine",
       "label": "One-page 9 (tema)",
-      "title": "Sofax One-page 9",
+      "title": "AgotaSoft One-page 9",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2984,7 +2984,7 @@
     "/one-page/home-ten": {
       "path": "/one-page/home-ten",
       "label": "One-page 10 (tema)",
-      "title": "Sofax One-page 10",
+      "title": "AgotaSoft One-page 10",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",

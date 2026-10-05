@@ -137,9 +137,9 @@
       "description": "Öndürişden maliýä, ammardan satyn almalara çenli ähli biznes proseslerini bir platformada dolandyryň.",
       "icon": "/images/v1/icon1.png",
       "link": "/erp",
-      "category": "sofax-solution-erp",
+      "category": "agota-solution-erp",
       "fa_icon": "fas fa-cogs",
-      "page_class": "sofax-solution-erp",
+      "page_class": "agota-solution-erp",
       "long_description": "Öndürişden maliýä, ammardan satyn almalara çenli ähli biznes proseslerini bir platformada dolandyryň. Integrirlenen ERP çözgüdimiz bilen amaly netijeligiňizi ýokarlandyryň.",
       "bullets": [
         "Ammar we ätiýaçlyk dolandyryşy",
@@ -156,9 +156,9 @@
       "description": "Müşderi gatnaşyklaryny güýçlendiriň, satuw mümkinçiliklerini yzarlaň we marketing awtomatlaşdyrmasy bilen ösüň.",
       "icon": "/images/v1/icon2.png",
       "link": "/crm",
-      "category": "sofax-solution-crm",
+      "category": "agota-solution-crm",
       "fa_icon": "fas fa-handshake",
-      "page_class": "sofax-solution-crm",
+      "page_class": "agota-solution-crm",
       "long_description": "Müşderi gatnaşyklaryny güýçlendiriň, satuw prosesiňizi optimizirläň we marketing awtomatlaşdyrmasy bilen ösüşi çaltlandyryň.",
       "bullets": [
         "Müşderi maglumat bazasy",
@@ -175,9 +175,9 @@
       "description": "TRY, USD we EUR-y bir wagtda alyp barýan, ştrih-kod bilen satuw edýän buhgalteriýa programmasy; iOS programmasy we web paneli.",
       "icon": "/images/v1/icon3.png",
       "link": "/pre-accounting",
-      "category": "sofax-solution-accounting",
+      "category": "agota-solution-accounting",
       "fa_icon": "fas fa-calculator",
-      "page_class": "sofax-solution-accounting",
+      "page_class": "agota-solution-accounting",
       "long_description": "Satuwy, kontragentleri, ammary we kassany bir ýerde dolandyrýan buhgalteriýa programmasy. TRY, USD we EUR balanslary aýratyn saklanýar; iPhone programmasy we web paneli şol bir maglumat bilen işleýär.",
       "bullets": [
         "TRY, USD we EUR köp walýuta",
@@ -194,9 +194,9 @@
       "description": "Korporatiw bilim we ösüş platformaňyz bilen işgärleriň netijeligini ýokarlandyryň, onlaýn okuwlary geçiriň.",
       "icon": "/images/v1/icon1.png",
       "link": "/lms",
-      "category": "sofax-solution-lms",
+      "category": "agota-solution-lms",
       "fa_icon": "fas fa-graduation-cap",
-      "page_class": "sofax-solution-lms",
+      "page_class": "agota-solution-lms",
       "long_description": "Sapak dolandyryşy, onlaýn synag ulgamy, netijelilik hasabaty we sertifikat dolandyryşy bilen işgärleriňiziň ösüşini goldaň.",
       "bullets": [
         "Onlaýn sapak dolandyryşy",
@@ -213,9 +213,9 @@
       "description": "Trendyol we Hepsiburada satyjylary üçin komissiýa, eltip bermek, saklanýan salgyt, GBS we mahabat aýrylandan soňky hakyky arassa girdejini sargyt, önüm we dükan boýunça görkezýän seljeriş platformasy.",
       "icon": "/images/v1/icon1.png",
       "link": "/karlilik",
-      "category": "sofax-solution-karlilik",
+      "category": "agota-solution-karlilik",
       "fa_icon": "fas fa-chart-pie",
-      "page_class": "sofax-solution-karlilik",
+      "page_class": "agota-solution-karlilik",
       "long_description": "Marketpleýs panelleri dolanyşygy görkezýär, girdejini däl. Kârlılık.NET dükanyňyzy API açary bilen birikdirýär, sargytlary her 15 minutda çekýär we her sargydyň arassa girdejisini hasaplaýar; hasaplaşyk tassyklananda hakyky tutumlar bilen takyk girdejini görkezýär. 14 gün mugt: karlilik.net",
       "bullets": [
         "Trendyol we Hepsiburada dükanlaryny birikdirmek",
@@ -232,9 +232,9 @@
       "description": "Kafe we restoranlar üçin QR menýu, stoldan sargyt, aşhana ekrany we hasap ulgamy.",
       "icon": "/images/v1/icon1.png",
       "link": "/adisyon-qr",
-      "category": "sofax-solution-adisyon-qr",
+      "category": "agota-solution-adisyon-qr",
       "fa_icon": "fas fa-qrcode",
-      "page_class": "sofax-solution-adisyon-qr",
+      "page_class": "agota-solution-adisyon-qr",
       "long_description": "Stoldaky QR-dan kassa çenli ähli akym bir ulgamda: programma ýüklemezden menýu, sargyt we töleg; ofisiant tassyklamasy, aşhana ekrany, çek printeri we hasap. qrmenu.agotasoft.com",
       "bullets": [
         "QR arkaly programma ýüklemezden menýu, sargyt we töleg",
@@ -251,9 +251,9 @@
       "description": "Professional korporatiw web sahypa dizaýny we ösdürilmesi. Uýgunlaşykly, SEO-a laýyk, dolandyryş paneli bilen çözgütler.",
       "icon": "/images/v1/icon3.png",
       "link": "/kurumsal-website",
-      "category": "sofax-solution-website",
+      "category": "agota-solution-website",
       "fa_icon": "fas fa-globe",
-      "page_class": "sofax-solution-website",
+      "page_class": "agota-solution-website",
       "long_description": "Professional korporatiw web sahypa dizaýny we ösdürilmesi. Döwrebap, uýgunlaşykly we SEO-a laýyk web çözgütleri.",
       "bullets": [
         "Uýgunlaşykly dizaýn",
@@ -270,15 +270,15 @@
       "description": "Ammar we dükanlaryňyzda ätiýaçlyk sanawyny, giriş-çykyşy we ätiýaçlyk yzarlamasyny mobil ştrih-kod skanerleri bilen çaltlandyryň.",
       "icon": "/images/v1/icon2.png",
       "link": "/mobil-barkod",
-      "category": "sofax-solution-barkod",
+      "category": "agota-solution-barkod",
       "fa_icon": "fas fa-barcode",
-      "page_class": "sofax-solution-barkod",
+      "page_class": "agota-solution-barkod",
       "long_description": "Mobil enjam ýa-da el terminaly bilen ştrih-kody skanirläp, ätiýaçlyk sanawy, ammar geçirimi we haryt hereketlerini real wagtda AgotaSoft ERP ulgamyna giriziň.",
       "bullets": [
         "Mobil ştrih-kod skanirlemesi",
         "Real wagt ätiýaçlyk täzelenmesi",
         "Ammar geçirim dolandyryşy",
-        "Köpçülikleýin sanaw re jimi",
+        "Köpçülikleýin sanaw režimi",
         "ERP bilen doly integrasiýa"
       ],
       "slug": "mobile-barcode-system",
@@ -289,9 +289,9 @@
       "description": "WhatsApp ýa-da Telegram arkaly ýazyň, AI koçuňyz çykdajylaryňyzy, býudjetiňizi we maýa goýumlaryňyzy dolandyrsyn.",
       "icon": "/images/v1/icon1.png",
       "link": "https://ceptenevar.com",
-      "category": "sofax-solution-ceptenevar",
+      "category": "agota-solution-ceptenevar",
       "fa_icon": "fas fa-comments-dollar",
-      "page_class": "sofax-solution-ceptenevar",
+      "page_class": "agota-solution-ceptenevar",
       "long_description": "AgotaSoft-yň şahsy ulanyjylar üçin AI esasly şahsy maliýe kömekçisi. WhatsApp ýa-da Telegram arkaly habar ýazyp, çykdajylary yzarlaň, býudjeti seljeriň we tygşytlama maslahatlaryny alyň.",
       "bullets": [
         "WhatsApp / Telegram integrasiýasy",
@@ -308,9 +308,9 @@
       "description": "WhatsApp, Telegram, Slack ýa-da Teams arkaly toparyňyzyň wezipelerini AI bilen dörediň, belläň we yzarlaň.",
       "icon": "/images/v1/icon3.png",
       "link": "https://gorevimne.com",
-      "category": "sofax-solution-gorevimne",
+      "category": "agota-solution-gorevimne",
       "fa_icon": "fas fa-tasks",
-      "page_class": "sofax-solution-gorevimne",
+      "page_class": "agota-solution-gorevimne",
       "long_description": "AgotaSoft-yň AI esasly köp kanally wezipe dolandyryş önümi. Habarlaşma platformalaryndan wezipe döretmek, awtomatik bellemek, akylly ýokarlandyrma we her ertir toparyňyza jaň edýän AI Daily aýratynlygy bilen topar netijeligini ýokarlandyryň.",
       "bullets": [
         "Köp kanally wezipe dolandyryşy",
@@ -330,7 +330,7 @@
         "title": "Başlangyç paket",
         "subtitle": "Kiçi işewürlik üçin ideal",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Esasy ERP modullary",
           "CRM müşderi dolandyryşy",
@@ -348,7 +348,7 @@
         "title": "Professional paket",
         "subtitle": "Ösýän işewürlik üçin",
         "icon": "fas fa-rocket",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Ähli ERP modullary",
@@ -367,7 +367,7 @@
         "title": "Korporatiw paket",
         "subtitle": "Uly kompaniýalar üçin",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Ähli modullar, şahsylaşdyrylýan",
           "AI esasly seljerme",
@@ -388,7 +388,7 @@
         "title": "Esasy ERP",
         "subtitle": "Kiçi işewürlik üçin",
         "icon": "fas fa-seedling",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Ammar dolandyryşy",
           "Esasy maliýe",
@@ -405,7 +405,7 @@
         "title": "Professional ERP",
         "subtitle": "Ösýän işewürlik üçin",
         "icon": "fas fa-industry",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Ähli ERP modullary",
@@ -422,7 +422,7 @@
         "title": "Korporatiw ERP",
         "subtitle": "Uly kompaniýalar üçin",
         "icon": "fas fa-crown",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Şahsylaşdyrylýan modullar",
           "API integrasiýalary",
@@ -441,7 +441,7 @@
         "title": "Esasy CRM",
         "subtitle": "Kiçi satuw toparlary üçin",
         "icon": "fas fa-user-friends",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Müşderi dolandyryşy",
           "Satuw yzarlamasy",
@@ -458,7 +458,7 @@
         "title": "Professional CRM",
         "subtitle": "Ösýän satuw toparlary üçin",
         "icon": "fas fa-chart-line",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Giňeldilen CRM aýratynlyklary",
@@ -475,7 +475,7 @@
         "title": "Korporatiw CRM",
         "subtitle": "Uly satuw guramalary üçin",
         "icon": "fas fa-trophy",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "AI esasly seljerme",
           "Ýörite integrasiýalar",
@@ -494,7 +494,7 @@
         "title": "Esasy buhgalteriýa",
         "subtitle": "Kiçi işewürlik üçin",
         "icon": "fas fa-calculator",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "TRY, USD we EUR köp walýuta",
           "Esasy jari hasap",
@@ -511,7 +511,7 @@
         "title": "Professional buhgalteriýa",
         "subtitle": "Ösýän işewürlik üçin",
         "icon": "fas fa-file-invoice-dollar",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Giňeldilen jari hasap",
@@ -528,7 +528,7 @@
         "title": "Korporatiw buhgalteriýa",
         "subtitle": "Uly kompaniýalar üçin",
         "icon": "fas fa-building",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Köp kompaniýa goldawy",
           "API integrasiýalary",
@@ -547,7 +547,7 @@
         "title": "Esasy LMS",
         "subtitle": "Kiçi bilim edaralary üçin",
         "icon": "fas fa-book",
-        "className": "sofax-solution-starter",
+        "className": "agota-solution-starter",
         "features": [
           "Onlaýn sapak dolandyryşy",
           "Esasy synag ulgamy",
@@ -564,7 +564,7 @@
         "title": "Professional LMS",
         "subtitle": "Ösýän bilim edaralary üçin",
         "icon": "fas fa-graduation-cap",
-        "className": "sofax-solution-professional",
+        "className": "agota-solution-professional",
         "popular": true,
         "features": [
           "Giňeldilen synag ulgamy",
@@ -581,7 +581,7 @@
         "title": "Korporatiw LMS",
         "subtitle": "Uly bilim guramalary üçin",
         "icon": "fas fa-university",
-        "className": "sofax-solution-enterprise",
+        "className": "agota-solution-enterprise",
         "features": [
           "Şahsylaşdyrylýan platforma",
           "API integrasiýalary",
@@ -628,7 +628,7 @@
       "name": "Ahmet Rasim Beyhan",
       "title": "Esaslandyryjy we CEO",
       "image": "/images/team/founder-ceo.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "0",
       "bio": "AgotaSoft-yň esaslandyryjysy hökmünde çylşyrymly iş meselelerini çözýän ERP ulgamlaryny döretmäge ünsi jemleýärin. Häzirki wagtda Teklas kompaniýasynda Junior Software Developer hökmünde-de işleýärin we guramalar we ulanyjylar üçin hakyky baha döredýän giňeldilýän tehnologiýalary yzygiderli öwrenmek arkaly döretmäge çalyşýaryn.",
       "experience": "",
@@ -646,7 +646,7 @@
       "name": "Mehmet Altekin",
       "title": "Şärik esaslandyryjy",
       "image": "/images/team/mehmet-altekin.png",
-      "className": "sofax-team-member-aboutus",
+      "className": "agota-team-member-aboutus",
       "column": "1",
       "bio": "AgotaSoft-yň şärik esaslandyryjysy. Häzirki wagtda Marmara uniwersitetinde nemes dilinde Işewürlik dolandyryşy (Maliýe) ugrundan bilim alýar, maliýe, özüni alyp baryş maliýesi, maýa bazarlary we maýa goýum strategiýalaryna gyzyklanma bildirýär.",
       "experience": "",
@@ -722,8 +722,8 @@
       "date": "11 April 2024",
       "image": "/images/blog/blogthumb2.png",
       "description": "Businesses better understand their customer base by segmenting them based on various criteria such as demographics, purchasing behavior, and preferences.",
-      "slug": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-",
-      "id": "we-re-here-to-explain-how-data-analytics-with-sofax-can-help-to-grow-your-business-"
+      "slug": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-",
+      "id": "we-re-here-to-explain-how-data-analytics-with-agota-can-help-to-grow-your-business-"
     },
     {
       "title": "The importance of logo design in branding strategies development with logo design.",
@@ -753,7 +753,7 @@
     },
     {
       "question": "AI goldawyny öçürip bilerismi?",
-      "answer": "Hawa. AgotaSoft çözgütleri hem AI goldawy bilen, hem klassiki re jimde işleýär. AI maslahatlary, awtomatlaşdyrmalar we akylly hasabat düýbünden isleg boýunça — islseniz ulgamy doly el bilen ulanyp bilersiňiz.",
+      "answer": "Hawa. AgotaSoft çözgütleri hem AI goldawy bilen, hem klassiki režimde işleýär. AI maslahatlary, awtomatlaşdyrmalar we akylly hasabat düýbünden isleg boýunça — islseniz ulgamy doly el bilen ulanyp bilersiňiz.",
       "column": "1"
     },
     {
@@ -1090,7 +1090,7 @@
         {
           "icon": "fas fa-toggle-on",
           "title": "Islan wagtyňyz öçüriň",
-          "text": "AI düýbünden islege bagly — islseniz ulgamy klassiki, doly el bilen re jimde ulanyň."
+          "text": "AI düýbünden islege bagly — islseniz ulgamy klassiki, doly el bilen režimde ulanyň."
         }
       ]
     },
@@ -1165,7 +1165,7 @@
           "description": "iOS we Android goşundylary bilen CRM ulgamyňyza islendik ýerden giriň.",
           "bullets": [
             "Mobil goşundy",
-            "Oflaýn re jim",
+            "Oflaýn režim",
             "Push bildirişler",
             "Sinhronlaşdyrma"
           ]
@@ -2754,7 +2754,7 @@
     "/multi-page/home-one": {
       "path": "/multi-page/home-one",
       "label": "Multi-page home (tema)",
-      "title": "Sofax Multi-page Home",
+      "title": "AgotaSoft Multi-page Home",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2777,7 +2777,7 @@
     "/one-page/home-one": {
       "path": "/one-page/home-one",
       "label": "One-page 1 (tema)",
-      "title": "Sofax One-page 1",
+      "title": "AgotaSoft One-page 1",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2800,7 +2800,7 @@
     "/one-page/home-two": {
       "path": "/one-page/home-two",
       "label": "One-page 2 (tema)",
-      "title": "Sofax One-page 2",
+      "title": "AgotaSoft One-page 2",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2823,7 +2823,7 @@
     "/one-page/home-three": {
       "path": "/one-page/home-three",
       "label": "One-page 3 (tema)",
-      "title": "Sofax One-page 3",
+      "title": "AgotaSoft One-page 3",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2846,7 +2846,7 @@
     "/one-page/home-four": {
       "path": "/one-page/home-four",
       "label": "One-page 4 (tema)",
-      "title": "Sofax One-page 4",
+      "title": "AgotaSoft One-page 4",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2869,7 +2869,7 @@
     "/one-page/home-five": {
       "path": "/one-page/home-five",
       "label": "One-page 5 (tema)",
-      "title": "Sofax One-page 5",
+      "title": "AgotaSoft One-page 5",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2892,7 +2892,7 @@
     "/one-page/home-six": {
       "path": "/one-page/home-six",
       "label": "One-page 6 (tema)",
-      "title": "Sofax One-page 6",
+      "title": "AgotaSoft One-page 6",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2915,7 +2915,7 @@
     "/one-page/home-seven": {
       "path": "/one-page/home-seven",
       "label": "One-page 7 (tema)",
-      "title": "Sofax One-page 7",
+      "title": "AgotaSoft One-page 7",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2938,7 +2938,7 @@
     "/one-page/home-eight": {
       "path": "/one-page/home-eight",
       "label": "One-page 8 (tema)",
-      "title": "Sofax One-page 8",
+      "title": "AgotaSoft One-page 8",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2961,7 +2961,7 @@
     "/one-page/home-nine": {
       "path": "/one-page/home-nine",
       "label": "One-page 9 (tema)",
-      "title": "Sofax One-page 9",
+      "title": "AgotaSoft One-page 9",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
@@ -2984,7 +2984,7 @@
     "/one-page/home-ten": {
       "path": "/one-page/home-ten",
       "label": "One-page 10 (tema)",
-      "title": "Sofax One-page 10",
+      "title": "AgotaSoft One-page 10",
       "description": "",
       "keywords": "",
       "author": "AgotaSoft",
