@@ -18,7 +18,6 @@ const PATHS = [
 	{ path: "/mobil-barkod", changefreq: "monthly", priority: "0.7" },
 	{ path: "/kurumsal-website", changefreq: "monthly", priority: "0.7" },
 	{ path: "/pricing", changefreq: "monthly", priority: "0.7" },
-	{ path: "/team", changefreq: "monthly", priority: "0.5" },
 	{ path: "/faq", changefreq: "monthly", priority: "0.5" },
 	...detailSlugs().map((slug) => ({ path: `/solutions/${slug}`, changefreq: "monthly", priority: "0.6" })),
 ];

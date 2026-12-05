@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Jamoa",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "Aloqa",
       "url": "contact-us",
       "submenu": []
@@ -2509,10 +2504,6 @@
       {
         "label": "Biz haqimizda",
         "url": "/about-us"
-      },
-      {
-        "label": "Jamoa",
-        "url": "/team"
       },
       {
         "label": "Aloqa",

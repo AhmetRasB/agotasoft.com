@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Team",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "Contact",
       "url": "contact-us",
       "submenu": []
@@ -2986,9 +2981,7 @@
           "title": "We are building an ERP that leaves repetitive work to agents and decisions to people",
           "subtitle": "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. We design our side products as modules of the same ERP; some are live today.",
           "cta_primary": "Contact us",
-          "cta_primary_url": "/contact-us",
-          "cta_secondary": "Meet the team",
-          "cta_secondary_url": "/team"
+          "cta_primary_url": "/contact-us"
         },
         {
           "type": "facts",
@@ -4056,10 +4049,6 @@
       {
         "label": "About Us",
         "url": "/about-us"
-      },
-      {
-        "label": "Team",
-        "url": "/team"
       },
       {
         "label": "Contact",

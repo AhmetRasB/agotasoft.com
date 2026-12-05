@@ -19,8 +19,6 @@ export const pages = {
 				subtitle: "AgotaSoft — Turkiyadagi kichik va o'rta bizneslar uchun AI-native ERP ishlab chiqayotgan ikki kishilik jamoa. Qo'shimcha mahsulotlarimizni o'sha ERPning modullari sifatida loyihalaymiz; ularning ayrimlari bugun ishga tushirilgan.",
 				cta_primary: "Biz bilan bog'laning",
 				cta_primary_url: "/contact-us",
-				cta_secondary: "Jamoa bilan tanishing",
-				cta_secondary_url: "/team",
 			},
 			{
 				type: "facts",

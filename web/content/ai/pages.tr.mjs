@@ -19,8 +19,6 @@ export const pages = {
 				subtitle: "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Yan ürünlerimizi aynı ERP'nin modülleri olarak tasarlıyoruz; bazıları bugün yayında.",
 				cta_primary: "İletişime geçin",
 				cta_primary_url: "/contact-us",
-				cta_secondary: "Ekibi tanıyın",
-				cta_secondary_url: "/team",
 			},
 			{
 				type: "facts",

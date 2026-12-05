@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Team",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "Contact",
       "url": "contact-us",
       "submenu": []
@@ -2509,10 +2504,6 @@
       {
         "label": "About Us",
         "url": "/about-us"
-      },
-      {
-        "label": "Team",
-        "url": "/team"
       },
       {
         "label": "Contact",

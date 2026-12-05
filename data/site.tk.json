@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Topar",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "Habarlaşmak",
       "url": "contact-us",
       "submenu": []
@@ -2509,10 +2504,6 @@
       {
         "label": "Biz hakda",
         "url": "/about-us"
-      },
-      {
-        "label": "Topar",
-        "url": "/team"
       },
       {
         "label": "Habarlaşmak",

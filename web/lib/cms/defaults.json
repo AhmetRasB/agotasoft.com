@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Ekip",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "İletişim",
       "url": "contact-us",
       "submenu": []
@@ -3076,9 +3071,7 @@
           "title": "Tekrarlayan işi ajanlara, kararı insana bırakan bir ERP yapıyoruz",
           "subtitle": "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Yan ürünlerimizi aynı ERP'nin modülleri olarak tasarlıyoruz; bazıları bugün yayında.",
           "cta_primary": "İletişime geçin",
-          "cta_primary_url": "/contact-us",
-          "cta_secondary": "Ekibi tanıyın",
-          "cta_secondary_url": "/team"
+          "cta_primary_url": "/contact-us"
         },
         {
           "type": "facts",
@@ -4146,10 +4139,6 @@
       {
         "label": "Hakkımızda",
         "url": "/about-us"
-      },
-      {
-        "label": "Ekip",
-        "url": "/team"
       },
       {
         "label": "İletişim",

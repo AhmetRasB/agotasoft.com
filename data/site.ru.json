@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Команда",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "Контакты",
       "url": "contact-us",
       "submenu": []
@@ -2509,10 +2504,6 @@
       {
         "label": "О нас",
         "url": "/about-us"
-      },
-      {
-        "label": "Команда",
-        "url": "/team"
       },
       {
         "label": "Контакты",

@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Ekip",
-      "url": "team",
-      "submenu": []
-    },
-    {
       "title": "İletişim",
       "url": "contact-us",
       "submenu": []
@@ -2598,10 +2593,6 @@
       {
         "label": "Hakkımızda",
         "url": "/about-us"
-      },
-      {
-        "label": "Ekip",
-        "url": "/team"
       },
       {
         "label": "İletişim",

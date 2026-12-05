@@ -19,8 +19,6 @@ export const pages = {
 				subtitle: "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. We design our side products as modules of the same ERP; some are live today.",
 				cta_primary: "Contact us",
 				cta_primary_url: "/contact-us",
-				cta_secondary: "Meet the team",
-				cta_secondary_url: "/team",
 			},
 			{
 				type: "facts",

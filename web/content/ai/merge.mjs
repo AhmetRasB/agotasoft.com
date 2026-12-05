@@ -202,8 +202,9 @@ function apply(data, locale, withContent) {
 	}
 	if (CONTACT[locale] && data.pages?.contact) Object.assign(data.pages.contact, CONTACT[locale]);
 	for (const [slug, fix] of Object.entries(PAGE_TEXT[locale] || {})) if (data.pages?.[slug]) Object.assign(data.pages[slug], fix);
-	// References are hidden for now (Ahmet, 2026-12-06: shown again once there are 10-20 projects).
-	const notPortfolio = (link) => !/portfolio/.test(link?.url || "");
+	// References and the team page are hidden for now (Ahmet, 2026-12-06: references come back at
+	// 10-20 projects).
+	const notPortfolio = (link) => !/(^|\/)(portfolio|team)(\/|$)/.test(link?.url || "");
 	if (Array.isArray(data.nav)) data.nav = data.nav.filter(notPortfolio);
 	if (Array.isArray(data.footer?.col1_links)) data.footer.col1_links = data.footer.col1_links.filter(notPortfolio);
 	const content = CONTENT[locale];

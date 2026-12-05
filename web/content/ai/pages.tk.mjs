@@ -19,8 +19,6 @@ export const pages = {
 				subtitle: "AgotaSoft Türkiýäniň kiçi we orta kärhanalary üçin AI esasly ERP işläp düzýän iki adamlyk topar. Goşmaça önümlerimizi şol bir ERP-niň modullary hökmünde taslaýarys; olaryň käbiri eýýäm elýeterli.",
 				cta_primary: "Biz bilen habarlaşyň",
 				cta_primary_url: "/contact-us",
-				cta_secondary: "Topar bilen tanyşyň",
-				cta_secondary_url: "/team",
 			},
 			{
 				type: "facts",
