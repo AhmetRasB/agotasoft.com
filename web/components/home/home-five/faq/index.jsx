@@ -3,7 +3,7 @@
 import { useCms } from "@/hooks/useCms";
 import { SectionHead } from "@/components/ai/shared";
 
-// FAQ band used on the FAQ, team and portfolio pages. Items come from the CMS FAQ collection.
+// FAQ band used on the FAQ and team pages. Items come from the CMS FAQ collection.
 function Faq({ heading = true }) {
 	const cms = useCms();
 	const page = cms.pages?.faq || {};

@@ -32,7 +32,6 @@ export const pages = {
 					{ label: "Ana ürün", value: "AgotaSoft ERP · pilot aşamasında, V1 Mart 2027" },
 					{ label: "Yayındaki ürünler", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Yakında", value: "CRM, LMS, Mobil Barkod ve ERP modülleri" },
-					{ label: "Referanslar", value: "Üç özel yazılım projesi (AgotaSoft ERP değil)" },
 					{ label: "Ödeme", value: "Şu an ödeme almıyoruz" },
 				],
 			},
@@ -61,7 +60,6 @@ export const pages = {
 				items: [
 					{ eyebrow: "Ürün", title: "AgotaSoft ERP", text: "V1 kapsamı, ajanlar, ekranlar ve yol haritası.", url: "/erp", link_label: "ERP sayfası" },
 					{ eyebrow: "Güven", title: "Güvenlik ve KVKK", text: "Verinin nasıl korunduğu ve henüz yapmadıklarımız.", url: "/guvenlik", link_label: "Güvenlik sayfası" },
-					{ eyebrow: "İşler", title: "Referanslar", text: "Geliştirdiğimiz özel yazılım projeleri.", url: "/portfolio", link_label: "Referanslar" },
 				],
 			},
 			{ type: "cta", title: "Bir sorunuz mu var?", text: "Ürün, erken erişim ya da özel proje için yazın; kurucular yanıtlar.", button: "İletişime geçin", url: "/contact-us" },
@@ -285,8 +283,6 @@ export const pages = {
 				subtitle: "Şirketinize özel tasarlanan, içeriğini kendiniz güncelleyebildiğiniz bir web sitesi kuruyoruz. Bu site de aynı yapıyla çalışıyor.",
 				cta_primary: "Teklif isteyin",
 				cta_primary_url: contact("kurumsal-website"),
-				cta_secondary: "Örnek proje",
-				cta_secondary_url: "/portfolio/simad-brode",
 			},
 			{
 				type: "features",
@@ -318,8 +314,6 @@ export const pages = {
 				title: "agotasoft.com nasıl kurulu",
 				text: "Sayfalar önceden üretilip statik olarak yayınlanır; içerik PHP ve MySQL ile çalışan bir yönetim panelinden gelir.",
 				bullets: ["Statik sayfalar: hızlı açılır, saldırı yüzeyi küçük", "İçerik panelden, yayın tek tıkla", "Beş dil, her dil kendi adresinde"],
-				link: "/portfolio/simad-brode",
-				link_label: "Şimad Brode projesine bakın",
 			},
 			{
 				type: "faq",

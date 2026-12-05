@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Referanslar",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Ekip",
       "url": "team",
       "submenu": []
@@ -3111,10 +3106,6 @@
               "value": "CRM, LMS, Mobil Barkod ve ERP modülleri"
             },
             {
-              "label": "Referanslar",
-              "value": "Üç özel yazılım projesi (AgotaSoft ERP değil)"
-            },
-            {
               "label": "Ödeme",
               "value": "Şu an ödeme almıyoruz"
             }
@@ -3177,13 +3168,6 @@
               "text": "Verinin nasıl korunduğu ve henüz yapmadıklarımız.",
               "url": "/guvenlik",
               "link_label": "Güvenlik sayfası"
-            },
-            {
-              "eyebrow": "İşler",
-              "title": "Referanslar",
-              "text": "Geliştirdiğimiz özel yazılım projeleri.",
-              "url": "/portfolio",
-              "link_label": "Referanslar"
             }
           ]
         },
@@ -3677,9 +3661,7 @@
           "title": "Yönetim panelli, hızlı ve aranabilir kurumsal site",
           "subtitle": "Şirketinize özel tasarlanan, içeriğini kendiniz güncelleyebildiğiniz bir web sitesi kuruyoruz. Bu site de aynı yapıyla çalışıyor.",
           "cta_primary": "Teklif isteyin",
-          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
-          "cta_secondary": "Örnek proje",
-          "cta_secondary_url": "/portfolio/simad-brode"
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo"
         },
         {
           "type": "features",
@@ -3747,9 +3729,7 @@
             "Statik sayfalar: hızlı açılır, saldırı yüzeyi küçük",
             "İçerik panelden, yayın tek tıkla",
             "Beş dil, her dil kendi adresinde"
-          ],
-          "link": "/portfolio/simad-brode",
-          "link_label": "Şimad Brode projesine bakın"
+          ]
         },
         {
           "type": "faq",
@@ -4166,10 +4146,6 @@
       {
         "label": "Hakkımızda",
         "url": "/about-us"
-      },
-      {
-        "label": "Referanslar",
-        "url": "/portfolio"
       },
       {
         "label": "Ekip",

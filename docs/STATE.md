@@ -10,15 +10,16 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 - Admin "Yayınla" `data/site.json`'u DB'den yeniden üretir. İçerik değişince dosya + DB'yi hedefli SQL ile birlikte güncelle; kod yayınından hemen sonra Yayınla'ya basma (panoda uyarı var).
 - Çözümler menüsü/katalog içeriği kodda (`web/lib/solutions/`), admin'de değil: DB'ye dokunmadan yönetilsin.
 - Hazır olmayan 76 ürün "Yakında" etiketli, olmayan özellik vaat edilmez (E-Fatura/GİB iddiası bu yüzden kalktı).
-- Sitede doğrulanamayan iddia yazılmaz: ekip 2 kişi, 3 referans, ISO sertifikası yok, destek e-posta/telefon (saat vaadi yok), kaynaksız yüzde/rakam yok.
+- Sitede doğrulanamayan iddia yazılmaz: ekip 2 kişi, ISO sertifikası yok, destek e-posta/telefon (saat vaadi yok), kaynaksız yüzde/rakam yok.
 - Dil yönlendirmesi botlarda kapalı (Lighthouse/Google /en'e atılıyordu); her dil kendi canonical'ı.
 - Yasal sayfalar yalnız TR'de var: diğer dillerde footer/form/çerez banner'ı TR sayfalarına gider, TR yasal sayfaların hreflang'i yalnız TR.
 - Cepte Ne Var ve Görevim Ne katalogda doğrudan ceptenevar.com / gorevimne.com'a gider; AgotaRandevu = Planlayalim (planlayalim.com).
 - İkon/font/görsel küçültme derlemeye bağlı betiklerle (`web/scripts/`), CDN bağımlılığı kalktı.
 - Şifre/kimlik bilgisi yazılmaz; cPanel girişini kullanıcı yapar, `cpsess…` linkini verir (oturum kapanınca yeni link gerekir; phpMyAdmin geçici DB kullanıcısı da yenilenir).
+- Referanslar (portfolio) şimdilik gizli: 3 özel proje SaaS ürünü gibi durmuyor; 10-20 proje olunca geri gelir (Ahmet, 2026-12-06). Kayıtlar DB'de ve `site*.json`'da duruyor; `/portfolio` sayfaları, menü ve footer bağlantısı kalktı (`database/migrations/2026-12-hide-references.sql`). Geri getirmek için: sayfalar git geçmişinde (`web/app/**/portfolio`, `web/components/portfolio`), nav kaydını yayına al, footer bağlantısını ekle, `merge.mjs`'teki filtreyi kaldır.
 - Ölçüm: GTM yalnız `NEXT_PUBLIC_GTM_ID` doluyken ve çerez onayından sonra yüklenir; ID boşken sitede izleme ve banner yoktur (`docs/OLCUM.md`).
 
-## Biten (hepsi canlıda, main = `0c08443`)
+## Biten (hepsi canlıda)
 - Mega menü + 86 ürünlük katalog + ürün sayfaları (5 dil); Ön Muhasebe, Kârlılık.NET, QR Menü sayfaları.
 - onmuhasebe.agotasoft.com (statik tasarım, `~/onmuhasebe.agotasoft.com`) yayında.
 - SEO/performans/erişilebilirlik turu (ana sayfa mobil 55→81, masaüstü 65→90).
@@ -36,16 +37,17 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 - Ana sayfa "Partnerlerimiz": Claude for Startups, ElevenLabs, Cloudflare for Startups, AWS (yakında), metin etiketi (logo yok). 260 ölü şablon bileşeni ve eski build kopyası/zip'ler depodan silindi. Hepsi canlıda (10 Ekim).
 - Canlı sunucuda dosya yedeği: `/home/agotaso1/backup-20261006` (`data/`, `.htaccess`, yükleme zip parçaları).
 
-## Dal `feat/ai-native-site` (PR açık, canlıda değil; 2026-12-06)
+## AI-native sürüm (PR #1, main'e birleşti, canlıda; 2026-12-06)
 - Konum: "AI-native, agentic ERP; yan ürünler onun modülleri". Tasarım kaynağı Google Stitch "AgotaSoft ERP Financial Dashboard" projesi (Vitrin ekranları); Stitch kodu depoda yok, ekranlar headless Chrome ile PNG'ye çevrildi (`web/public/images/ai/`), örnek veri ve kurgusal firma adları.
-- Yeni tasarım 5 dilde (tr/en/ru/uz/tk): ana sayfa, /erp, /musavir, /guvenlik (`web/components/ai/`); iç sayfalar hakkımızda, çözümlerimiz, /crm, /lms, /mobil-barkod, /kurumsal-website blok sistemiyle (`web/components/ai/AiBlocks.jsx`, `pages.<slug>.blocks`). İçerik kaynağı `web/content/ai/*.mjs`; `node web/content/ai/merge.mjs .` ile `web/lib/cms/defaults*.json` ve `site*.json` kopyalarına yazılır. SSS 10 dürüst soruya indi; fiyat, iletişim, ekip, referanslar ve proje detayı aynı stile geçti; eski `/service/<slug>` sayfaları noindex "taşındı" notu ve ürün sayfasına bağlantı. Stil `web/public/css/agota-ai.css`.
+- Yeni tasarım 5 dilde (tr/en/ru/uz/tk): ana sayfa, /erp, /musavir, /guvenlik (`web/components/ai/`); iç sayfalar hakkımızda, çözümlerimiz, /crm, /lms, /mobil-barkod, /kurumsal-website blok sistemiyle (`web/components/ai/AiBlocks.jsx`, `pages.<slug>.blocks`). İçerik kaynağı `web/content/ai/*.mjs`; `node web/content/ai/merge.mjs .` ile `web/lib/cms/defaults*.json` ve `site*.json` kopyalarına yazılır. SSS 10 dürüst soruya indi; fiyat, iletişim ve ekip aynı stile geçti; eski `/service/<slug>` sayfaları noindex "taşındı" notu ve ürün sayfasına bağlantı. Stil `web/public/css/agota-ai.css`.
 - Söz–gerçek: ERP "Pilot · V1 Mart 2027"; CRM, LMS, Mobil Barkod "Yakında"; 24 ürün "ERP modülü · Yakında"; Ronex/Şimad/Özsim "Özel yazılım projesi" (ERP değil; üzerinde "AgotaSoft ERP referansı" yazan eski proje görselleri silindi); ana sayfalardan vaka/istatistik şeritleri kalktı; Teklas kopyası panel görselleri (DashboardTR/TTR, Benefits) silindi; fiyat sayfası "yayındaki ürünler" ve "henüz satışta değil" diye iki bölüm; doğrulanmamış Ön Muhasebe paketleri (kullanıcı sayısı, telefon desteği) kalktı, tüm düğmeler iletişim (ödeme yok).
-- Canlıya alırken: derlemeyi yükle, sonra `database/migrations/2026-12-ai-native-site.sql` (yedek tabloları `*_bak_20261206ai`), sonra Yayınla. SQL'siz Yayınla eski metinleri geri getirir.
+- Yayın 2026-12-06 02:29: `web/out` 6 zip olarak `/home/agotaso1/backup-20261206/` altına yüklendi, `public_html`'e açıldı (aynı klasörde eski `site*.json` yedeği). `2026-12-ai-native-site.sql` canlı DB'de çalıştı (yedek `*_bak_20261206ai`); Yayınla artık eski metni geri getirmez. Eski proje görselleri cPanel çöp kutusunda.
+- Aynı gün referanslar gizlendi ve yeniden yayınlandı; `2026-12-hide-references.sql` çalıştı (yedek `*_bak_20261206ref`), sunucudaki eski `/portfolio` klasörleri çöp kutusuna taşındı.
 - Ölçüm (yerel, gzip'li statik sunucu): ana sayfa mobil 88, /erp, /musavir, /guvenlik mobil 88, masaüstü 95; erişilebilirlik/SEO/en iyi uygulamalar 100.
 
 ## Yarım / açık
 - ru/uz/tk çevirileri yapay zekâyla yapıldı, ana dili konuşan biri okumadı. Ön Muhasebe adı çevirilerde "AgotaSoft Ön Muhasebe", katalogda (uz/tk) "Buxgalteriya/Buhgalteriýa": tek ada bağlanmalı. /solutions kataloğu (86 ürün) ve canlı ürün sayfaları (Ön Muhasebe, Kârlılık, QR Menü) yeniden yazılmadı, yalnız ortak sayfa başlığı stili değişti.
-- **Sizde (yapılmadı):** eski `public_html/sofax/` klasörü hâlâ erişilebilir (`/sofax/public/data/site.json`), Çöp Kutusu'na taşınmalı; Cloudflare > Purge Everything; canlı admin şifresi değişmeli (varsayılan şifre git geçmişinde ve repo public); yedek tablolar ve `backup-20261006` klasörü işiniz bitince silinebilir.
+- **Sizde (yapılmadı):** eski `public_html/sofax/` klasörü hâlâ erişilebilir (`/sofax/public/data/site.json`), Çöp Kutusu'na taşınmalı; Cloudflare > Purge Everything (eski `ronex-tekstil.png` ve `/portfolio` sayfaları önbellekte kalabilir); canlı admin şifresi değişmeli (varsayılan şifre git geçmişinde ve repo public); yedek tablolar ve `backup-20261006` klasörü işiniz bitince silinebilir.
 - Doğrulanmadı: giriş kilidinin canlıdaki çalışması, iletişim formu hız sınırı ve "Kaynak" alanının admin mesajında görünmesi (bir test talebi gönderip bakın).
 - Karar bekleyenler: Brain fiyat önerisinin kalanı (Kârlılık orta paketi, ücretsiz katmanlar, yıllıkta 2 ay hediye), başvuru önerileri (Aikido, Porter, CircleCI, Auth0, Notion, Framer: ortaklık olmadan partner alanına eklenmez), 76 "Yakında" ürünün vitrini, ana sayfa konumlandırması (ERP mi, hazır ürünler mi), admin için Cloudflare Access/IP kısıtı, diğer dillerde yasal metin, veri sorumlusunun tescilli unvanı ve mesaj saklama süresi.
 - GTM container ID girilmedi (izleme kapalı), GTM içi etiketler (GA4, Meta Pixel, Google Ads) ve Search Console doğrulaması yok; KVKK aydınlatma metni ve iade/iptal sayfaları yok (reklam onayı için gerekli).
@@ -56,7 +58,7 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 - `web/agotasoft-website-final/data/` ve `.claude/`, `web/.claude/` yerel, commit dışı.
 
 ## Sıradaki ilk adım
-Sizde kalan 3 adım: `sofax/` klasörünü kaldır, Cloudflare Purge Everything, admin şifresini değiştir. Sonra Cloudflare Cache Rule + canlıda Lighthouse; fiyat sayfası ve ana sayfa konumlandırması kararları.
+Sizde kalan 3 adım (Purge yeni yayından sonra da gerekli): `sofax/` klasörünü kaldır, Cloudflare Purge Everything, admin şifresini değiştir. Sonra Cloudflare Cache Rule + canlıda Lighthouse; fiyat sayfası ve ana sayfa konumlandırması kararları.
 
 ## Denenip işe yaramayanlar
 - phpMyAdmin Import düğmesi bazen göndermiyor: dosyayı seç, `fi.files[0].text()` ile `index.php?route=/import` AJAX'ına POST et. SQL'i AJAX ile `sql_query` parametresiyle de çalıştırmak mümkün (`CommonParams.get('token')`); phpMyAdmin sonuç tablolarını 25 satırla sınırlar, sorguya `LIMIT` ekle.

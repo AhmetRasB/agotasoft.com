@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Loyihalarimiz",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Jamoa",
       "url": "team",
       "submenu": []
@@ -2514,10 +2509,6 @@
       {
         "label": "Biz haqimizda",
         "url": "/about-us"
-      },
-      {
-        "label": "Loyihalarimiz",
-        "url": "/portfolio"
       },
       {
         "label": "Jamoa",

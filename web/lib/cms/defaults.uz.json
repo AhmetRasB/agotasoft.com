@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Loyihalarimiz",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Jamoa",
       "url": "team",
       "submenu": []
@@ -3021,10 +3016,6 @@
               "value": "CRM, LMS, Mobil Barkod va ERP modullari"
             },
             {
-              "label": "Loyihalar",
-              "value": "Uchta buyurtma asosidagi dasturiy loyiha (AgotaSoft ERP emas)"
-            },
-            {
               "label": "To'lov",
               "value": "Hozir to'lov olmayapmiz"
             }
@@ -3087,13 +3078,6 @@
               "text": "Ma'lumotlar qanday himoyalanadi va nimani hali qilmaganmiz.",
               "url": "/guvenlik",
               "link_label": "Xavfsizlik sahifasi"
-            },
-            {
-              "eyebrow": "Ishlar",
-              "title": "Loyihalar",
-              "text": "Biz ishlab chiqqan buyurtma asosidagi dasturiy loyihalar.",
-              "url": "/portfolio",
-              "link_label": "Loyihalar"
             }
           ]
         },
@@ -3587,9 +3571,7 @@
           "title": "Boshqaruv paneli bor, tez va qidiruvda topiladigan korporativ sayt",
           "subtitle": "Kompaniyangiz uchun maxsus loyihalangan, kontentini o'zingiz yangilay oladigan veb-sayt yaratamiz. Ushbu sayt ham xuddi shu tuzilmada ishlaydi.",
           "cta_primary": "Taklif so'rang",
-          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
-          "cta_secondary": "Namuna loyiha",
-          "cta_secondary_url": "/portfolio/simad-brode"
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo"
         },
         {
           "type": "features",
@@ -3657,9 +3639,7 @@
             "Statik sahifalar: tez ochiladi, hujum yuzasi kichik",
             "Kontent paneldan, nashr bir bosishda",
             "Besh til, har bir til o'z manzilida"
-          ],
-          "link": "/portfolio/simad-brode",
-          "link_label": "Şimad Brode loyihasini ko'ring"
+          ]
         },
         {
           "type": "faq",
@@ -4076,10 +4056,6 @@
       {
         "label": "Biz haqimizda",
         "url": "/about-us"
-      },
-      {
-        "label": "Loyihalarimiz",
-        "url": "/portfolio"
       },
       {
         "label": "Jamoa",

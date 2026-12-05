@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Наши проекты",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Команда",
       "url": "team",
       "submenu": []
@@ -2514,10 +2509,6 @@
       {
         "label": "О нас",
         "url": "/about-us"
-      },
-      {
-        "label": "Наши проекты",
-        "url": "/portfolio"
       },
       {
         "label": "Команда",

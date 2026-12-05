@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Case Studies",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Team",
       "url": "team",
       "submenu": []
@@ -3021,10 +3016,6 @@
               "value": "CRM, LMS, Mobile Barcode and ERP modules"
             },
             {
-              "label": "References",
-              "value": "Three custom software projects (not AgotaSoft ERP)"
-            },
-            {
               "label": "Payment",
               "value": "We are not taking payments right now"
             }
@@ -3087,13 +3078,6 @@
               "text": "How data is protected, and what we have not done yet.",
               "url": "/guvenlik",
               "link_label": "Security page"
-            },
-            {
-              "eyebrow": "Work",
-              "title": "References",
-              "text": "Custom software projects we have built.",
-              "url": "/portfolio",
-              "link_label": "References"
             }
           ]
         },
@@ -3587,9 +3571,7 @@
           "title": "A fast, searchable corporate site with an admin panel",
           "subtitle": "We build a website designed for your company, with content you can update yourself. This site runs on the same setup.",
           "cta_primary": "Request a quote",
-          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
-          "cta_secondary": "Sample project",
-          "cta_secondary_url": "/portfolio/simad-brode"
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo"
         },
         {
           "type": "features",
@@ -3657,9 +3639,7 @@
             "Static pages: load fast, small attack surface",
             "Content from the panel, published in one click",
             "Five languages, each at its own address"
-          ],
-          "link": "/portfolio/simad-brode",
-          "link_label": "See the Şimad Brode project"
+          ]
         },
         {
           "type": "faq",
@@ -4076,10 +4056,6 @@
       {
         "label": "About Us",
         "url": "/about-us"
-      },
-      {
-        "label": "Case Studies",
-        "url": "/portfolio"
       },
       {
         "label": "Team",

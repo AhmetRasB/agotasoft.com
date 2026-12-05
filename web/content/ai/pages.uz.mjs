@@ -32,7 +32,6 @@ export const pages = {
 					{ label: "Asosiy mahsulot", value: "AgotaSoft ERP · pilot bosqichida, V1 2027-yil mart" },
 					{ label: "Ishga tushirilgan mahsulotlar", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Tez orada", value: "CRM, LMS, Mobil Barkod va ERP modullari" },
-					{ label: "Loyihalar", value: "Uchta buyurtma asosidagi dasturiy loyiha (AgotaSoft ERP emas)" },
 					{ label: "To'lov", value: "Hozir to'lov olmayapmiz" },
 				],
 			},
@@ -61,7 +60,6 @@ export const pages = {
 				items: [
 					{ eyebrow: "Mahsulot", title: "AgotaSoft ERP", text: "V1 qamrovi, agentlar, ekranlar va yo'l xaritasi.", url: "/erp", link_label: "ERP sahifasi" },
 					{ eyebrow: "Ishonch", title: "Xavfsizlik va KVKK", text: "Ma'lumotlar qanday himoyalanadi va nimani hali qilmaganmiz.", url: "/guvenlik", link_label: "Xavfsizlik sahifasi" },
-					{ eyebrow: "Ishlar", title: "Loyihalar", text: "Biz ishlab chiqqan buyurtma asosidagi dasturiy loyihalar.", url: "/portfolio", link_label: "Loyihalar" },
 				],
 			},
 			{ type: "cta", title: "Savolingiz bormi?", text: "Mahsulot, erta kirish yoki maxsus loyiha bo'yicha yozing; asoschilar javob beradi.", button: "Biz bilan bog'laning", url: "/contact-us" },
@@ -285,8 +283,6 @@ export const pages = {
 				subtitle: "Kompaniyangiz uchun maxsus loyihalangan, kontentini o'zingiz yangilay oladigan veb-sayt yaratamiz. Ushbu sayt ham xuddi shu tuzilmada ishlaydi.",
 				cta_primary: "Taklif so'rang",
 				cta_primary_url: contact("kurumsal-website"),
-				cta_secondary: "Namuna loyiha",
-				cta_secondary_url: "/portfolio/simad-brode",
 			},
 			{
 				type: "features",
@@ -318,8 +314,6 @@ export const pages = {
 				title: "agotasoft.com qanday qurilgan",
 				text: "Sahifalar oldindan generatsiya qilinib, statik holda joylashtiriladi; kontent PHP va MySQL asosida ishlaydigan boshqaruv panelidan olinadi.",
 				bullets: ["Statik sahifalar: tez ochiladi, hujum yuzasi kichik", "Kontent paneldan, nashr bir bosishda", "Besh til, har bir til o'z manzilida"],
-				link: "/portfolio/simad-brode",
-				link_label: "Şimad Brode loyihasini ko'ring",
 			},
 			{
 				type: "faq",

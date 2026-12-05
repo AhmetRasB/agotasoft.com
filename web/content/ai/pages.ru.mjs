@@ -32,7 +32,6 @@ export const pages = {
 					{ label: "Основной продукт", value: "AgotaSoft ERP · на этапе пилота, V1 в марте 2027" },
 					{ label: "Доступные продукты", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (бета), Planlayalim" },
 					{ label: "Скоро", value: "CRM, LMS, Мобильный штрихкод и модули ERP" },
-					{ label: "Проекты", value: "Три проекта заказной разработки (не AgotaSoft ERP)" },
 					{ label: "Оплата", value: "Сейчас мы не принимаем оплату" },
 				],
 			},
@@ -61,7 +60,6 @@ export const pages = {
 				items: [
 					{ eyebrow: "Продукт", title: "AgotaSoft ERP", text: "Состав V1, агенты, экраны и дорожная карта.", url: "/erp", link_label: "Страница ERP" },
 					{ eyebrow: "Доверие", title: "Безопасность и KVKK", text: "Как защищены данные и чего мы пока не сделали.", url: "/guvenlik", link_label: "Страница безопасности" },
-					{ eyebrow: "Работы", title: "Проекты", text: "Проекты заказной разработки, которые мы выполнили.", url: "/portfolio", link_label: "Проекты" },
 				],
 			},
 			{ type: "cta", title: "Есть вопрос?", text: "Напишите о продукте, раннем доступе или заказном проекте; ответят основатели.", button: "Связаться с нами", url: "/contact-us" },
@@ -285,8 +283,6 @@ export const pages = {
 				subtitle: "Мы создаём сайт, спроектированный под вашу компанию, содержимое которого вы обновляете сами. Этот сайт работает на той же основе.",
 				cta_primary: "Запросить предложение",
 				cta_primary_url: contact("kurumsal-website"),
-				cta_secondary: "Пример проекта",
-				cta_secondary_url: "/portfolio/simad-brode",
 			},
 			{
 				type: "features",
@@ -318,8 +314,6 @@ export const pages = {
 				title: "Как устроен agotasoft.com",
 				text: "Страницы генерируются заранее и публикуются как статические; содержимое берётся из панели управления на PHP и MySQL.",
 				bullets: ["Статические страницы: быстро открываются, малая поверхность атаки", "Содержимое из панели, публикация в один клик", "Пять языков, каждый по своему адресу"],
-				link: "/portfolio/simad-brode",
-				link_label: "Смотреть проект Şimad Brode",
 			},
 			{
 				type: "faq",

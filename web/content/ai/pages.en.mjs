@@ -32,7 +32,6 @@ export const pages = {
 					{ label: "Main product", value: "AgotaSoft ERP · in pilot, V1 March 2027" },
 					{ label: "Live products", value: "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Coming soon", value: "CRM, LMS, Mobile Barcode and ERP modules" },
-					{ label: "References", value: "Three custom software projects (not AgotaSoft ERP)" },
 					{ label: "Payment", value: "We are not taking payments right now" },
 				],
 			},
@@ -61,7 +60,6 @@ export const pages = {
 				items: [
 					{ eyebrow: "Product", title: "AgotaSoft ERP", text: "V1 scope, agents, screens and roadmap.", url: "/erp", link_label: "ERP page" },
 					{ eyebrow: "Trust", title: "Security and KVKK", text: "How data is protected, and what we have not done yet.", url: "/guvenlik", link_label: "Security page" },
-					{ eyebrow: "Work", title: "References", text: "Custom software projects we have built.", url: "/portfolio", link_label: "References" },
 				],
 			},
 			{ type: "cta", title: "Have a question?", text: "Write to us about a product, early access or a custom project; the founders will reply.", button: "Contact us", url: "/contact-us" },
@@ -285,8 +283,6 @@ export const pages = {
 				subtitle: "We build a website designed for your company, with content you can update yourself. This site runs on the same setup.",
 				cta_primary: "Request a quote",
 				cta_primary_url: contact("kurumsal-website"),
-				cta_secondary: "Sample project",
-				cta_secondary_url: "/portfolio/simad-brode",
 			},
 			{
 				type: "features",
@@ -318,8 +314,6 @@ export const pages = {
 				title: "How agotasoft.com is built",
 				text: "Pages are generated in advance and published as static files; content comes from an admin panel running on PHP and MySQL.",
 				bullets: ["Static pages: load fast, small attack surface", "Content from the panel, published in one click", "Five languages, each at its own address"],
-				link: "/portfolio/simad-brode",
-				link_label: "See the Şimad Brode project",
 			},
 			{
 				type: "faq",

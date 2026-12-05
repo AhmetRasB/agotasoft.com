@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Taslamalarymyz",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Topar",
       "url": "team",
       "submenu": []
@@ -2514,10 +2509,6 @@
       {
         "label": "Biz hakda",
         "url": "/about-us"
-      },
-      {
-        "label": "Taslamalarymyz",
-        "url": "/portfolio"
       },
       {
         "label": "Topar",

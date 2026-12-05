@@ -32,7 +32,6 @@ export const pages = {
 					{ label: "Esasy önüm", value: "AgotaSoft ERP · pilot tapgyrynda, V1 Mart 2027" },
 					{ label: "Elýeterli önümler", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Ýakynda", value: "CRM, LMS, Mobil ştrih-kod ulgamy we ERP modullary" },
-					{ label: "Salgylanmalar", value: "Üç sany ýörite programma taslamasy (AgotaSoft ERP däl)" },
 					{ label: "Töleg", value: "Häzir töleg almaýarys" },
 				],
 			},
@@ -61,7 +60,6 @@ export const pages = {
 				items: [
 					{ eyebrow: "Önüm", title: "AgotaSoft ERP", text: "V1-iň çägi, agentler, ekranlar we ýol kartasy.", url: "/erp", link_label: "ERP sahypasy" },
 					{ eyebrow: "Ynam", title: "Howpsuzlyk we KVKK", text: "Maglumatlaryň nähili goralýandygy we entek etmedik işlerimiz.", url: "/guvenlik", link_label: "Howpsuzlyk sahypasy" },
-					{ eyebrow: "Işler", title: "Salgylanmalar", text: "Işläp düzen ýörite programma taslamalarymyz.", url: "/portfolio", link_label: "Salgylanmalar" },
 				],
 			},
 			{ type: "cta", title: "Soragyňyz barmy?", text: "Önüm, irki elýeterlilik ýa-da ýörite taslama barada ýazyň; esaslandyryjylar jogap berer.", button: "Biz bilen habarlaşyň", url: "/contact-us" },
@@ -285,8 +283,6 @@ export const pages = {
 				subtitle: "Kompaniýaňyz üçin ýörite taslanan, mazmunyny özüňiz täzeläp bilýän web sahypasyny gurýarys. Bu saýt hem şol gurluş bilen işleýär.",
 				cta_primary: "Teklip soraň",
 				cta_primary_url: contact("kurumsal-website"),
-				cta_secondary: "Mysal taslama",
-				cta_secondary_url: "/portfolio/simad-brode",
 			},
 			{
 				type: "features",
@@ -318,8 +314,6 @@ export const pages = {
 				title: "agotasoft.com nähili gurlan",
 				text: "Sahypalar öňünden döredilip, statik görnüşde ýerleşdirilýär; mazmun PHP we MySQL bilen işleýän dolandyryş panelinden gelýär.",
 				bullets: ["Statik sahypalar: çalt açylýar, hüjüm üçin gowşak ýerleri az", "Mazmun panelden, çap etmek bir basyşda", "Bäş dil, her dil öz salgysynda"],
-				link: "/portfolio/simad-brode",
-				link_label: "Şimad Brode taslamasyna serediň",
 			},
 			{
 				type: "faq",

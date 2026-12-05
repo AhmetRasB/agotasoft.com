@@ -74,11 +74,6 @@
       ]
     },
     {
-      "title": "Case Studies",
-      "url": "portfolio",
-      "submenu": []
-    },
-    {
       "title": "Team",
       "url": "team",
       "submenu": []
@@ -2514,10 +2509,6 @@
       {
         "label": "About Us",
         "url": "/about-us"
-      },
-      {
-        "label": "Case Studies",
-        "url": "/portfolio"
       },
       {
         "label": "Team",
