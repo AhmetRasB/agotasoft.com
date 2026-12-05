@@ -1,24 +1,17 @@
 import Footer from "@/components/home/home-one/footer";
 import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "AgotaSoft ERP | Единая платформа для вашего бизнеса",
-	description: "Управляйте складом, производством, финансами и закупками на одной платформе с ИИ — AgotaSoft ERP.",
+	title: "AgotaSoft ERP | AI-native ERP, которая ничего не проводит без подтверждения",
+	description: "В AgotaSoft ERP агенты готовят работу по банку, e-документам, взысканию задолженности и закрытию месяца; вы подтверждаете. Пилот, V1 в марте 2027.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/", "ru"),
-	openGraph: {
-		title: "AgotaSoft ERP: единая платформа для управления бизнесом",
-		description: "Объедините склад, производство, финансы и закупки на одном экране. С поддержкой ИИ, быстрая настройка.",
-		type: "website",
-		url: "https://agotasoft.com/ru/",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft ERP | Единая платформа для вашего бизнеса",
-		description: "Управляйте складом, производством, финансами и закупками на одной платформе с ИИ — AgotaSoft ERP.",
-	},
+	openGraph: { title: "AgotaSoft ERP | AI-native ERP, которая ничего не проводит без подтверждения", description: "В AgotaSoft ERP агенты готовят работу по банку, e-документам, взысканию задолженности и закрытию месяца; вы подтверждаете. Пилот, V1 в марте 2027.", type: "website", url: "https://agotasoft.com/ru/" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft ERP | AI-native ERP, которая ничего не проводит без подтверждения", description: "В AgotaSoft ERP агенты готовят работу по банку, e-документам, взысканию задолженности и закрытию месяца; вы подтверждаете. Пилот, V1 в марте 2027." },
 };
-function LayoutOne({ children }) {
+
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -28,4 +21,4 @@ function LayoutOne({ children }) {
 	);
 }
 
-export default LayoutOne;
+export default PageLayout;

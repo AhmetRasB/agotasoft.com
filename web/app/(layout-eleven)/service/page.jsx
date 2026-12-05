@@ -1,29 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import ServiceContent from "@/components/service-page/ServiceContent";
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	alternates: buildAlternates("/service"),
-	title: "AgotaSoft Çözümlerimiz | ERP, CRM, Ön Muhasebe ve LMS Hizmetleri",
-	description: "AgotaSoft'ın sunduğu ERP, CRM, Ön Muhasebe ve LMS çözümlerini keşfedin. İşletmenizin ihtiyaçlarına özel yazılım hizmetleri.",
-	keywords: "AgotaSoft hizmetler, ERP çözümleri, CRM hizmetleri, ön muhasebe, LMS eğitim sistemi",
+	title: "Çözümlerimiz | AgotaSoft ERP, modüller ve hazır ürünler",
+	description: "AgotaSoft ERP çekirdeği, yakında gelecek modüller, bugün kullanılabilen hazır ürünler ve özel yazılım hizmeti.",
 	author: "AgotaSoft",
-	openGraph: {
-		title: "AgotaSoft Çözümlerimiz | Yazılım Hizmetleri",
-		description: "İşletmenizin dijital dönüşümü için kapsamlı yazılım çözümleri.",
-		type: "website",
-		url: "https://agotasoft.com/service",
-	},
+	alternates: buildAlternates("/service"),
+	openGraph: { title: "Çözümlerimiz | AgotaSoft ERP, modüller ve hazır ürünler", description: "AgotaSoft ERP çekirdeği, yakında gelecek modüller, bugün kullanılabilen hazır ürünler ve özel yazılım hizmeti.", type: "website", url: "https://agotasoft.com/service" },
+	twitter: { card: "summary_large_image", title: "Çözümlerimiz | AgotaSoft ERP, modüller ve hazır ürünler", description: "AgotaSoft ERP çekirdeği, yakında gelecek modüller, bugün kullanılabilen hazır ürünler ve özel yazılım hizmeti." },
 };
 
-function ServicePage() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.service.title" fallback="Çözümlerimiz" />} />
-			<ServiceContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="service_ai" />;
 }
-
-export default ServicePage;

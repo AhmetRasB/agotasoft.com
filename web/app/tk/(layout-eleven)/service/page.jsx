@@ -1,33 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import ServiceContent from "@/components/service-page/ServiceContent";
-
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "Çözgütlerimiz | AgotaSoft",
-	description: "Bilermenler toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda biznesiňiziň ähli isleglerine jogap berýär.",
+	title: "Çözgütlerimiz | AgotaSoft ERP, modullar we taýýar önümler",
+	description: "AgotaSoft ERP özeni, ýakynda geljek modullar, häzir ulanyp bolýan taýýar önümler we ýörite programma hyzmaty.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/service", "tk"),
-	openGraph: {
-		title: "Çözgütlerimiz | AgotaSoft",
-		description: "Bilermenler toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda biznesiňiziň ähli isleglerine jogap berýär.",
-		type: "website",
-		url: "https://agotasoft.com/tk/service",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "Çözgütlerimiz | AgotaSoft",
-		description: "Bilermenler toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda biznesiňiziň ähli isleglerine jogap berýär.",
-	},
+	openGraph: { title: "Çözgütlerimiz | AgotaSoft ERP, modullar we taýýar önümler", description: "AgotaSoft ERP özeni, ýakynda geljek modullar, häzir ulanyp bolýan taýýar önümler we ýörite programma hyzmaty.", type: "website", url: "https://agotasoft.com/tk/service" },
+	twitter: { card: "summary_large_image", title: "Çözgütlerimiz | AgotaSoft ERP, modullar we taýýar önümler", description: "AgotaSoft ERP özeni, ýakynda geljek modullar, häzir ulanyp bolýan taýýar önümler we ýörite programma hyzmaty." },
 };
 
-function ServicePage() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.service.title" fallback="Çözgütlerimiz" />} />
-			<ServiceContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="service_ai" />;
 }
-
-export default ServicePage;

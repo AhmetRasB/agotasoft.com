@@ -1,33 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import ServiceContent from "@/components/service-page/ServiceContent";
-
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "Yechimlarimiz | AgotaSoft",
-	description: "Mutaxassis jamoamiz ERP, CRM, buxgalteriya va LMS sohalarida biznesingizning barcha ehtiyojlariga javob beradi.",
+	title: "Yechimlarimiz | AgotaSoft ERP, modullar va tayyor mahsulotlar",
+	description: "AgotaSoft ERP yadrosi, tez orada chiqadigan modullar, bugun foydalanish mumkin bo'lgan tayyor mahsulotlar va buyurtma asosida dasturiy ta'minot xizmati.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/service", "uz"),
-	openGraph: {
-		title: "Yechimlarimiz | AgotaSoft",
-		description: "Mutaxassis jamoamiz ERP, CRM, buxgalteriya va LMS sohalarida biznesingizning barcha ehtiyojlariga javob beradi.",
-		type: "website",
-		url: "https://agotasoft.com/uz/service",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "Yechimlarimiz | AgotaSoft",
-		description: "Mutaxassis jamoamiz ERP, CRM, buxgalteriya va LMS sohalarida biznesingizning barcha ehtiyojlariga javob beradi.",
-	},
+	openGraph: { title: "Yechimlarimiz | AgotaSoft ERP, modullar va tayyor mahsulotlar", description: "AgotaSoft ERP yadrosi, tez orada chiqadigan modullar, bugun foydalanish mumkin bo'lgan tayyor mahsulotlar va buyurtma asosida dasturiy ta'minot xizmati.", type: "website", url: "https://agotasoft.com/uz/service" },
+	twitter: { card: "summary_large_image", title: "Yechimlarimiz | AgotaSoft ERP, modullar va tayyor mahsulotlar", description: "AgotaSoft ERP yadrosi, tez orada chiqadigan modullar, bugun foydalanish mumkin bo'lgan tayyor mahsulotlar va buyurtma asosida dasturiy ta'minot xizmati." },
 };
 
-function ServicePage() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.service.title" fallback="Yechimlarimiz" />} />
-			<ServiceContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="service_ai" />;
 }
-
-export default ServicePage;

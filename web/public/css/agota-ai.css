@@ -1095,3 +1095,241 @@
 		padding: 56px 0;
 	}
 }
+
+/* ==========================================================================
+   Content blocks for inner pages (components/ai/AiBlocks.jsx)
+   ========================================================================== */
+.ai-hero-note {
+	margin: 16px auto 0;
+	font-size: 13px;
+	color: var(--ink-faint);
+}
+
+.ai-split {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+	gap: 56px;
+	align-items: center;
+}
+
+.ai-split--reverse .ai-split-text {
+	order: 2;
+}
+
+.ai-split--text {
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: start;
+}
+
+.ai-split-text .ai-head {
+	margin-bottom: 0;
+}
+
+.ai-split-text > .ai-sub {
+	margin-top: 16px;
+}
+
+.ai-split-media {
+	margin: 0;
+}
+
+.ai-split-media--phone {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.ai-checks {
+	list-style: none;
+	padding: 0;
+	margin: 24px 0 0;
+	display: grid;
+	gap: 12px;
+}
+
+.ai-checks li {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	font-size: 15px;
+	line-height: 1.55;
+	color: var(--ink);
+}
+
+.ai-checks i {
+	flex: 0 0 auto;
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	background: var(--ink);
+	color: #fff;
+	font-size: 10px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 1px;
+}
+
+.ai-split-text .ai-link {
+	margin-top: 24px;
+	display: inline-flex;
+}
+
+.ai-bullets {
+	margin: 14px 0 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 6px;
+}
+
+.ai-bullets li {
+	position: relative;
+	padding-left: 16px;
+	font-size: 14px;
+	color: var(--ink-soft);
+}
+
+.ai-bullets li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.65em;
+	width: 6px;
+	height: 1px;
+	background: var(--ink);
+}
+
+.ai-aside {
+	padding: 28px;
+}
+
+.ai-facts {
+	margin: 0;
+	display: grid;
+}
+
+.ai-facts > div {
+	display: grid;
+	grid-template-columns: minmax(120px, 0.8fr) 1.2fr;
+	gap: 16px;
+	padding: 14px 0;
+	border-top: 1px solid var(--border);
+}
+
+.ai-facts > div:first-child {
+	border-top: 0;
+}
+
+.ai-facts dt {
+	font-size: 13px;
+	color: var(--ink-faint);
+	font-weight: 500;
+}
+
+.ai-facts dd {
+	margin: 0;
+	font-size: 15px;
+	color: var(--ink);
+}
+
+.ai-facts--wide {
+	border: 1px solid var(--border);
+	border-radius: 14px;
+	padding: 8px 28px;
+	background: #fff;
+}
+
+.ai-facts--wide > div {
+	grid-template-columns: minmax(160px, 0.5fr) 1.5fr;
+	padding: 18px 0;
+}
+
+/* ---------- shared inner-page header (Breadcrumb component) ---------- */
+.agf-page-head {
+	padding: 72px 0 40px;
+	border-bottom: 1px solid var(--border);
+	background: #fff;
+}
+
+.agf-page-head .agf-crumb {
+	margin-bottom: 18px;
+	font-size: 13px;
+}
+
+.agf-page-head h1.agf-headline {
+	font-size: clamp(34px, 4.6vw, 56px);
+	line-height: 1.04;
+	letter-spacing: -0.03em;
+	margin: 0;
+	max-width: 880px;
+}
+
+.agf-page-head .agf-page-sub {
+	margin: 16px 0 0;
+	max-width: 680px;
+	font-size: clamp(16px, 1.5vw, 18px);
+	line-height: 1.6;
+	color: var(--ink-soft);
+}
+
+@media (max-width: 860px) {
+	.ai-split,
+	.ai-split--text {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+	.ai-split--reverse .ai-split-text {
+		order: 0;
+	}
+	.ai-facts--wide {
+		padding: 4px 20px;
+	}
+	.ai-facts--wide > div,
+	.ai-facts > div {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+	.agf-page-head {
+		padding: 48px 0 28px;
+	}
+}
+
+/* FAQ page: list without a side heading */
+.ai-faq-solo .ai-faq {
+	max-width: 860px;
+}
+
+/* Pricing cards */
+.ai-price {
+	display: flex;
+	flex-direction: column;
+}
+.ai-price-value {
+	margin-top: 16px !important;
+	color: var(--ink, #0a0a0a) !important;
+	font-weight: 700;
+	font-size: 18px !important;
+}
+.ai-price-actions {
+	margin-top: auto;
+	padding-top: 20px;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+
+/* Portfolio and team */
+.ai-card-more {
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	margin-top: 10px !important;
+}
+.ai-team {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 280px));
+	gap: 24px;
+}

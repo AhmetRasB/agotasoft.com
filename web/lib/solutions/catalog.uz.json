@@ -37,7 +37,7 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Asosiy platforma",
-			"description": "Barcha Agota ilovalari ishlaydigan ERP, CRM va ta'lim infratuzilmasi.",
+			"description": "AI-native AgotaSoft ERP va uning modullari, shuningdek CRM va LMS.",
 			"products": [
 				{
 					"slug": "erp",

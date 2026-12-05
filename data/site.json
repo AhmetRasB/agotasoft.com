@@ -708,84 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP kurulumu ne kadar sürede tamamlanır?",
-      "answer": "İşletmenizin büyüklüğüne ve modül sayısına bağlı olarak kurulum genellikle 2-4 hafta içinde tamamlanır. Bu süreçte veri aktarımı, kullanıcı eğitimi ve entegrasyon testleri de dahildir.",
+      "question": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
+      "answer": "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişim formundan yazın.",
       "column": "1",
-      "title": "AgotaSoft ERP kurulumu ne kadar sürede tamamlanır?",
-      "slug": "agotasoft-erp-kurulumu-ne-kadar-surede-tamamlanir",
-      "id": "agotasoft-erp-kurulumu-ne-kadar-surede-tamamlanir"
+      "title": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Mevcut sistemimizdeki verileri AgotaSoft'a aktarabilir miyiz?",
-      "answer": "Evet. Excel, mevcut ERP/muhasebe programları ve diğer veri kaynaklarından cari, stok, fatura ve müşteri verilerinizi güvenli şekilde aktarıyoruz. Aktarım süreci uzman ekibimiz tarafından yönetilir.",
+      "question": "\"AI-native ERP\" ne demek?",
+      "answer": "Banka eşleştirme, gelen e-belge, tahsilat hatırlatma ve ay sonu gibi tekrarlayan işleri ajanlar hazırlar; siz onaylarsınız. Onaysız tek satır kayıt yazılmaz.",
       "column": "1",
-      "title": "Mevcut sistemimizdeki verileri AgotaSoft'a aktarabilir miyiz?",
-      "slug": "mevcut-sistemimizdeki-verileri-agotasoft-a-aktarabilir-miyiz",
-      "id": "mevcut-sistemimizdeki-verileri-agotasoft-a-aktarabilir-miyiz"
+      "title": "\"AI-native ERP\" ne demek?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Verilerimiz ne kadar güvende?",
-      "answer": "Veriler SSL şifreleme ile iletilir. Verilerin nasıl işlendiği ve saklandığı Gizlilik Politikamızda açıklanır.",
+      "question": "Verilerim nasıl korunuyor?",
+      "answer": "Her şirketin verisi ayrı tutulur, erişim rol izinleriyle sınırlanır. Ayrıntılar ve henüz yapmadıklarımız Güvenlik ve KVKK sayfasında.",
       "column": "1",
-      "title": "Verilerimiz ne kadar güvende?",
-      "slug": "verilerimiz-ne-kadar-guvende",
-      "id": "verilerimiz-ne-kadar-guvende"
+      "title": "Verilerim nasıl korunuyor?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Yapay zeka desteğini kapatabilir miyiz?",
-      "answer": "Evet. AgotaSoft çözümleri hem AI destekli hem de klasik modda kullanılabilir. AI önerileri, otomasyonlar ve akıllı raporlama tamamen isteğe bağlıdır; dilerseniz sistemi tamamen manuel kullanabilirsiniz.",
+      "question": "Hangi ürünleriniz bugün yayında?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) ve Planlayalim. CRM, LMS ve Mobil Barkod yakında.",
       "column": "1",
-      "title": "Yapay zeka desteğini kapatabilir miyiz?",
-      "slug": "yapay-zeka-destegini-kapatabilir-miyiz",
-      "id": "yapay-zeka-destegini-kapatabilir-miyiz"
+      "title": "Hangi ürünleriniz bugün yayında?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Hangi ödeme yöntemlerini destekliyorsunuz?",
-      "answer": "Aylık veya yıllık abonelik modeliyle kredi kartı ve havale/EFT ile ödeme kabul ediyoruz. Kurumsal paketlerde fatura karşılığı ödeme seçeneği de sunuyoruz.",
-      "column": "2",
-      "title": "Hangi ödeme yöntemlerini destekliyorsunuz?",
-      "slug": "hangi-odeme-yontemlerini-destekliyorsunuz",
-      "id": "hangi-odeme-yontemlerini-destekliyorsunuz"
+      "question": "Mevcut programımdan geçebilir miyim?",
+      "answer": "AgotaSoft ERP'de açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Kullandığınız programı formda belirtin.",
+      "column": "1",
+      "title": "Mevcut programımdan geçebilir miyim?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Kaç kullanıcıyla başlayabiliriz?",
-      "answer": "1 kullanıcıdan başlayıp işletmeniz büyüdükçe kullanıcı sayınızı istediğiniz zaman artırabilirsiniz. Paket detayları için fiyatlandırma sayfamızı inceleyebilirsiniz.",
+      "question": "Ödeme alıyor musunuz?",
+      "answer": "Hayır, şu an ödeme almıyoruz. Fiyatı açık ürünlerde fiyatı görebilirsiniz; satın almak yerine bizimle iletişime geçin.",
       "column": "2",
-      "title": "Kaç kullanıcıyla başlayabiliriz?",
-      "slug": "kac-kullaniciyla-baslayabiliriz",
-      "id": "kac-kullaniciyla-baslayabiliriz"
-    },
-    {
-      "question": "E-Fatura ve GİB entegrasyonu var mı?",
-      "answer": "AgotaSoft Ön Muhasebe'de faturalar sistem içinde kesilir ve her faturaya belge türü (e-Fatura, e-Arşiv veya fiziki fatura) atanabilir. GİB'e doğrudan gönderim yapan bir entegratör bağlantısı şu an bulunmuyor.",
-      "column": "2",
-      "title": "E-Fatura ve GİB entegrasyonu var mı?",
-      "slug": "e-fatura-ve-gi-b-entegrasyonu-var-mi",
-      "id": "e-fatura-ve-gi-b-entegrasyonu-var-mi"
-    },
-    {
-      "question": "Destek hizmeti nasıl işliyor?",
-      "answer": "Tüm müşterilerimize e-posta ve telefon desteği sağlıyoruz. Kurulum sonrası ekibinize ücretsiz eğitim veriyoruz.",
-      "column": "2",
-      "title": "Destek hizmeti nasıl işliyor?",
-      "slug": "destek-hizmeti-nasil-isliyor",
-      "id": "destek-hizmeti-nasil-isliyor"
+      "title": "Ödeme alıyor musunuz?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Ücretsiz demo veya deneme süresi var mı?",
-      "answer": "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin. Şu an ödeme almıyoruz.",
+      "answer": "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin.",
       "column": "2",
       "title": "Ücretsiz demo veya deneme süresi var mı?",
       "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
       "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil cihazlardan erişebilir miyiz?",
-      "answer": "Evet, tüm AgotaSoft ürünleri tarayıcı üzerinden mobil uyumlu çalışır; ERP ve CRM için ayrıca mobil uygulama seçeneklerimiz mevcuttur.",
+      "question": "E-Fatura ve GİB entegrasyonu var mı?",
+      "answer": "Ön Muhasebe'de her faturaya belge türü (e-Fatura, e-Arşiv ya da kağıt) atanır; GİB'e doğrudan gönderen entegratör bağlantısı yok. AgotaSoft ERP V1'de belgeler GİB portalına elle yüklenir ve izlenir; entegratör bağlantısı sonraki sürümde.",
       "column": "2",
-      "title": "Mobil cihazlardan erişebilir miyiz?",
-      "slug": "mobil-cihazlardan-erisebilir-miyiz",
-      "id": "mobil-cihazlardan-erisebilir-miyiz"
+      "title": "E-Fatura ve GİB entegrasyonu var mı?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan kullanabilir miyim?",
+      "answer": "Ön Muhasebe'nin iOS uygulaması ve web paneli var. AgotaSoft ERP'de onaylar için mobil ekran V1 tasarımında yer alıyor.",
+      "column": "2",
+      "title": "Telefondan kullanabilir miyim?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Destek nasıl işliyor?",
+      "answer": "info@agotasoft.com ve telefonla ulaşabilirsiniz; sorularınızı kurucular yanıtlar. Belirli bir yanıt süresi taahhüt etmiyoruz.",
+      "column": "2",
+      "title": "Destek nasıl işliyor?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -877,11 +877,11 @@
     "contact": {
       "title": "İletişim",
       "hero_title": "Bizimle İletişime Geçin",
-      "hero_subtitle": "AgotaSoft yazılım çözümleri hakkında detaylı bilgi almak, demo talep etmek veya projelerinizi görüşmek için bizimle iletişime geçin.",
+      "hero_subtitle": "Ürünlerimiz, erken erişim ya da bir proje için yazın.",
       "form_title": "İletişim formu",
       "form_intro": "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve erken erişim sorularınızı da buradan iletebilirsiniz.",
-      "quick_title": "Hızlı İletişim Seçenekleri",
-      "quick_subtitle": "Size en uygun iletişim yöntemini seçin",
+      "quick_title": "Diğer yollar",
+      "quick_subtitle": "Form yerine doğrudan ulaşmak isterseniz.",
       "chat_title": "Canlı Destek",
       "chat_text": "Online chat ile anında yardım alın",
       "chat_button": "Sohbet Başlat",
@@ -1521,16 +1521,18 @@
     },
     "team": {
       "title": "Ekibimiz",
-      "hero_title": "Başarımızın arkasındaki ekip",
-      "hero_subtitle": "Uzman kadromuzla işletmelerin dijital dönüşümüne öncülük ediyoruz.",
+      "hero_title": "AgotaSoft'u geliştiren ekip",
+      "hero_subtitle": "İki kurucu ortaklı küçük bir ekibiz. Ürünleri kendimiz tasarlıyor, yazıyor ve destekliyoruz.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Referanslar",
-      "hero_title": "Referanslarımız ve tamamladığımız projeler",
+      "hero_title": "Müşterilerimiz için yaptığımız projeler",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bunlar özel yazılım projeleridir; AgotaSoft ERP kurulumu değildir.",
+      "more_label": "Projeyi incele"
     },
     "blog": {
       "title": "Blog",
@@ -2241,9 +2243,9 @@
     "/about-us": {
       "path": "/about-us",
       "label": "Hakkımızda",
-      "title": "AgotaSoft Hakkımızda | İşletmenizi Geleceğe Taşıyan Yazılım Çözümleri",
-      "description": "AgotaSoft olarak, ERP, CRM, Ön Muhasebe ve LMS alanlarında uzman ekibimizle işletmelerin dijital dönüşümüne öncülük ediyoruz.",
-      "keywords": "AgotaSoft hakkımızda, yazılım firması, ERP uzmanı, CRM çözümleri, dijital dönüşüm",
+      "title": "Hakkımızda | AgotaSoft",
+      "description": "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Ne yaptığımız, nasıl çalıştığımız ve bugün yayında olan ürünlerimiz.",
+      "keywords": "AgotaSoft, hakkımızda, AI-native ERP, yazılım ekibi",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/about-us",
@@ -2264,9 +2266,9 @@
     "/service": {
       "path": "/service",
       "label": "Çözümlerimiz",
-      "title": "AgotaSoft Çözümlerimiz | ERP, CRM, Ön Muhasebe ve LMS Hizmetleri",
-      "description": "AgotaSoft'ın sunduğu ERP, CRM, Ön Muhasebe ve LMS çözümlerini keşfedin.",
-      "keywords": "AgotaSoft hizmetler, ERP çözümleri, CRM hizmetleri, ön muhasebe, LMS",
+      "title": "Çözümlerimiz | AgotaSoft ERP, modüller ve hazır ürünler",
+      "description": "AgotaSoft ERP çekirdeği, yakında gelecek modüller, bugün kullanılabilen hazır ürünler ve özel yazılım hizmeti.",
+      "keywords": "AgotaSoft ERP, ERP modülleri, ön muhasebe, QR menü, özel yazılım",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/service",
@@ -2310,9 +2312,9 @@
     "/crm": {
       "path": "/crm",
       "label": "CRM",
-      "title": "AgotaSoft CRM | Müşteri İlişkilerinizi Güçlendirin",
-      "description": "Müşteri veritabanı, satış fırsatı takibi, pazarlama otomasyonu ve müşteri hizmetleri.",
-      "keywords": "CRM, müşteri ilişkileri, satış yönetimi, AgotaSoft CRM",
+      "title": "AgotaSoft CRM | Yakında: ERP ile aynı veride müşteri ve satış",
+      "description": "Müşteri, fırsat ve satış hattını ERP'deki cari kartla aynı veride tutmak için tasarlanan AgotaSoft CRM. Yakında; bekleme listesi açık.",
+      "keywords": "CRM, müşteri yönetimi, satış hattı, AgotaSoft CRM",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/crm",
@@ -2356,9 +2358,9 @@
     "/lms": {
       "path": "/lms",
       "label": "LMS",
-      "title": "AgotaSoft LMS | Kurumsal Eğitim ve Gelişim Platformunuz",
-      "description": "Ders yönetimi, online sınav, performans raporlama ve kurumsal eğitim.",
-      "keywords": "LMS, öğrenme yönetim sistemi, kurumsal eğitim, AgotaSoft LMS",
+      "title": "AgotaSoft LMS | Yakında: kurumsal eğitim ve sınav",
+      "description": "Ders, sınav, eğitim planı ve ilerleme raporlarını bir araya getirecek AgotaSoft LMS. Yakında; bekleme listesi açık.",
+      "keywords": "LMS, kurumsal eğitim, online sınav, AgotaSoft LMS",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/lms",
@@ -2379,9 +2381,9 @@
     "/pricing": {
       "path": "/pricing",
       "label": "Fiyatlandırma",
-      "title": "AgotaSoft Fiyatlandırma | ERP, CRM, Ön Muhasebe ve LMS Paketleri",
-      "description": "AgotaSoft yazılım çözümleri için uygun fiyat paketlerini keşfedin.",
-      "keywords": "AgotaSoft fiyat, ERP fiyat, CRM fiyat, yazılım paketleri",
+      "title": "Fiyatlandırma | AgotaSoft",
+      "description": "Yayındaki hazır ürünlerin başlangıç fiyatları; AgotaSoft ERP, CRM ve LMS için bekleme listesi. Online ödeme alınmaz, bizimle iletişime geçin.",
+      "keywords": "AgotaSoft fiyat, ön muhasebe fiyat, ERP bekleme listesi",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/pricing",
@@ -2425,8 +2427,8 @@
     "/team": {
       "path": "/team",
       "label": "Ekip",
-      "title": "AgotaSoft Ekip | Uzman Kadromuz",
-      "description": "AgotaSoft yazılım ekibi ve uzman kadromuz.",
+      "title": "Ekibimiz | AgotaSoft",
+      "description": "AgotaSoft'u geliştiren ekip.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2448,8 +2450,8 @@
     "/portfolio": {
       "path": "/portfolio",
       "label": "Referanslar",
-      "title": "AgotaSoft Referanslar | Projelerimiz",
-      "description": "AgotaSoft referansları ve tamamlanan projeler.",
+      "title": "Referanslar | AgotaSoft",
+      "description": "Müşterilerimiz için geliştirdiğimiz özel yazılım projeleri. Bunlar AgotaSoft ERP kurulumu değildir.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2471,8 +2473,8 @@
     "/faq": {
       "path": "/faq",
       "label": "SSS",
-      "title": "AgotaSoft SSS | Sıkça Sorulan Sorular",
-      "description": "AgotaSoft ürünleri hakkında sıkça sorulan sorular.",
+      "title": "Sıkça Sorulan Sorular | AgotaSoft",
+      "description": "AgotaSoft ERP'nin durumu, verilerin korunması, yayındaki ürünler, geçiş ve destek hakkında kısa ve açık cevaplar.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",

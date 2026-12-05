@@ -6,7 +6,7 @@ export const metadata = {
 	title: "Güvenlik ve KVKK | AgotaSoft ERP",
 	description: "Onay ilkesi, değiştirilemeyen denetim kaydı, rol izinleri ve şirketler arası veri izolasyonu. Neyi henüz yapmadığımızı da yazıyoruz.",
 	author: "AgotaSoft",
-	alternates: buildAlternates("/guvenlik", "tr", { onlyLocales: ["tr", "en"] }),
+	alternates: buildAlternates("/guvenlik", "tr"),
 	openGraph: { title: "Güvenlik ve KVKK | AgotaSoft ERP", description: "Onay ilkesi, değiştirilemeyen denetim kaydı, rol izinleri ve şirketler arası veri izolasyonu. Neyi henüz yapmadığımızı da yazıyoruz.", type: "website", url: "https://agotasoft.com/guvenlik" },
 	twitter: { card: "summary_large_image", title: "Güvenlik ve KVKK | AgotaSoft ERP", description: "Onay ilkesi, değiştirilemeyen denetim kaydı, rol izinleri ve şirketler arası veri izolasyonu. Neyi henüz yapmadığımızı da yazıyoruz." },
 };

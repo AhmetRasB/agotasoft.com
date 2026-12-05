@@ -7,12 +7,12 @@ import { buildAlternates } from "@/lib/i18n/config";
 export const metadata = {
 	alternates: buildAlternates("/team"),
 	title: "Ekibimiz | AgotaSoft",
-	description: "AgotaSoft ekibiyle tanışın.",
+	description: "AgotaSoft'u geliştiren ekip: iki kurucu ortak.",
 };
 function TeamPage() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.team.title" fallback="Ekibimiz" />} />
+			<BreadCrumb title={<CmsText path="pages.team.title" fallback="Ekibimiz" />} subtitle={<CmsText path="pages.team.hero_subtitle" fallback="" />} />
 			<TeamMembers />
 			<Faq />
 		</>

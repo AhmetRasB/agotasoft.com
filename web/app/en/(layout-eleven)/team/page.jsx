@@ -6,25 +6,25 @@ import TeamMembers from "@/components/team-page/TeamMembers";
 import { buildAlternates } from "@/lib/i18n/config";
 export const metadata = {
 	title: "Our Team | AgotaSoft",
-	description: "Our expert team leads businesses through digital transformation.",
+	description: "The team building AgotaSoft: two co-founders.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/team", "en"),
 	openGraph: {
 		title: "Our Team | AgotaSoft",
-		description: "Our expert team leads businesses through digital transformation.",
+		description: "The team building AgotaSoft: two co-founders.",
 		type: "website",
 		url: "https://agotasoft.com/en/team",
 	},
 	twitter: {
 		card: "summary_large_image",
 		title: "Our Team | AgotaSoft",
-		description: "Our expert team leads businesses through digital transformation.",
+		description: "The team building AgotaSoft: two co-founders.",
 	},
 };
 function TeamPage() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.team.title" fallback="Our Team" />} />
+			<BreadCrumb title={<CmsText path="pages.team.title" fallback="Our Team" />} subtitle={<CmsText path="pages.team.hero_subtitle" fallback="" />} />
 			<TeamMembers />
 			<Faq />
 		</>

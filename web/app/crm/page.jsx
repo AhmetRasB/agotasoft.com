@@ -1,14 +1,5 @@
-import Breadcrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import CrmContent from "@/components/product-pages/CrmContent";
+import AiBlocks from "@/components/ai/AiBlocks";
 
-function CRMPage() {
-	return (
-		<>
-			<Breadcrumb title={<CmsText path="pages.crm.title" fallback="AgotaSoft CRM Sistemi" />} />
-			<CrmContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="crm_ai" />;
 }
-
-export default CRMPage;

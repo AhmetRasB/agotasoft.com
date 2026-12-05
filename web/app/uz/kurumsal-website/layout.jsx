@@ -3,24 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	title: "AgotaSoft Korporativ veb-sayt | AgotaSoft",
-	description: "Professional korporativ veb-sayt dizayni va ishlab chiqish. Moslashuvchan, SEO'ga mos, boshqaruv paneli bilan yechimlar.",
+	title: "Korporativ sayt | Boshqaruv paneli bor, ko'p tilli korporativ sayt",
+	description: "Maxsus dizayn, boshqaruv paneli, ko'p tilli tuzilma va qidiruv tizimlari uchun asoslar bilan korporativ veb-sayt. Taklif olish uchun yozing.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/kurumsal-website", "uz"),
-	openGraph: {
-		title: "AgotaSoft Korporativ veb-sayt",
-		description: "Professional korporativ veb-sayt dizayni va ishlab chiqish. Moslashuvchan, SEO'ga mos, boshqaruv paneli bilan yechimlar.",
-		type: "website",
-		url: "https://agotasoft.com/uz/kurumsal-website",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft Korporativ veb-sayt",
-		description: "Professional korporativ veb-sayt dizayni va ishlab chiqish. Moslashuvchan, SEO'ga mos, boshqaruv paneli bilan yechimlar.",
-	},
+	openGraph: { title: "Korporativ sayt | Boshqaruv paneli bor, ko'p tilli korporativ sayt", description: "Maxsus dizayn, boshqaruv paneli, ko'p tilli tuzilma va qidiruv tizimlari uchun asoslar bilan korporativ veb-sayt. Taklif olish uchun yozing.", type: "website", url: "https://agotasoft.com/uz/kurumsal-website" },
+	twitter: { card: "summary_large_image", title: "Korporativ sayt | Boshqaruv paneli bor, ko'p tilli korporativ sayt", description: "Maxsus dizayn, boshqaruv paneli, ko'p tilli tuzilma va qidiruv tizimlari uchun asoslar bilan korporativ veb-sayt. Taklif olish uchun yozing." },
 };
 
-function CorporateWebsiteLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function CorporateWebsiteLayout({ children }) {
 	);
 }
 
-export default CorporateWebsiteLayout;
+export default PageLayout;

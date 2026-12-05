@@ -1,26 +1,17 @@
 import Footer from "@/components/home/home-one/footer";
 import Header from "@/components/home/home-one/header/multi-page";
-
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "AgotaSoft CRM System | AgotaSoft",
-	description: "Accelerate your business growth with a comprehensive customer database, sales opportunity tracking, marketing automation and customer service. Raise satisfaction, optimize sales performance.",
+	title: "AgotaSoft CRM | Coming soon: customers and sales on ERP data",
+	description: "AgotaSoft CRM is designed to keep customers, opportunities and the sales pipeline on the same data as the ERP. Coming soon; waiting list open.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/crm", "en"),
-	openGraph: {
-		title: "AgotaSoft CRM: Strengthen Customer Relationships, Grow Your Sales",
-		description: "Accelerate your business growth with a comprehensive customer database, sales opportunity tracking, marketing automation and customer service. Raise satisfaction, optimize sales performance.",
-		type: "website",
-		url: "https://agotasoft.com/en/crm",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft CRM System | AgotaSoft",
-		description: "Accelerate your business growth with a comprehensive customer database, sales opportunity tracking, marketing automation and customer service. Raise satisfaction, optimize sales performance.",
-	},
+	openGraph: { title: "AgotaSoft CRM | Coming soon: customers and sales on ERP data", description: "AgotaSoft CRM is designed to keep customers, opportunities and the sales pipeline on the same data as the ERP. Coming soon; waiting list open.", type: "website", url: "https://agotasoft.com/en/crm" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft CRM | Coming soon: customers and sales on ERP data", description: "AgotaSoft CRM is designed to keep customers, opportunities and the sales pipeline on the same data as the ERP. Coming soon; waiting list open." },
 };
 
-function CRMLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function CRMLayout({ children }) {
 	);
 }
 
-export default CRMLayout;
+export default PageLayout;

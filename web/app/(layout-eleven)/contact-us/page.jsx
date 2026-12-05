@@ -5,12 +5,12 @@ import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
 	alternates: buildAlternates("/contact-us"),
-	title: "AgotaSoft İletişim | Bizimle İletişime Geçin - Demo Talep Edin",
-	description: "AgotaSoft ERP, CRM, Ön Muhasebe ve LMS çözümleri hakkında bilgi almak, demo talep etmek için bizimle iletişime geçin.",
-	keywords: "AgotaSoft iletişim, demo talep, yazılım danışmanlığı, ERP demo, CRM demo",
+	title: "AgotaSoft İletişim | Bize ulaşın",
+	description: "Ürünlerimiz, erken erişim ya da projeleriniz için bizimle iletişime geçin.",
+	keywords: "AgotaSoft iletişim, erken erişim, AgotaSoft ERP",
 	author: "AgotaSoft",
 	openGraph: {
-		title: "AgotaSoft İletişim | Demo Talep Edin",
+		title: "AgotaSoft İletişim | Bize ulaşın",
 		description: "Yazılım çözümlerimiz hakkında bilgi almak için bizimle iletişime geçin.",
 		type: "website",
 		url: "https://agotasoft.com/contact-us",
@@ -20,7 +20,7 @@ export const metadata = {
 function ContactUs() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.contact.title" fallback="İletişim" />} />
+			<BreadCrumb title={<CmsText path="pages.contact.title" fallback="İletişim" />} subtitle={<CmsText path="pages.contact.hero_subtitle" fallback="" />} />
 			<ContactContent />
 		</>
 	);

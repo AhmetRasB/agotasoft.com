@@ -2,6 +2,7 @@
 
 import SingleTeamMember from "./SingleTeamMember";
 import { useCms } from "@/hooks/useCms";
+import { SectionHead } from "@/components/ai/shared";
 
 export default function TeamMembers() {
 	const cms = useCms();
@@ -10,15 +11,10 @@ export default function TeamMembers() {
 	const members = columns.flat();
 
 	return (
-		<section className="agf-section">
+		<section className="agf-section ai-band">
 			<div className="agf-container">
-				<div className="agf-platform-head">
-					<h2 className="agf-headline agf-h2">{page.hero_title}</h2>
-					<p className="agf-lede" style={{ margin: "12px auto 0" }}>
-						{page.hero_subtitle}
-					</p>
-				</div>
-				<div className="agf-grid agf-grid--4">
+				<SectionHead title={page.hero_title} />
+				<div className="ai-team">
 					{members.map((item, index) => (
 						<SingleTeamMember key={item.name + index} member={item} />
 					))}

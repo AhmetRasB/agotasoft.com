@@ -117,39 +117,6 @@
 			1200
 		]
 	},
-	"/images/portfolio/ozsim-iplik.png": {
-		"w": 1200,
-		"h": 800,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
-	"/images/portfolio/ronex-tekstil.png": {
-		"w": 1200,
-		"h": 800,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
-	"/images/portfolio/simad-brode.png": {
-		"w": 1200,
-		"h": 800,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
 	"/images/products/karlilik/dashboard.webp": {
 		"w": 1600,
 		"h": 900,

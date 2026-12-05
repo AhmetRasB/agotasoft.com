@@ -3,24 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	title: "AgotaSoft Mobil ştrih-kod ulgamy | AgotaSoft",
-	description: "Ammar we dükanlaryňyzda ätiýaçlyk sanawyny, giriş-çykyşy we ätiýaçlyk yzarlamasyny mobil ştrih-kod skanerleri bilen çaltlandyryň.",
+	title: "Mobil ştrih-kod ulgamy | Ýakynda: telefon bilen inwentarizasiýa",
+	description: "Telefonyň kamerasy bilen inwentarizasiýa, kabul etmek, iberiş we geçirim. Inwentarizasiýa tapawudy ERP-de tassyklama düşýär. Ýakynda; garaşylýanlaryň sanawy açyk.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/mobil-barkod", "tk"),
-	openGraph: {
-		title: "AgotaSoft Mobil ştrih-kod ulgamy",
-		description: "Ammar we dükanlaryňyzda ätiýaçlyk sanawyny, giriş-çykyşy we ätiýaçlyk yzarlamasyny mobil ştrih-kod skanerleri bilen çaltlandyryň.",
-		type: "website",
-		url: "https://agotasoft.com/tk/mobil-barkod",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft Mobil ştrih-kod ulgamy",
-		description: "Ammar we dükanlaryňyzda ätiýaçlyk sanawyny, giriş-çykyşy we ätiýaçlyk yzarlamasyny mobil ştrih-kod skanerleri bilen çaltlandyryň.",
-	},
+	openGraph: { title: "Mobil ştrih-kod ulgamy | Ýakynda: telefon bilen inwentarizasiýa", description: "Telefonyň kamerasy bilen inwentarizasiýa, kabul etmek, iberiş we geçirim. Inwentarizasiýa tapawudy ERP-de tassyklama düşýär. Ýakynda; garaşylýanlaryň sanawy açyk.", type: "website", url: "https://agotasoft.com/tk/mobil-barkod" },
+	twitter: { card: "summary_large_image", title: "Mobil ştrih-kod ulgamy | Ýakynda: telefon bilen inwentarizasiýa", description: "Telefonyň kamerasy bilen inwentarizasiýa, kabul etmek, iberiş we geçirim. Inwentarizasiýa tapawudy ERP-de tassyklama düşýär. Ýakynda; garaşylýanlaryň sanawy açyk." },
 };
 
-function MobilBarkodLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function MobilBarkodLayout({ children }) {
 	);
 }
 
-export default MobilBarkodLayout;
+export default PageLayout;
