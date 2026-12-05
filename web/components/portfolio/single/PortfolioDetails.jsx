@@ -1,99 +1,92 @@
 "use client";
 
-import CmsImg from "@/components/cms/CmsImg";
 import { useCmsItem } from "@/hooks/useCmsItem";
+import { useLocale } from "@/hooks/useLocale";
+import { Tag } from "@/components/ai/shared";
+
+// Client project detail. No screenshots: the old visuals described these custom projects as ERP
+// installations, which they are not.
+export const PORTFOLIO_LABELS = {
+	tr: { client: "Müşteri", work: "Yaptığımız iş", status: "Durum", site: "Web sitesi", visit: "Siteyi aç", summary: "Proje özeti", objective: "Amaç", scope: "Kapsam", sector: "Sektör", notes: "Notlar", feedback: "Müşteri görüşü", related: "Diğer projeler", more: "Projeyi incele" },
+	en: { client: "Client", work: "What we built", status: "Status", site: "Website", visit: "Open site", summary: "Project summary", objective: "Goal", scope: "Scope", sector: "Sector", notes: "Notes", feedback: "Client feedback", related: "Other projects", more: "View project" },
+	ru: { client: "Клиент", work: "Что мы сделали", status: "Статус", site: "Сайт", visit: "Открыть сайт", summary: "О проекте", objective: "Цель", scope: "Объём работ", sector: "Отрасль", notes: "Заметки", feedback: "Отзыв клиента", related: "Другие проекты", more: "Подробнее о проекте" },
+	uz: { client: "Mijoz", work: "Biz nima qildik", status: "Holat", site: "Veb-sayt", visit: "Saytni ochish", summary: "Loyiha haqida", objective: "Maqsad", scope: "Ko'lam", sector: "Soha", notes: "Izohlar", feedback: "Mijoz fikri", related: "Boshqa loyihalar", more: "Loyihani ko'rish" },
+	tk: { client: "Müşderi", work: "Eden işimiz", status: "Ýagdaýy", site: "Web sahypa", visit: "Sahypany açmak", summary: "Taslama barada", objective: "Maksat", scope: "Gerim", sector: "Pudak", notes: "Bellikler", feedback: "Müşderiniň pikiri", related: "Beýleki taslamalar", more: "Taslamany görmek" },
+};
 
 function PortfolioDetails({ itemSlug }) {
 	const item = useCmsItem("portfolio", itemSlug);
+	const locale = useLocale();
+	const t = PORTFOLIO_LABELS[locale] || PORTFOLIO_LABELS.tr;
+	const [kind, ...rest] = String(item.category_label || "").split("·");
+	const detail = rest.join("·").trim();
+	const sections = [
+		[t.objective, item.objective],
+		[t.scope, item.scope],
+		[t.sector, item.audience],
+		[t.notes, item.research],
+	].filter(([, text]) => text);
 
 	return (
-		<section className="agf-section--tight">
-			<div className="agf-container">
-				<h2 className="agf-headline agf-h2" style={{ marginBottom: 28 }}>
-					{item.title}
-				</h2>
-				<div className="agf-browser-frame" style={{ margin: "0 0 32px" }}>
-					<div className="agf-browser-bar">
-						<span className="agf-browser-dot"></span>
-						<span className="agf-browser-dot"></span>
-						<span className="agf-browser-dot"></span>
-					</div>
-					<CmsImg src={item.image} alt={item.title || "Image"} width={1200} height={800} />
-				</div>
-
-				<div className="agf-grid agf-grid--4" style={{ marginBottom: 32 }}>
-					<div>
-						<p className="agf-small" style={{ color: "var(--ink-faint)", marginBottom: 4 }}>
-							Müşteri
-						</p>
-						<p className="agf-meta-value">{item.client || item.title}</p>
-					</div>
-					<div>
-						<p className="agf-small" style={{ color: "var(--ink-faint)", marginBottom: 4 }}>
-							Kullanılan Çözüm
-						</p>
-						<p className="agf-meta-value">{item.services || item.category_label || "AgotaSoft ERP"}</p>
-					</div>
-					<div>
-						<p className="agf-small" style={{ color: "var(--ink-faint)", marginBottom: 4 }}>
-							Durum
-						</p>
-						<p className="agf-meta-value">{item.date || "Devam eden proje"}</p>
-					</div>
-					{item.website ? (
-						<div>
-							<p className="agf-small" style={{ color: "var(--ink-faint)", marginBottom: 4 }}>
-								Web Sitesi
-							</p>
-							<a href={item.website} target="_blank" rel="noopener noreferrer" className="agf-btn agf-btn--ghost agf-btn--sm">
-								Siteyi Görüntüle
-							</a>
+		<section className="agf-section ai-band">
+			<div className="agf-container ai-split ai-split--text">
+				<div className="ai-split-text">
+					{detail ? <Tag>{kind.trim()}</Tag> : null}
+					{item.overview ? (
+						<>
+							<h2 className="agf-headline ai-h2" style={{ marginTop: 16 }}>
+								{t.summary}
+							</h2>
+							<p className="ai-sub">{item.overview}</p>
+						</>
+					) : null}
+					{sections.length ? (
+						<div className="ai-two" style={{ marginTop: 32 }}>
+							{sections.map(([title, text]) => (
+								<div className="ai-card" key={title}>
+									<h3>{title}</h3>
+									<p>{text}</p>
+								</div>
+							))}
+						</div>
+					) : null}
+					{item.feedback ? (
+						<div className="ai-card" style={{ marginTop: 24 }}>
+							<h3>{t.feedback}</h3>
+							<p>{item.feedback}</p>
 						</div>
 					) : null}
 				</div>
-
-				{item.overview ? (
-					<div style={{ marginBottom: 24 }}>
-						<h3 className="agf-h3">Proje Özeti</h3>
-						<p>{item.overview}</p>
-					</div>
-				) : null}
-
-				{item.objective || item.scope || item.audience || item.research ? (
-					<div className="agf-grid agf-grid--2" style={{ marginBottom: 24 }}>
-						{item.objective ? (
-							<div className="agf-card">
-								<h4>1. Amaç</h4>
-								<p>{item.objective}</p>
+				<div className="ai-card ai-aside">
+					<dl className="ai-facts">
+						<div>
+							<dt>{t.client}</dt>
+							<dd>{item.client || item.title}</dd>
+						</div>
+						{detail || kind ? (
+							<div>
+								<dt>{t.work}</dt>
+								<dd>{detail || kind}</dd>
 							</div>
 						) : null}
-						{item.scope ? (
-							<div className="agf-card">
-								<h4>2. Kapsam</h4>
-								<p>{item.scope}</p>
+						{item.date ? (
+							<div>
+								<dt>{t.status}</dt>
+								<dd>{item.date}</dd>
 							</div>
 						) : null}
-						{item.audience ? (
-							<div className="agf-card">
-								<h4>3. Sektör</h4>
-								<p>{item.audience}</p>
+						{item.website ? (
+							<div>
+								<dt>{t.site}</dt>
+								<dd>
+									<a className="ai-link" href={item.website} target="_blank" rel="noopener noreferrer">
+										{t.visit} <i className="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+									</a>
+								</dd>
 							</div>
 						) : null}
-						{item.research ? (
-							<div className="agf-card">
-								<h4>4. Notlar</h4>
-								<p>{item.research}</p>
-							</div>
-						) : null}
-					</div>
-				) : null}
-
-				{item.feedback ? (
-					<div className="agf-card" style={{ background: "var(--bg-soft)" }}>
-						<h3 className="agf-h3">Müşteri Görüşü</h3>
-						<p>{item.feedback}</p>
-					</div>
-				) : null}
+					</dl>
+				</div>
 			</div>
 		</section>
 	);

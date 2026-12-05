@@ -3,24 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	title: "AgotaSoft Mobil shtrix-kod tizimi | AgotaSoft",
-	description: "Ombor va do'konlaringizda inventarizatsiya, kirim-chiqim va zaxira kuzatuvini mobil shtrix-kod skanerlari bilan tezlashtiring.",
+	title: "Mobil Barkod | Tez orada: telefon bilan inventarizatsiya",
+	description: "Telefon kamerasi bilan inventarizatsiya, kirim-chiqim va ko'chirish. Inventarizatsiya farqi ERPda tasdiqlashga tushadi. Tez orada; kutish ro'yxati ochiq.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/mobil-barkod", "uz"),
-	openGraph: {
-		title: "AgotaSoft Mobil shtrix-kod tizimi",
-		description: "Ombor va do'konlaringizda inventarizatsiya, kirim-chiqim va zaxira kuzatuvini mobil shtrix-kod skanerlari bilan tezlashtiring.",
-		type: "website",
-		url: "https://agotasoft.com/uz/mobil-barkod",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft Mobil shtrix-kod tizimi",
-		description: "Ombor va do'konlaringizda inventarizatsiya, kirim-chiqim va zaxira kuzatuvini mobil shtrix-kod skanerlari bilan tezlashtiring.",
-	},
+	openGraph: { title: "Mobil Barkod | Tez orada: telefon bilan inventarizatsiya", description: "Telefon kamerasi bilan inventarizatsiya, kirim-chiqim va ko'chirish. Inventarizatsiya farqi ERPda tasdiqlashga tushadi. Tez orada; kutish ro'yxati ochiq.", type: "website", url: "https://agotasoft.com/uz/mobil-barkod" },
+	twitter: { card: "summary_large_image", title: "Mobil Barkod | Tez orada: telefon bilan inventarizatsiya", description: "Telefon kamerasi bilan inventarizatsiya, kirim-chiqim va ko'chirish. Inventarizatsiya farqi ERPda tasdiqlashga tushadi. Tez orada; kutish ro'yxati ochiq." },
 };
 
-function MobilBarkodLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function MobilBarkodLayout({ children }) {
 	);
 }
 
-export default MobilBarkodLayout;
+export default PageLayout;

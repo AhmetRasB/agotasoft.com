@@ -1,6 +1,7 @@
 "use client";
 
 import { useCms } from "@/hooks/useCms";
+import { SectionHead } from "@/components/ai/shared";
 
 export default function ContactExtras() {
 	const cms = useCms();
@@ -41,32 +42,21 @@ export default function ContactExtras() {
 
 	return (
 		<>
-			<section className="agf-section" style={{ background: "var(--bg-soft)" }}>
+			<section className="agf-section ai-band">
 				<div className="agf-container">
-					<div className="agf-platform-head">
-						<h2 className="agf-headline agf-h2">{page.quick_title || "Hızlı İletişim Seçenekleri"}</h2>
-						<p className="agf-lede" style={{ margin: "12px auto 0" }}>
-							{page.quick_subtitle || "Size en uygun iletişim yöntemini seçin"}
-						</p>
-					</div>
-					<div className="agf-grid agf-grid--3">
+					<SectionHead title={page.quick_title || "Diğer yollar"} subtitle={page.quick_subtitle} />
+					<div className={options.length === 3 ? "ai-grid3" : "ai-two"}>
 						{options.map((opt) => (
-							<div className="agf-contact-option" key={opt.title}>
-								<div className="agf-card-icon" style={{ margin: "0 auto 16px" }}>
+							<a className="ai-card ai-trust" href={opt.href} key={opt.title} {...(opt.external ? { target: "_blank", rel: "noreferrer" } : {})}>
+								<span className="ai-icon" aria-hidden="true">
 									<i className={opt.icon}></i>
-								</div>
-								<h3 className="agf-contact-option-title">{opt.title}</h3>
-								<p className="agf-small" style={{ marginBottom: 18 }}>
-									{opt.text}
-								</p>
-								<a
-									href={opt.href}
-									className="agf-btn agf-btn--ghost agf-btn--sm"
-									{...(opt.external ? { target: "_blank", rel: "noreferrer" } : {})}
-								>
-									{opt.button}
-								</a>
-							</div>
+								</span>
+								<h3>{opt.title}</h3>
+								<p>{opt.text}</p>
+								<span className="ai-link">
+									{opt.button} <i className="fas fa-arrow-right" aria-hidden="true"></i>
+								</span>
+							</a>
 						))}
 					</div>
 				</div>

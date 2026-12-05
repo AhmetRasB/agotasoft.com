@@ -24,7 +24,7 @@ export const metadata = {
 function ContactUs() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.contact.title" fallback="Контакты" />} />
+			<BreadCrumb title={<CmsText path="pages.contact.title" fallback="Контакты" />} subtitle={<CmsText path="pages.contact.hero_subtitle" fallback="" />} />
 			<ContactContent />
 		</>
 	);

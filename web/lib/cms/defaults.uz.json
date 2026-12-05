@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. Barcha huquqlar himoyalangan.",
-    "header_cta": "Demo so'rash",
+    "header_cta": "Bog'lanish",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Boshlash",
     "social_twitter": "",
@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP o'rnatilishi qancha vaqt oladi?",
-      "answer": "Kompaniyangiz hajmi va modullar soniga qarab, o'rnatish odatda 2-4 hafta ichida yakunlanadi. Bu jarayonga ma'lumotlarni ko'chirish, foydalanuvchilarni o'qitish va integratsiya testlari ham kiradi.",
-      "column": "1"
+      "question": "AgotaSoft ERPdan bugun foydalana olamanmi?",
+      "answer": "Hozircha yo'q. AgotaSoft ERP pilot bosqichida; V1 2027-yil martida chiqadi. Erta kirish uchun aloqa shakli orqali yozing.",
+      "column": "1",
+      "title": "AgotaSoft ERPdan bugun foydalana olamanmi?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Mavjud tizimimizdagi ma'lumotlarni AgotaSoft'ga ko'chirish mumkinmi?",
-      "answer": "Ha. Excel, mavjud ERP/buxgalteriya dasturlari va boshqa manbalardan joriy hisob, ombor, hisob-faktura va mijozlar ma'lumotlarini xavfsiz tarzda ko'chiramiz. Ko'chirish jarayonini mutaxassis jamoamiz boshqaradi.",
-      "column": "1"
+      "question": "\"AI-native ERP\" nimani anglatadi?",
+      "answer": "Bank moslashtirish, kiruvchi e-hujjatlar, to'lov eslatmalari va oy oxiri kabi takrorlanadigan ishlarni agentlar tayyorlaydi; siz tasdiqlaysiz. Tasdiqsiz birorta qator ham yozilmaydi.",
+      "column": "1",
+      "title": "\"AI-native ERP\" nimani anglatadi?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Ma'lumotlarimiz qanchalik xavfsiz?",
-      "answer": "Ma'lumotlar SSL shifrlash orqali uzatiladi. Ma'lumotlar qanday qayta ishlanishi va saqlanishi Maxfiylik siyosatimizda tushuntirilgan.",
-      "column": "1"
+      "question": "Ma'lumotlarim qanday himoyalanadi?",
+      "answer": "Har bir kompaniyaning ma'lumotlari alohida saqlanadi, kirish rol ruxsatlari bilan cheklanadi. Tafsilotlar va nimani hali qilmaganimiz Xavfsizlik va KVKK sahifasida.",
+      "column": "1",
+      "title": "Ma'lumotlarim qanday himoyalanadi?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Sun'iy intellekt yordamini o'chirib qo'yish mumkinmi?",
-      "answer": "Ha. AgotaSoft yechimlari ham AI yordamida, ham klassik rejimda ishlaydi. AI tavsiyalari, avtomatlashtirishlar va aqlli hisobot butunlay ixtiyoriy — xohlasangiz tizimni to'liq qo'lda boshqarishingiz mumkin.",
-      "column": "1"
+      "question": "Qaysi mahsulotlaringiz bugun ishga tushirilgan?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) va Planlayalim. CRM, LMS va Mobil Barkod tez orada.",
+      "column": "1",
+      "title": "Qaysi mahsulotlaringiz bugun ishga tushirilgan?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Qanday to'lov usullarini qo'llab-quvvatlaysiz?",
-      "answer": "Oylik yoki yillik obuna bo'yicha bank kartasi va bank o'tkazmasi orqali to'lovni qabul qilamiz. Korporativ paketlarda hisob-faktura asosida to'lov imkoniyati ham mavjud.",
-      "column": "2"
+      "question": "Hozirgi dasturimdan o'ta olamanmi?",
+      "answer": "AgotaSoft ERPda boshlang'ich qoldiqlar va ochiq pozitsiyalarni ko'chirish V1 maqsadlari qatoriga kiradi. Qaysi dasturdan foydalanayotganingizni shaklda ko'rsating.",
+      "column": "1",
+      "title": "Hozirgi dasturimdan o'ta olamanmi?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Nechta foydalanuvchi bilan boshlash mumkin?",
-      "answer": "1 foydalanuvchidan boshlab, biznesingiz o'sishi bilan foydalanuvchilar sonini istalgan vaqtda oshirishingiz mumkin. Paket tafsilotlari uchun narxlar sahifamizni ko'ring.",
-      "column": "2"
-    },
-    {
-      "question": "Turkiya e-hisob-faktura (GİB) integratsiyasi bormi?",
-      "answer": "AgotaSoft buxgalteriyasida hisob-fakturalar tizim ichida chiqariladi va har biriga hujjat turi (e-hisob-faktura, e-arxiv yoki qog'oz) belgilanishi mumkin. Hisob-fakturalarni GİB'ga to'g'ridan-to'g'ri yuboradigan integrator ulanishi hozircha yo'q.",
-      "column": "2"
-    },
-    {
-      "question": "Qo'llab-quvvatlash xizmati qanday ishlaydi?",
-      "answer": "Barcha mijozlarimizga elektron pochta va telefon orqali yordam ko'rsatamiz. O'rnatishdan so'ng jamoangiz uchun bepul o'qitish o'tkazamiz.",
-      "column": "2"
+      "question": "To'lov olasizmi?",
+      "answer": "Yo'q, hozir to'lov olmayapmiz. Narxi ochiq mahsulotlarda narxni ko'rishingiz mumkin; sotib olish o'rniga biz bilan bog'laning.",
+      "column": "2",
+      "title": "To'lov olasizmi?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Bepul demo yoki sinov muddati bormi?",
-      "answer": "Ha, barcha mahsulotlarimiz uchun bepul demo so'rashingiz va karta ma'lumotlarisiz tizimni sinab ko'rishingiz mumkin. Sinov muddati mahsulotga qarab 14-30 kun oralig'ida.",
-      "column": "2"
+      "answer": "Ishga tushirilgan mahsulotlarimizning ko'pchiligida bepul demo yoki sinov muddati bor; muddat mahsulotga qarab farq qiladi. AgotaSoft ERP pilot bosqichida: erta kirish uchun biz bilan bog'laning.",
+      "column": "2",
+      "title": "Bepul demo yoki sinov muddati bormi?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil qurilmalardan foydalanish mumkinmi?",
-      "answer": "Ha, barcha AgotaSoft mahsulotlari brauzer orqali mobil qurilmalarga mos ishlaydi; ERP va CRM uchun alohida mobil ilovalar ham mavjud.",
-      "column": "2"
+      "question": "E-Fatura va GİB integratsiyasi bormi?",
+      "answer": "Ön Muhasebeda har bir hisob-fakturaga hujjat turi (e-Fatura — elektron hisob-faktura, e-Arşiv yoki qog'oz) belgilanadi; hujjatlarni GİBga (Turkiya soliq ma'muriyati) to'g'ridan-to'g'ri yuboradigan integrator ulanishi yo'q. AgotaSoft ERP V1 da hujjatlar GİB portaliga qo'lda yuklanadi va kuzatiladi; integrator ulanishi keyingi versiyada.",
+      "column": "2",
+      "title": "E-Fatura va GİB integratsiyasi bormi?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan foydalana olamanmi?",
+      "answer": "Ön Muhasebening iOS ilovasi va veb-paneli bor. AgotaSoft ERPda tasdiqlash uchun mobil ekran V1 dizayniga kiritilgan.",
+      "column": "2",
+      "title": "Telefondan foydalana olamanmi?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Qo'llab-quvvatlash qanday ishlaydi?",
+      "answer": "info@agotasoft.com va telefon orqali bog'lanishingiz mumkin; savollaringizga asoschilar javob beradi. Muayyan javob berish muddatini kafolatlamaymiz.",
+      "column": "2",
+      "title": "Qo'llab-quvvatlash qanday ishlaydi?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Aloqa",
       "hero_title": "Biz bilan bog'laning",
-      "hero_subtitle": "AgotaSoft dasturiy yechimlari haqida batafsil ma'lumot olish, demo so'rash yoki loyihalaringizni muhokama qilish uchun biz bilan bog'laning.",
-      "form_title": "Demo so'rov shakli",
-      "form_intro": "Quyidagi shaklni to'ldirib, bepul demo so'rashingiz yoki mutaxassis jamoamiz bilan uchrashuv belgilashingiz mumkin.",
-      "quick_title": "Tezkor aloqa variantlari",
-      "quick_subtitle": "Sizga qulay bo'lgan aloqa usulini tanlang",
+      "hero_subtitle": "Mahsulotlarimiz, erta kirish yoki loyiha haqida yozing.",
+      "form_title": "Aloqa shakli",
+      "form_intro": "Shaklni to'ldiring, tez orada siz bilan bog'lanamiz. Biz to'lov qabul qilmayapmiz; narxlar va erta kirish haqida ham shu yerda so'rashingiz mumkin.",
+      "quick_title": "Boshqa yo'llar",
+      "quick_subtitle": "Shakl o'rniga to'g'ridan-to'g'ri bog'lanmoqchi bo'lsangiz.",
       "chat_title": "Jonli qo'llab-quvvatlash",
       "chat_text": "Onlayn chat orqali darhol yordam oling",
       "chat_button": "Chatni boshlash",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Jamoamiz",
-      "hero_title": "Muvaffaqiyatimiz ortidagi jamoa",
-      "hero_subtitle": "Mutaxassis jamoamiz bilan kompaniyalarning raqamli transformatsiyasiga yo'l boshlaymiz.",
+      "hero_title": "AgotaSoft'ni yaratayotgan jamoa",
+      "hero_subtitle": "Biz ikki hammuassisdan iborat kichik jamoamiz. Mahsulotlarni o'zimiz loyihalaymiz, yozamiz va qo'llab-quvvatlaymiz.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Loyihalarimiz",
-      "hero_title": "Loyihalarimiz va yakunlangan ishlarimiz",
+      "hero_title": "Mijozlarimiz uchun qilgan loyihalarimiz",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bular buyurtma asosidagi dasturiy loyihalar, AgotaSoft ERP o'rnatilishi emas.",
+      "more_label": "Loyihani ko'rish"
     },
     "blog": {
       "title": "Blog",
@@ -2093,6 +2125,1568 @@
       "cta_secondary_link_url": "https://qrmenu.agotasoft.com/",
       "slug": "adisyon-qr",
       "id": "adisyon-qr"
+    },
+    "home_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 2027-yil mart",
+        "title": "Tasdiqsiz birorta qator ham yozmaydigan ERP.",
+        "subtitle": "AgotaSoft ERPda agentlar bank, e-hujjat, to'lovlarni undirish va oy oxiri ishlarini tayyorlaydi. Siz tasdiqlaysiz va saqlashdan oldin daftarga ta'sirini ko'rasiz.",
+        "cta_primary": "Erta kirish uchun bog'laning",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "Agentlarni ko'rish",
+        "cta_secondary_url": "#ajanlar",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP umumiy ko'rinish ekrani: kassa, debitorlik va kreditorlik qarzlari, kutilayotgan ishlar",
+        "caption": "Dizayn namoyishi · namunaviy ma'lumotlar",
+        "queue": {
+          "title": "Tasdiqlash navbati",
+          "count": "3 ta taklif",
+          "approve": "Tasdiqlash",
+          "items": [
+            {
+              "agent": "Bank",
+              "text": "14 ta tushum 14 ta hisob-faktura bilan moslashtirildi"
+            },
+            {
+              "agent": "e-Hujjat",
+              "text": "Kuzey Ambalaj · xarid hisob-fakturasi yozuvi"
+            },
+            {
+              "agent": "Undirish",
+              "text": "Deniz Yapı'ga 2-eslatma"
+            }
+          ]
+        },
+        "ledger": {
+          "title": "Daftarga ta'siri",
+          "subtitle": "Taklif qilingan jurnal yozuvi · tasdiqlangach yoziladi",
+          "account": "Hisob",
+          "debit": "Debet",
+          "credit": "Kredit",
+          "lines": [
+            {
+              "code": "153.01",
+              "name": "Tovarlar",
+              "debit": "72.000,00",
+              "credit": ""
+            },
+            {
+              "code": "191.01",
+              "name": "Hisobga olinadigan QQS",
+              "debit": "14.400,00",
+              "credit": ""
+            },
+            {
+              "code": "320",
+              "name": "Yetkazib beruvchilar · Kuzey Ambalaj",
+              "debit": "",
+              "credit": "86.400,00"
+            }
+          ],
+          "total": "Yozuv muvozanatda"
+        },
+        "ask": {
+          "title": "So'rang",
+          "question": "Bu oy kim eng kech to'ladi?",
+          "answer": "Deniz Yapı: o'rtacha 23 kun kechikish, ochiq qoldiq ₺48.200. Manba: kontragent ko'chirmasi, 1–30-noyabr."
+        }
+      },
+      "how": {
+        "eyebrow": "Qanday ishlaydi",
+        "title": "Agent tayyorlaydi, siz qaror qilasiz",
+        "steps": [
+          {
+            "title": "Agent tayyorlaydi",
+            "text": "Bank operatsiyasi, kiruvchi hisob-faktura yoki to'lov muddati kelganda tegishli agent ishni o'z zimmasiga oladi va taklif tayyorlaydi."
+          },
+          {
+            "title": "Siz tasdiqlaysiz",
+            "text": "Taklif asosi bilan birga tasdiqlash navbatiga tushadi. Uni tahrirlaysiz, tasdiqlaysiz yoki rad etasiz."
+          },
+          {
+            "title": "Ta'siri ko'rinadi",
+            "text": "Saqlashdan oldin daftarga ta'sirini ko'rasiz. Har bir tasdiq audit jurnaliga yoziladi; kerak bo'lsa, teskari yozuv bilan bekor qilinadi."
+          }
+        ]
+      },
+      "agents": {
+        "eyebrow": "Agentlar",
+        "title": "Birinchi to'lqin agentlari",
+        "subtitle": "Har bir agent bitta ishni o'z zimmasiga oladi: ma'lumotni yig'adi, taklifni tayyorlaydi va asosini yozib qo'yadi. Qaror sizda qoladi.",
+        "badge": "Ishlab chiqilmoqda",
+        "trigger_label": "Qachon ishga tushadi",
+        "prepares_label": "Nima tayyorlaydi",
+        "approval_label": "Tasdiqlash",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agenti",
+            "text": "Bank operatsiyalarini hisob-fakturalar va kontragentlar bilan solishtiradi.",
+            "trigger": "Bank ko'chirmasi import qilinganda",
+            "prepares": "Moslashtirish takliflari, xarajat va komissiya yozuvi qoralamasi",
+            "approval": "Siz tasdiqlaganingizdan keyin saqlanadi; qoidaga mos operatsiyalar ommaviy tasdiqlashga keladi"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Kiruvchi e-hujjat agenti",
+            "text": "Kiruvchi e-Fatura (elektron hisob-faktura) va cheklarni o'qib, yozuvni tayyorlaydi.",
+            "trigger": "Kiruvchi qutiga e-Fatura, e-Arşiv hisob-fakturasi yoki chek tushganda",
+            "prepares": "Hisob kodlari ko'rsatilgan jurnal yozuvi taklifi, tovar kartochkasi bilan moslik, takroriy hujjat haqida ogohlantirish",
+            "approval": "Taklif qilingan yozuvni ko'rib chiqasiz va «Tasdiqlash va saqlash» tugmasini bosasiz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Davrni yopish va maslahatchi agenti",
+            "text": "Oy oxirini SMMM (moliyaviy maslahatchi) uchun tayyorlaydi.",
+            "trigger": "Davr oxiri yaqinlashganda yoki maslahatchi izoh qoldirganda",
+            "prepares": "Yopish nazorat ro'yxati, KDV (QQS) hisob-kitobini oldindan ko'rish, yetishmayotgan hujjatlar ro'yxati",
+            "approval": "Davrni faqat vakolatli shaxs yopadi"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "To'lovlarni undirish agenti",
+            "text": "Muddati kelgan debitorlik qarzini eslatadi va to'lov va'dasini kuzatib boradi.",
+            "trigger": "To'lov muddati kelganda va mijoz javob berganda",
+            "prepares": "Bosqichma-bosqich eslatma xabari, to'lov va'dasi yozuvi, savdo vakili uchun tashrif vazifasi",
+            "approval": "Har bir xabar sizning tasdig'ingiz bilan yuboriladi"
+          }
+        ],
+        "next": {
+          "badge": "Keyingi to'lqin",
+          "title": "Shartli buyurtma agenti",
+          "text": "Tovar qoldig'i chegaradan pastga tushganda va narx shartingiz bajarilganda buyurtma qoralamasini tayyorlaydi."
+        },
+        "principle_title": "Tamoyil",
+        "principle": "Agentlar tasdiqsiz daftarga yozmaydi. Har bir taklif asosi va daftarga ta'siri bilan keladi. Har bir amal kim tasdiqlagani bilan birga audit jurnaliga yoziladi; kerak bo'lsa, teskari yozuv (storno) bilan bekor qilinadi."
+      },
+      "tour": {
+        "eyebrow": "Mahsulot bilan tanishuv",
+        "title": "Ekranlar V1 dizaynidan",
+        "subtitle": "Ofisda klaviatura bilan, joylarda telefon bilan. Quyidagi tasvirlar V1 dizaynidan olingan va namunaviy ma'lumotlarni o'z ichiga oladi.",
+        "caption": "Dizayn namoyishi · namunaviy ma'lumotlar",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Kiruvchi quti",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Kiruvchi quti ekrani: kiruvchi e-Fatura uchun taklif qilingan jurnal yozuvi va uning asosi",
+            "text": "Kiruvchi hujjat uchun taklif qilingan yozuv, uning asosi va o'xshash oldingi yozuvlar bitta ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank ekrani: bank operatsiyalari va moslashtirish takliflari",
+            "text": "Chapda operatsiyalar, o'ngda moslashtirish takliflari. Qoidaga moslari ommaviy tasdiqlashga keladi."
+          },
+          {
+            "key": "sor",
+            "label": "So'rang",
+            "image": "/images/ai/sor.png",
+            "alt": "So'rang ekrani: oddiy tildagi savol va jadval ko'rinishidagi javob",
+            "text": "Ma'lumotlaringizga oddiy tilda savol bering; javob hisob-kitob manbasi bilan keladi."
+          },
+          {
+            "key": "aysonu",
+            "label": "Oy oxiri",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Oy oxirini yopish ekrani: nazorat ro'yxati va holatlar",
+            "text": "Yopish ro'yxati nima tugaganini va nima kutayotganini ko'rsatadi."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil tasdiqlash",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefondagi tasdiqlash navbati ekrani",
+            "text": "Biznes egasi tasdiqni telefondan beradi; har bir kartochkada daftarga ta'siri yozilgan.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modullar",
+        "title": "Bitta ERP, ehtiyojga qarab yoqiladigan modullar",
+        "subtitle": "Qo'shimcha mahsulotlarimiz alohida dasturlar emas, balki o'sha ERPning litsenziyalangan modullari. Yagona ma'lumotlar bazasi, yagona ruxsatlar tizimi, bir xil agent infratuzilmasi.",
+        "core_title": "ERP yadrosi",
+        "core_badge": "V1 da",
+        "core": [
+          "Sotuv hisob-fakturasi va klaviatura bilan tez hisob-faktura chiqarish",
+          "Kontragentlar, to'lovlarni undirish va to'lovlar",
+          "Mahsulot, tovar qoldig'i, ombor va inventarizatsiya",
+          "Xarid hisob-fakturalari va tovar qabuli",
+          "Bank va kassa operatsiyalarini moslashtirish",
+          "Jurnal, aylanma qaydnoma va QQS hisob-kitobi",
+          "Hisobotlar va So'rang",
+          "Maslahatchi uchun eksport",
+          "Shtrix-kodli dala ekranlari"
+        ],
+        "roadmap_badge": "Yo'l xaritasi",
+        "groups": [
+          {
+            "name": "Sotuv va dala ishlari",
+            "items": [
+              {
+                "name": "Savdo vakili",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Tijorat taklifi",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Buyurtma",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Diler portali",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Ombor va logistika",
+            "items": [
+              {
+                "name": "Ombor",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Jo'natish",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Xarid",
+            "items": [
+              {
+                "name": "Xarid",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Talabnoma",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Yetkazib beruvchilar",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Tannarx",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Moliya",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "To'lovlarni undirish",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Chek va veksellar",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Ishlab chiqarish",
+            "items": [
+              {
+                "name": "Ishlab chiqarish",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Ustaxona",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Maslahatchi va tasdiqlash",
+            "items": [
+              {
+                "name": "Maslahatchi",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Tasdiqlash",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Ish haqi",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Yo'l xaritasidagi modullar ishlab chiqish bosqichida; ular uchun sana bermaymiz. Navbat pilot korxonalar ehtiyojiga qarab belgilanadi."
+      },
+      "trust": {
+        "cards": [
+          {
+            "eyebrow": "Moliyaviy maslahatchilar uchun",
+            "title": "Mijozingizning oyi sizga tayyor holda kelsin",
+            "text": "Yopish ro'yxati, oldindan tekshiruv va eksport. Maslahatchi izohlari mijozning ekranida ko'rinadi.",
+            "link_label": "Maslahatchilar sahifasi",
+            "link": "/musavir"
+          },
+          {
+            "eyebrow": "Xavfsizlik va KVKK",
+            "title": "Nima qilganimizni va nimani hali qilmaganimizni yozamiz",
+            "text": "Tasdiqlash tamoyili, audit jurnali, rol ruxsatlari va kompaniyalar o'rtasida ma'lumotlar izolyatsiyasi.",
+            "link_label": "Xavfsizlik sahifasi",
+            "link": "/guvenlik"
+          }
+        ]
+      },
+      "ready": {
+        "eyebrow": "Bugun foydalanish mumkin",
+        "title": "Ishga tushirilgan mahsulotlarimiz",
+        "subtitle": "ERP pilot bosqichida ekan, bu mahsulotlardan hoziroq foydalanishingiz mumkin.",
+        "beta": "Beta",
+        "items": [
+          {
+            "name": "AgotaSoft Ön Muhasebe",
+            "tagline": "Hisob-faktura, kontragentlar va shtrix-kod bilan sotuv",
+            "href": "/pre-accounting"
+          },
+          {
+            "name": "Kârlılık.NET",
+            "tagline": "Marketpleys sotuvchilari uchun haqiqiy sof foyda",
+            "href": "/karlilik"
+          },
+          {
+            "name": "QR Menü",
+            "tagline": "Stoldan buyurtma va hisob",
+            "href": "/adisyon-qr"
+          },
+          {
+            "name": "Cepte Ne Var",
+            "tagline": "WhatsApp orqali xarajat va byudjet bo'yicha maslahatchi",
+            "href": "https://ceptenevar.com",
+            "external": true
+          },
+          {
+            "name": "Görevim Ne",
+            "tagline": "Messenjer orqali vazifalarni boshqarish",
+            "href": "https://gorevimne.com",
+            "external": true,
+            "beta": true
+          }
+        ]
+      },
+      "cta": {
+        "title": "Pilot korxonalardan biri bo'ling.",
+        "text": "V1 ni cheklangan miqdordagi korxonalar bilan birgalikda ishga tushiryapmiz. To'lov olinmaydi; shaklni to'ldiring, biz sizga qo'ng'iroq qilamiz.",
+        "button": "Biz bilan bog'laning",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "erp_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 2027-yil mart",
+        "title": "AI-native ERP: agentlar tayyorlaydi, siz tasdiqlaysiz.",
+        "subtitle": "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda. Takrorlanadigan ishlarni agentlar tayyorlaydi; sizning tasdig'ingizsiz daftarga hech narsa yozilmaydi.",
+        "cta_primary": "Erta kirish uchun bog'laning",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "V1 qamrovi",
+        "cta_secondary_url": "#kapsam",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP umumiy ko'rinish ekrani",
+        "caption": "Dizayn namoyishi · namunaviy ma'lumotlar"
+      },
+      "scope": {
+        "eyebrow": "V1 qamrovi",
+        "title": "V1 da nimalar bor",
+        "subtitle": "V1 — 2027-yil martida pilot korxonalar bilan ishga tushadigan yadro. Quyidagi har bir band uchun ekran dizayni va server qismini ishlab chiqish davom etmoqda.",
+        "items": [
+          {
+            "icon": "fas fa-file-invoice",
+            "title": "Sotuv va hisob-faktura",
+            "text": "Klaviatura bilan tez hisob-faktura chiqarish, sotuv qaytarilishi, e-Fatura holati."
+          },
+          {
+            "icon": "fas fa-address-book",
+            "title": "Kontragentlar va undirish",
+            "text": "Kontragent kartochkasi, ko'chirma, qarzlarni muddat bo'yicha tahlil qilish, tushum va to'lovlar."
+          },
+          {
+            "icon": "fas fa-boxes-stacked",
+            "title": "Tovar va ombor",
+            "text": "Mahsulot, variantlar, omborlararo ko'chirish, inventarizatsiya, tovar qabuli va jo'natish."
+          },
+          {
+            "icon": "fas fa-cart-shopping",
+            "title": "Xarid",
+            "text": "Xarid hisob-fakturasi, kech kelgan hisob-fakturani to'g'ri davrga yozish."
+          },
+          {
+            "icon": "fas fa-building-columns",
+            "title": "Bank va kassa",
+            "text": "Ko'chirmani import qilish, moslashtirish qoidalari, komissiya yozuvi."
+          },
+          {
+            "icon": "fas fa-book",
+            "title": "Buxgalteriya",
+            "text": "Jurnal, aylanma qaydnoma, QQS hisob-kitobi yozuvi, davr qulfi."
+          },
+          {
+            "icon": "fas fa-chart-simple",
+            "title": "Hisobotlar va So'rang",
+            "text": "Tayyor hisobotlar va ma'lumotlaringizga oddiy tilda savol berish."
+          },
+          {
+            "icon": "fas fa-mobile-screen",
+            "title": "Dala ekranlari",
+            "text": "Telefonda shtrix-kod bilan tovar qabuli, jo'natish va inventarizatsiya."
+          }
+        ],
+        "edoc_note": "e-Fatura: V1 da hujjatlar GİB (Turkiya soliq ma'muriyati) portaliga qo'lda yuklanadi va ERPda «portalga yuklandi» deb kuzatiladi. Integrator ulanishi keyingi versiyada bo'ladi."
+      },
+      "agents": {
+        "eyebrow": "Agentlar",
+        "title": "Birinchi to'lqin agentlari",
+        "subtitle": "Har bir agent bitta ishni o'z zimmasiga oladi: ma'lumotni yig'adi, taklifni tayyorlaydi va asosini yozib qo'yadi. Qaror sizda qoladi.",
+        "badge": "Ishlab chiqilmoqda",
+        "trigger_label": "Qachon ishga tushadi",
+        "prepares_label": "Nima tayyorlaydi",
+        "approval_label": "Tasdiqlash",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agenti",
+            "text": "Bank operatsiyalarini hisob-fakturalar va kontragentlar bilan solishtiradi.",
+            "trigger": "Bank ko'chirmasi import qilinganda",
+            "prepares": "Moslashtirish takliflari, xarajat va komissiya yozuvi qoralamasi",
+            "approval": "Siz tasdiqlaganingizdan keyin saqlanadi; qoidaga mos operatsiyalar ommaviy tasdiqlashga keladi"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Kiruvchi e-hujjat agenti",
+            "text": "Kiruvchi e-Fatura (elektron hisob-faktura) va cheklarni o'qib, yozuvni tayyorlaydi.",
+            "trigger": "Kiruvchi qutiga e-Fatura, e-Arşiv hisob-fakturasi yoki chek tushganda",
+            "prepares": "Hisob kodlari ko'rsatilgan jurnal yozuvi taklifi, tovar kartochkasi bilan moslik, takroriy hujjat haqida ogohlantirish",
+            "approval": "Taklif qilingan yozuvni ko'rib chiqasiz va «Tasdiqlash va saqlash» tugmasini bosasiz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Davrni yopish va maslahatchi agenti",
+            "text": "Oy oxirini SMMM (moliyaviy maslahatchi) uchun tayyorlaydi.",
+            "trigger": "Davr oxiri yaqinlashganda yoki maslahatchi izoh qoldirganda",
+            "prepares": "Yopish nazorat ro'yxati, KDV (QQS) hisob-kitobini oldindan ko'rish, yetishmayotgan hujjatlar ro'yxati",
+            "approval": "Davrni faqat vakolatli shaxs yopadi"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "To'lovlarni undirish agenti",
+            "text": "Muddati kelgan debitorlik qarzini eslatadi va to'lov va'dasini kuzatib boradi.",
+            "trigger": "To'lov muddati kelganda va mijoz javob berganda",
+            "prepares": "Bosqichma-bosqich eslatma xabari, to'lov va'dasi yozuvi, savdo vakili uchun tashrif vazifasi",
+            "approval": "Har bir xabar sizning tasdig'ingiz bilan yuboriladi"
+          }
+        ],
+        "next": {
+          "badge": "Keyingi to'lqin",
+          "title": "Shartli buyurtma agenti",
+          "text": "Tovar qoldig'i chegaradan pastga tushganda va narx shartingiz bajarilganda buyurtma qoralamasini tayyorlaydi."
+        },
+        "principle_title": "Tamoyil",
+        "principle": "Agentlar tasdiqsiz daftarga yozmaydi. Har bir taklif asosi va daftarga ta'siri bilan keladi. Har bir amal kim tasdiqlagani bilan birga audit jurnaliga yoziladi; kerak bo'lsa, teskari yozuv (storno) bilan bekor qilinadi."
+      },
+      "tour": {
+        "eyebrow": "Mahsulot bilan tanishuv",
+        "title": "Ekranlar V1 dizaynidan",
+        "subtitle": "Ofisda klaviatura bilan, joylarda telefon bilan. Quyidagi tasvirlar V1 dizaynidan olingan va namunaviy ma'lumotlarni o'z ichiga oladi.",
+        "caption": "Dizayn namoyishi · namunaviy ma'lumotlar",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Kiruvchi quti",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Kiruvchi quti ekrani: kiruvchi e-Fatura uchun taklif qilingan jurnal yozuvi va uning asosi",
+            "text": "Kiruvchi hujjat uchun taklif qilingan yozuv, uning asosi va o'xshash oldingi yozuvlar bitta ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank ekrani: bank operatsiyalari va moslashtirish takliflari",
+            "text": "Chapda operatsiyalar, o'ngda moslashtirish takliflari. Qoidaga moslari ommaviy tasdiqlashga keladi."
+          },
+          {
+            "key": "sor",
+            "label": "So'rang",
+            "image": "/images/ai/sor.png",
+            "alt": "So'rang ekrani: oddiy tildagi savol va jadval ko'rinishidagi javob",
+            "text": "Ma'lumotlaringizga oddiy tilda savol bering; javob hisob-kitob manbasi bilan keladi."
+          },
+          {
+            "key": "aysonu",
+            "label": "Oy oxiri",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Oy oxirini yopish ekrani: nazorat ro'yxati va holatlar",
+            "text": "Yopish ro'yxati nima tugaganini va nima kutayotganini ko'rsatadi."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil tasdiqlash",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefondagi tasdiqlash navbati ekrani",
+            "text": "Biznes egasi tasdiqni telefondan beradi; har bir kartochkada daftarga ta'siri yozilgan.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modullar",
+        "title": "Bitta ERP, ehtiyojga qarab yoqiladigan modullar",
+        "subtitle": "Qo'shimcha mahsulotlarimiz alohida dasturlar emas, balki o'sha ERPning litsenziyalangan modullari. Yagona ma'lumotlar bazasi, yagona ruxsatlar tizimi, bir xil agent infratuzilmasi.",
+        "core_title": "ERP yadrosi",
+        "core_badge": "V1 da",
+        "core": [
+          "Sotuv hisob-fakturasi va klaviatura bilan tez hisob-faktura chiqarish",
+          "Kontragentlar, to'lovlarni undirish va to'lovlar",
+          "Mahsulot, tovar qoldig'i, ombor va inventarizatsiya",
+          "Xarid hisob-fakturalari va tovar qabuli",
+          "Bank va kassa operatsiyalarini moslashtirish",
+          "Jurnal, aylanma qaydnoma va QQS hisob-kitobi",
+          "Hisobotlar va So'rang",
+          "Maslahatchi uchun eksport",
+          "Shtrix-kodli dala ekranlari"
+        ],
+        "roadmap_badge": "Yo'l xaritasi",
+        "groups": [
+          {
+            "name": "Sotuv va dala ishlari",
+            "items": [
+              {
+                "name": "Savdo vakili",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Tijorat taklifi",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Buyurtma",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Diler portali",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Ombor va logistika",
+            "items": [
+              {
+                "name": "Ombor",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Jo'natish",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Xarid",
+            "items": [
+              {
+                "name": "Xarid",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Talabnoma",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Yetkazib beruvchilar",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Tannarx",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Moliya",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "To'lovlarni undirish",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Chek va veksellar",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Ishlab chiqarish",
+            "items": [
+              {
+                "name": "Ishlab chiqarish",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Ustaxona",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Maslahatchi va tasdiqlash",
+            "items": [
+              {
+                "name": "Maslahatchi",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Tasdiqlash",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Ish haqi",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Yo'l xaritasidagi modullar ishlab chiqish bosqichida; ular uchun sana bermaymiz. Navbat pilot korxonalar ehtiyojiga qarab belgilanadi."
+      },
+      "roadmap": {
+        "eyebrow": "Yo'l xaritasi",
+        "title": "Qayerdamiz",
+        "steps": [
+          {
+            "when": "Bugun",
+            "title": "Yadro va ekranlar",
+            "text": "Server qismi va V1 ekranlari ishlab chiqilmoqda; agent infratuzilmasi loyihalangan."
+          },
+          {
+            "when": "Pilot",
+            "title": "Pilot korxonalar",
+            "text": "Cheklangan miqdordagi korxonalar bilan haqiqiy ma'lumotlarda sinov."
+          },
+          {
+            "when": "2027-yil mart",
+            "title": "V1",
+            "text": "ERP yadrosi va birinchi to'lqin agentlari bilan ishga tushirish."
+          },
+          {
+            "when": "Keyinroq",
+            "title": "Modullar",
+            "text": "Savdo vakili, Ombor, Jo'natish, Xarid va boshqa modullar, pilot ehtiyojiga qarab navbat bilan."
+          }
+        ]
+      },
+      "faq_title": "Ko'p so'raladigan savollar",
+      "faq": [
+        {
+          "q": "ERPdan bugun foydalana olamanmi?",
+          "a": "Hozircha yo'q. AgotaSoft ERP pilot bosqichida; V1 2027-yil martida chiqadi. Erta kirish uchun biz bilan bog'lanishingiz mumkin."
+        },
+        {
+          "q": "Narxi qancha?",
+          "a": "Narx pilotdan keyin e'lon qilinadi. Hozir to'lov olmayapmiz."
+        },
+        {
+          "q": "AI men uchun yozuv kiritadimi?",
+          "a": "Yo'q. Agentlar taklif tayyorlaydi; daftarga yozish uchun har doim vakolatli shaxsning tasdig'i kerak."
+        },
+        {
+          "q": "Ma'lumotlarim qayerda va ularni kim ko'radi?",
+          "a": "Har bir kompaniyaning ma'lumotlari boshqalaridan alohida saqlanadi, kirish rol ruxsatlari bilan cheklanadi. Batafsil ma'lumot Xavfsizlik sahifasida."
+        },
+        {
+          "q": "Hozirgi dasturimdan o'ta olamanmi?",
+          "a": "Boshlang'ich qoldiqlar va ochiq pozitsiyalarni ko'chirish V1 maqsadlari qatoriga kiradi. Qaysi dasturdan foydalanayotganingizni shaklda ko'rsating."
+        }
+      ],
+      "cta": {
+        "title": "Pilot korxonalardan biri bo'ling.",
+        "text": "V1 ni cheklangan miqdordagi korxonalar bilan birgalikda ishga tushiryapmiz. To'lov olinmaydi; shaklni to'ldiring, biz sizga qo'ng'iroq qilamiz.",
+        "button": "Biz bilan bog'laning",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "musavir": {
+      "title": "Moliyaviy maslahatchilar uchun AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 2027-yil mart",
+        "title": "Mijozingizning oyi sizga tayyor holda kelsin.",
+        "subtitle": "Yopish agenti oy oxiri ishlarini ro'yxatga oladi, oldindan tekshiruv xatolarni davr yopilishidan oldin ko'rsatadi, yetishmayotgan hujjatlarni mijozga eslatadi. Siz izoh qoldirasiz, mijoz uni o'z ekranida ko'radi.",
+        "cta_primary": "Maslahatchilar pilotiga qo'shiling",
+        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "image": "/images/ai/musavir.png",
+        "image_alt": "Maslahatchi ekrani: mijozning davr holati, oldindan tekshiruv va izohlar",
+        "caption": "Dizayn namoyishi · namunaviy ma'lumotlar"
+      },
+      "features_eyebrow": "Nimalar bor",
+      "features_title": "Davr oxiri ishini bo'laklab emas, yaxlit tashkil qiling.",
+      "features": [
+        {
+          "icon": "fas fa-list-check",
+          "title": "Yopish ro'yxati",
+          "text": "Solishtirma dalolatnoma, bank moslashtirish, valyuta qayta baholash va QQS tekshiruvi holati bitta ro'yxatda.",
+          "status": "V1 da"
+        },
+        {
+          "icon": "fas fa-magnifying-glass",
+          "title": "Oldindan tekshiruv",
+          "text": "Kontragentsiz yozuv, ilova qilinmagan hujjat, muvozanatsiz yozuv kabi xatolar davr yopilishidan oldin ro'yxatga olinadi.",
+          "status": "V1 da"
+        },
+        {
+          "icon": "fas fa-comment-dots",
+          "title": "Maslahatchi izohlari",
+          "text": "Yozuvga yoki davrga izoh qoldirasiz; mijoz uni o'z ekranida ko'radi va javob beradi.",
+          "status": "V1 da"
+        },
+        {
+          "icon": "fas fa-file-export",
+          "title": "Eksport",
+          "text": "Jurnal umumiy formatdagi fayl sifatida eksport qilinadi; muvozanatsiz yozuv bo'lsa, fayl yaratilmaydi.",
+          "status": "V1 da"
+        },
+        {
+          "icon": "fas fa-paper-plane",
+          "title": "Yetishmayotgan hujjatlar haqida eslatma",
+          "text": "Yopish agenti yetishmayotgan hujjatlarni ro'yxatga oladi va mijozga eslatmani sizning tasdig'ingiz bilan yuboradi.",
+          "status": "Ishlab chiqilmoqda"
+        },
+        {
+          "icon": "fas fa-right-left",
+          "title": "Luca, Logo, Mikro formatlari",
+          "text": "Maqsadli dasturingizga to'g'ridan-to'g'ri eksport. Haqiqiy import namunasini kutyapmiz.",
+          "status": "Tez orada"
+        },
+        {
+          "icon": "fas fa-table-cells",
+          "title": "Ko'p mijozli panel",
+          "text": "Barcha mijozlarning davr holati, oldindan tekshiruv xatolari va ochiq izohlari bitta ekranda.",
+          "status": "Yo'l xaritasi"
+        },
+        {
+          "icon": "fas fa-lock",
+          "title": "Deklaratsiya qulfi",
+          "text": "Maslahatchi qulflagan davr uning tasdig'i va asoslantirilgan sababsiz ochilmaydi.",
+          "status": "Yo'l xaritasi"
+        }
+      ],
+      "access": {
+        "title": "Maslahatchi ma'lumotlarini kim ko'ra oladi",
+        "text": "Oldindan tekshiruv natijalari va maslahatchi izohlarini faqat biznes egasi, administrator, buxgalter va maslahatchi rollari ko'radi. Sotuv va xarid foydalanuvchilari uchun yopiq."
+      },
+      "sample": {
+        "title": "Namuna fayl bilan bizga yordam bering",
+        "text": "Luca, Logo yoki Mikro dasturiga import qiladigan haqiqiy fayl namunasi eksport formatini to'g'ri qurishimizga yordam beradi. Shaxsiy ma'lumotlarsiz namuna yetarli.",
+        "button": "Biz bilan bog'laning",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      },
+      "cta": {
+        "title": "Maslahatchilar pilotiga qo'shiling.",
+        "text": "V1 ni mijozlaringizdan biri bilan birgalikda sinab ko'ring. To'lov olinmaydi.",
+        "button": "Biz bilan bog'laning",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      }
+    },
+    "guvenlik": {
+      "title": "Xavfsizlik va KVKK",
+      "hero": {
+        "badge": "Xavfsizlik",
+        "title": "Ishonch va'da bilan emas, dizayn bilan.",
+        "subtitle": "AgotaSoft ERPda nima qanday himoyalanganini va nimani hali qilmaganimizni ochiq yozamiz."
+      },
+      "principles_title": "Qanday loyihalangan",
+      "principles": [
+        {
+          "icon": "fas fa-user-check",
+          "title": "Tasdiqsiz yozilmaydi",
+          "text": "AI takliflari vakolatli shaxsning tasdig'isiz daftarga yozilmaydi. Avtomatik amallar sukut bo'yicha o'chirilgan."
+        },
+        {
+          "icon": "fas fa-link",
+          "title": "O'zgartirib bo'lmaydigan audit jurnali",
+          "text": "Har bir amal kim va qachon bajargani bilan yoziladi. Yozuvlar zanjirli xesh bilan himoyalangan; keyinchalik o'zgartirilsa, bu aniqlanadi."
+        },
+        {
+          "icon": "fas fa-book",
+          "title": "Tasdiqlangan yozuv o'zgarmaydi",
+          "text": "Tasdiqlangan jurnal yozuvlari tahrirlanmaydi va o'chirilmaydi; tuzatish teskari yozuv bilan qilinadi. Yopilgan davr asossiz ochilmaydi."
+        },
+        {
+          "icon": "fas fa-user-shield",
+          "title": "Rol ruxsatlari",
+          "text": "Har bir foydalanuvchi faqat roli ruxsat bergan ekran va amallarni ko'radi. Maxfiy ruxsatlar aniq berilmaguncha amal qilmaydi."
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "title": "Kompaniyalar o'rtasida izolyatsiya",
+          "text": "Har bir tashkilotning ma'lumotlari alohida sxemada va qator darajasidagi xavfsizlik bilan saqlanadi. Izolyatsiya testlari har bir o'zgarishda avtomatik ishga tushadi."
+        },
+        {
+          "icon": "fas fa-eye-slash",
+          "title": "AIga yuboriladigan ma'lumotlar",
+          "text": "Shaxsiy ma'lumotlar modelga yuborilishidan oldin niqoblanadi. Model provayderi va xorijga uzatish bo'yicha huquqiy baholash tugamaguncha AI funksiyalari yoqilmaydi."
+        }
+      ],
+      "kvkk": {
+        "title": "KVKK (Turkiyaning shaxsiy ma'lumotlarni himoya qilish qonuni)",
+        "text": "Ma'lumotlar operatori, qayta ishlash maqsadlari va huquqlaringiz Maxfiylik siyosatida keltirilgan. ERPga oid maxsus xabarnoma pilot boshlanishidan oldin e'lon qilinadi.",
+        "link_label": "Maxfiylik siyosati",
+        "link": "/privacy-policy"
+      },
+      "todo": {
+        "title": "Hali qilmaganlarimiz",
+        "items": [
+          "Mustaqil penetratsion test V1 dan oldin o'tkaziladi.",
+          "Zaxira nusxa olish va tiklash mashqi ishga tushirishdan oldin yakunlanadi.",
+          "Bizda hech qanday xavfsizlik sertifikati yo'q; mavjud bo'lmagan sertifikatni da'vo qilmaymiz."
+        ]
+      },
+      "cta": {
+        "title": "Savolingiz bormi?",
+        "text": "Xavfsizlik va ma'lumotlarni qayta ishlash bo'yicha savollaringizni yozing, javob beramiz.",
+        "button": "Biz bilan bog'laning",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "about_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Istanbul · ikki asoschi",
+          "title": "Takrorlanadigan ishni agentlarga, qarorni insonga qoldiradigan ERP yaratyapmiz",
+          "subtitle": "AgotaSoft — Turkiyadagi kichik va o'rta bizneslar uchun AI-native ERP ishlab chiqayotgan ikki kishilik jamoa. Qo'shimcha mahsulotlarimizni o'sha ERPning modullari sifatida loyihalaymiz; ularning ayrimlari bugun ishga tushirilgan.",
+          "cta_primary": "Biz bilan bog'laning",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Jamoa bilan tanishing",
+          "cta_secondary_url": "/team"
+        },
+        {
+          "type": "facts",
+          "eyebrow": "Qisqacha",
+          "title": "AgotaSoft haqida bilishingiz kerak bo'lganlar",
+          "rows": [
+            {
+              "label": "Manzil",
+              "value": "Istanbul, Usküdar"
+            },
+            {
+              "label": "Jamoa",
+              "value": "Ikki kishi: asoschi va hammuassis"
+            },
+            {
+              "label": "Asosiy mahsulot",
+              "value": "AgotaSoft ERP · pilot bosqichida, V1 2027-yil mart"
+            },
+            {
+              "label": "Ishga tushirilgan mahsulotlar",
+              "value": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim"
+            },
+            {
+              "label": "Tez orada",
+              "value": "CRM, LMS, Mobil Barkod va ERP modullari"
+            },
+            {
+              "label": "Loyihalar",
+              "value": "Uchta buyurtma asosidagi dasturiy loyiha (AgotaSoft ERP emas)"
+            },
+            {
+              "label": "To'lov",
+              "value": "Hozir to'lov olmayapmiz"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "eyebrow": "Qanday ishlaymiz",
+          "title": "To'rt qoida",
+          "soft": true,
+          "items": [
+            {
+              "icon": "fas fa-user-check",
+              "title": "Avval tasdiq",
+              "text": "Agentlar tayyorlaydi, vakolatli shaxs tasdiqlaydi. Tasdiqsiz birorta qator ham yozilmaydi."
+            },
+            {
+              "icon": "fas fa-scale-balanced",
+              "title": "Bor narsani yozamiz",
+              "text": "Saytda faqat ishlayotgan narsani tasvirlaymiz. Ishlab chiqilayotganlari pilot, tez orada yoki yo'l xaritasi belgisi bilan beriladi."
+            },
+            {
+              "icon": "fas fa-comments",
+              "title": "To'g'ridan-to'g'ri aloqa",
+              "text": "O'rtada savdo bo'limi yo'q; savollaringizga asoschilar javob beradi."
+            },
+            {
+              "icon": "fas fa-cubes",
+              "title": "Yagona yadro",
+              "text": "Tarqoq dasturlar o'rniga bitta ERP va uning modullari: umumiy ma'lumotlar, umumiy ruxsatlar, yagona kirish."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Ishtirok etayotgan startap dasturlarimiz",
+          "text": "Bu dasturlarda ishtirok etish mahsulotlarimiz ma'qullanganini yoki hamkorlik o'rnatilganini anglatmaydi.",
+          "items": [
+            "Claude for Startups (Anthropic)",
+            "ElevenLabs",
+            "Cloudflare for Startups",
+            "AWS (tez orada)"
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Davomi",
+          "title": "Yaqinroqdan tanishing",
+          "items": [
+            {
+              "eyebrow": "Mahsulot",
+              "title": "AgotaSoft ERP",
+              "text": "V1 qamrovi, agentlar, ekranlar va yo'l xaritasi.",
+              "url": "/erp",
+              "link_label": "ERP sahifasi"
+            },
+            {
+              "eyebrow": "Ishonch",
+              "title": "Xavfsizlik va KVKK",
+              "text": "Ma'lumotlar qanday himoyalanadi va nimani hali qilmaganmiz.",
+              "url": "/guvenlik",
+              "link_label": "Xavfsizlik sahifasi"
+            },
+            {
+              "eyebrow": "Ishlar",
+              "title": "Loyihalar",
+              "text": "Biz ishlab chiqqan buyurtma asosidagi dasturiy loyihalar.",
+              "url": "/portfolio",
+              "link_label": "Loyihalar"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Savolingiz bormi?",
+          "text": "Mahsulot, erta kirish yoki maxsus loyiha bo'yicha yozing; asoschilar javob beradi.",
+          "button": "Biz bilan bog'laning",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "service_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "ERP yadrosi + modullar + tayyor mahsulotlar",
+          "title": "Yagona yadro, ehtiyojga qarab kengayadigan mahsulotlar",
+          "subtitle": "AgotaSoft ERP — yadro; modullar uning ustiga quriladi. Bundan tashqari, bugun foydalanish mumkin bo'lgan tayyor mahsulotlarimiz va buyurtma asosida dasturiy ta'minot xizmatimiz bor.",
+          "cta_primary": "Ehtiyojingizni yozing",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "To'liq katalog",
+          "cta_secondary_url": "/solutions"
+        },
+        {
+          "type": "links",
+          "eyebrow": "To'rt yo'nalish",
+          "title": "Nimalarni taklif qilamiz",
+          "items": [
+            {
+              "eyebrow": "Yadro",
+              "tag": "Pilot",
+              "title": "AgotaSoft ERP",
+              "text": "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda; takrorlanadigan ishlarni agentlar tayyorlaydi.",
+              "url": "/erp",
+              "link_label": "ERP bilan tanishing"
+            },
+            {
+              "eyebrow": "Modullar",
+              "tag": "Tez orada",
+              "title": "ERP modullari",
+              "text": "Bank, to'lovlarni undirish, tijorat taklifi, ombor, ish haqi va boshqalar: o'sha ma'lumotlar bilan ishlaydigan qo'shimcha modullar.",
+              "url": "/solutions",
+              "link_label": "Katalogda ko'rish"
+            },
+            {
+              "eyebrow": "Tayyor mahsulotlar",
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "Bugun foydalanish mumkin bo'lganlar",
+              "text": "Ön Muhasebe, Kârlılık.NET, QR Menü va boshqalar; narxi ochiq, demo yoki sinov muddati bilan.",
+              "url": "/pricing",
+              "link_label": "Narxlarni ko'rish"
+            },
+            {
+              "eyebrow": "Xizmat",
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "Buyurtma asosida dasturiy ta'minot va korporativ sayt",
+              "text": "Kompaniyangiz uchun maxsus dastur yoki boshqaruv paneli bor korporativ sayt.",
+              "url": "/kurumsal-website",
+              "link_label": "Korporativ sayt"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Ishga tushirilgan",
+          "title": "Bugun foydalanish mumkin bo'lgan mahsulotlar",
+          "soft": true,
+          "items": [
+            {
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "AgotaSoft Ön Muhasebe",
+              "text": "Ko'p valyutali hisob, shtrix-kod bilan sotuv; iOS ilovasi va veb-panel.",
+              "url": "/pre-accounting",
+              "link_label": "Mahsulot bilan tanishing"
+            },
+            {
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "Kârlılık.NET",
+              "text": "Marketpleys sotuvchilari uchun komissiya, yetkazib berish va reklama xarajatlari chegirilgan sof foyda.",
+              "url": "/karlilik",
+              "link_label": "Mahsulot bilan tanishing"
+            },
+            {
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "AgotaSoft QR Menü",
+              "text": "QR menyu, stoldan buyurtma, oshxona ekrani va hisob.",
+              "url": "/adisyon-qr",
+              "link_label": "Mahsulot bilan tanishing"
+            },
+            {
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "Cepte Ne Var",
+              "text": "WhatsApp orqali xarajat va byudjet bo'yicha maslahatchi.",
+              "url": "https://ceptenevar.com",
+              "link_label": "ceptenevar.com"
+            },
+            {
+              "tag": "Beta",
+              "title": "Görevim Ne",
+              "text": "Messenjer orqali vazifalarni boshqarish.",
+              "url": "https://gorevimne.com",
+              "link_label": "gorevimne.com"
+            },
+            {
+              "tag": "Ishga tushirilgan",
+              "done": true,
+              "title": "Planlayalim",
+              "text": "Taqvim, onlayn yozilish va mijozlar daftari bitta ilovada.",
+              "url": "https://planlayalim.com",
+              "link_label": "planlayalim.com"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Tez orada",
+          "title": "Tayyorlanayotganlar",
+          "items": [
+            {
+              "tag": "Tez orada",
+              "title": "AgotaSoft CRM",
+              "text": "Mijozlar, imkoniyatlar va sotuv voronkasi; ERPdagi kontragent kartochkasi bilan bir xil ma'lumotlarda.",
+              "url": "/crm",
+              "link_label": "Rejani ko'rish"
+            },
+            {
+              "tag": "Tez orada",
+              "title": "AgotaSoft LMS",
+              "text": "Korporativ ta'lim, test va rivojlanishni kuzatish.",
+              "url": "/lms",
+              "link_label": "Rejani ko'rish"
+            },
+            {
+              "tag": "Tez orada",
+              "title": "Mobil Barkod",
+              "text": "Telefon bilan inventarizatsiya; farq ERPda tasdiqlashga tushadi.",
+              "url": "/mobil-barkod",
+              "link_label": "Rejani ko'rish"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Boshlash",
+          "title": "Qanday boshlaymiz",
+          "items": [
+            {
+              "title": "Yozing",
+              "text": "Ehtiyojingizni va foydalanayotgan dasturingizni aloqa shakli orqali yuboring."
+            },
+            {
+              "title": "Suhbatlashamiz",
+              "text": "Asoschilar bilan qisqa suhbatda qaysi mahsulot mos kelishini birgalikda aniqlaymiz."
+            },
+            {
+              "title": "Boshlaymiz",
+              "text": "Ishga tushirilgan mahsulotlarning ko'pchiligida demo yoki sinov muddati bor; ERP uchun sizni pilot navbatiga qo'shamiz."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Qaysi biri sizga mos kelishini bilmayapsizmi?",
+          "text": "Qisqacha aytib bering, to'g'ri mahsulotni birgalikda tanlaymiz. Hozir to'lov olmayapmiz.",
+          "button": "Biz bilan bog'laning",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "crm_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Tez orada · sana hali aniq emas",
+          "title": "Mijozga oid hamma narsa ERPdagi kontragent kartochkasi yonida",
+          "subtitle": "AgotaSoft CRM mijozlar, imkoniyatlar va sotuv voronkasini ERP bilan bir xil ma'lumotlarda saqlash uchun loyihalanmoqda. Hozircha ishga tushirilmagan; birinchi foydalanuvchilar uchun kutish ro'yxati ochiq.",
+          "cta_primary": "Kutish ro'yxatiga yoziling",
+          "cta_primary_url": "/contact-us?urun=crm#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Rejalashtirilgan qamrov",
+          "title": "Birinchi versiya uchun rejalarimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Mijoz va kontakt kartochkalari",
+              "text": "ERPdagi kontragent kartochkasi bilan umumiy yozuv; bitta mijoz ikki marta ochilmaydi."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Imkoniyatlar va sotuv voronkasi",
+              "text": "Takliflarni bosqichlar bo'yicha kuzatish, kutilayotgan summa va sana."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Taklifdan buyurtmaga",
+              "text": "Tasdiqlangan taklif ERPda buyurtmaga aylanadi; ma'lumotlar nusxalanmaydi."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Faoliyat va vazifalar",
+              "text": "Qo'ng'iroqlar, uchrashuvlar va eslatmalar mijoz kartochkasida."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Qoldiqni ko'rish",
+              "text": "Savdo xodimi mijozning ochiq qoldig'ini va to'lov muddatini ko'radi."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Sotuv hisobotlari",
+              "text": "Voronka qiymati, yutish ulushi va savdo xodimlari bo'yicha xulosa."
+            }
+          ],
+          "note": "Qamrov pilot foydalanuvchilar bilan birgalikda aniqlanadi. Bu yerda yozilganlar va'da emas, reja."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Nega ERP bilan birga",
+          "title": "Alohida CRMda yo'qoladigan uch narsa",
+          "text": "Alohida CRMda mijoz ikki marta ochiladi, qoldiq ko'rinmaydi, taklif buyurtmaga aylanganda ma'lumotlar nusxalanadi. AgotaSoft CRM ERPdagi kontragent, taklif va to'lov ma'lumotlaridan bevosita foydalanadigan qilib loyihalanmoqda.",
+          "bullets": [
+            "Bitta mijoz yozuvi",
+            "Savdo xodimi ochiq qoldiqni ko'radi",
+            "Tasdiqlangan taklif ERPda buyurtmaga aylanadi"
+          ],
+          "aside_title": "Holat",
+          "aside": [
+            {
+              "label": "Holat",
+              "value": "Tez orada"
+            },
+            {
+              "label": "Sana",
+              "value": "Hali aniq emas"
+            },
+            {
+              "label": "Bog'liq mahsulot",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Narx",
+              "value": "E'lon qilinmagan; hozir to'lov olmayapmiz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Ko'p so'raladigan savollar",
+          "items": [
+            {
+              "q": "Qachon ishga tushadi?",
+              "a": "Sana bermaymiz. Avval AgotaSoft ERP V1 (2027-yil mart) chiqadi. Kutish ro'yxatidagilarga birinchi bo'lib xabar beramiz."
+            },
+            {
+              "q": "CRMdan ERPsiz foydalana olamanmi?",
+              "a": "Hali qaror qilmadik. Dizayn ERP bilan umumiy ma'lumotlarga asoslangan; alohida foydalanishni pilot fikr-mulohazalariga qarab ko'rib chiqamiz."
+            },
+            {
+              "q": "Hozirgi mijozlar ro'yxatimni ko'chira olamanmi?",
+              "a": "Excel yoki CSV orqali mijoz va kontaktlarni import qilish rejalashtirilmoqda. Tafsilotlar ishga tushirishga yaqin aniqlanadi."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Birinchi foydalanuvchilardan biri bo'ling",
+          "text": "Kutish ro'yxatiga yoziling; reja aniqlashgani sari sizga xabar beramiz.",
+          "button": "Kutish ro'yxatiga yoziling",
+          "url": "/contact-us?urun=crm#demo"
+        }
+      ]
+    },
+    "lms_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Tez orada · sana hali aniq emas",
+          "title": "Korporativ ta'limni bitta joydan rejalashtiring va o'lchang",
+          "subtitle": "AgotaSoft LMS darslar, testlar va rivojlanishni kuzatishni bir joyda taqdim etish uchun loyihalanmoqda. Hozircha ishga tushirilmagan; kutish ro'yxati ochiq.",
+          "cta_primary": "Kutish ro'yxatiga yoziling",
+          "cta_primary_url": "/contact-us?urun=lms#demo",
+          "cta_secondary": "Boshqa mahsulotlar",
+          "cta_secondary_url": "/service"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Rejalashtirilgan qamrov",
+          "title": "Birinchi versiya uchun rejalarimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Darslar va kontent",
+              "text": "Video, hujjat va darslar ketma-ketligi; kontent tartibini o'zingiz belgilaysiz."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Onlayn test",
+              "text": "Savollar bazasi, vaqt chegarasi va avtomatik baholash."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Ta'lim rejasi",
+              "text": "Rol yoki bo'limga qarab majburiy ta'limni biriktirish."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "O'zlashtirish hisobotlari",
+              "text": "Kim qaysi ta'limni tugatdi, kimda nima qoldi."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Sertifikat",
+              "text": "Ta'limni tugatganlarga avtomatik hujjat."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Telefondan foydalanish",
+              "text": "Alohida ilovasiz telefondagi brauzerda ishlaydi."
+            }
+          ],
+          "note": "Qamrov pilot foydalanuvchilar bilan birgalikda aniqlanadi. Bu yerda yozilganlar va'da emas, reja."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Kimlar uchun",
+          "title": "Ta'limni Excel va elektron pochta orqali kuzatayotgan jamoalar uchun",
+          "text": "Majburiy ta'lim, yangi xodimlarni moslashtirish va ichki testlarni tarqoq fayllar bilan olib borayotgan bizneslar uchun yagona joy tayyorlayapmiz.",
+          "bullets": [
+            "Kadrlar bo'limi va ta'lim mas'ullari",
+            "Filiallarda yoki joylarda ishlaydigan jamoalar",
+            "Yangi xodimlarni moslashtirish"
+          ],
+          "aside_title": "Holat",
+          "aside": [
+            {
+              "label": "Holat",
+              "value": "Tez orada"
+            },
+            {
+              "label": "Sana",
+              "value": "Hali aniq emas"
+            },
+            {
+              "label": "Narx",
+              "value": "E'lon qilinmagan; hozir to'lov olmayapmiz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Ko'p so'raladigan savollar",
+          "items": [
+            {
+              "q": "Qachon ishga tushadi?",
+              "a": "Sana bermaymiz. Kutish ro'yxatidagilarga birinchi bo'lib xabar beramiz."
+            },
+            {
+              "q": "AgotaSoft ERP bilan bog'lanadimi?",
+              "a": "Xodimlar ro'yxatini ERPdan olishni ko'rib chiqyapmiz; LMSdan alohida ham foydalanish mumkin bo'lishini istaymiz."
+            },
+            {
+              "q": "Hozirgi ta'lim materiallarimni yuklay olamanmi?",
+              "a": "Video va hujjat yuklash rejalashtirilmoqda. SCORM qo'llab-quvvatlanishi hali hal qilinmagan."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Birinchi foydalanuvchilardan biri bo'ling",
+          "text": "Kutish ro'yxatiga yoziling; reja aniqlashgani sari sizga xabar beramiz.",
+          "button": "Kutish ro'yxatiga yoziling",
+          "url": "/contact-us?urun=lms#demo"
+        }
+      ]
+    },
+    "barkod_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Tez orada · ERP moduli",
+          "title": "Telefon bilan inventarizatsiya, ERPdagi tovar qoldig'i bilan bir xil ma'lumotlarda",
+          "subtitle": "Mobil Barkod omborda va do'konda inventarizatsiya, kirim-chiqim va ko'chirishni telefon kamerasi bilan bajarish uchun loyihalanmoqda. U AgotaSoft ERPning tovar qoldig'i ma'lumotlari bilan ishlaydi.",
+          "cta_primary": "Kutish ro'yxatiga yoziling",
+          "cta_primary_url": "/contact-us?urun=mobil-barkod#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Rejalashtirilgan qamrov",
+          "title": "Birinchi versiya uchun rejalarimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Kamera bilan o'qish",
+              "text": "Alohida skanersiz telefon kamerasi bilan shtrix-kod va QR kodni o'qish."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Inventarizatsiya",
+              "text": "Inventarizatsiya varaqasi, javonlar bo'yicha sanash va farqlar ro'yxati."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Kirim, chiqim, ko'chirish",
+              "text": "Tovar qabuli, jo'natish va omborlararo ko'chirish."
+            },
+            {
+              "status": "Rejalashtirilmoqda",
+              "title": "Mahsulot haqida ma'lumot",
+              "text": "Skanerlangan mahsulotning qoldig'i, narxi va javondagi joyi."
+            }
+          ],
+          "note": "Qamrov pilot foydalanuvchilar bilan birgalikda aniqlanadi. Bu yerda yozilganlar va'da emas, reja."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Tasdiqlash tamoyili",
+          "title": "Inventarizatsiya farqi tovar qoldig'ini o'z-o'zidan o'zgartirmaydi",
+          "text": "Inventarizatsiya natijasi tuzatish taklifi sifatida ERPdagi tasdiqlash navbatiga tushadi. Vakolatli shaxs farqni ko'rib tasdiqlagach, tovar yozuvi yaratiladi; har bir amal kim tasdiqlagani bilan birga yoziladi.",
+          "bullets": [
+            "Farqlar ro'yxati avval ko'rib chiqiladi",
+            "Tasdiqlangach, tuzatish hujjati yaratiladi",
+            "Kerak bo'lsa, teskari yozuv bilan bekor qilinadi"
+          ],
+          "aside_title": "Holat",
+          "aside": [
+            {
+              "label": "Holat",
+              "value": "Tez orada"
+            },
+            {
+              "label": "Sana",
+              "value": "Hali aniq emas"
+            },
+            {
+              "label": "Bog'liq mahsulot",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Narx",
+              "value": "E'lon qilinmagan; hozir to'lov olmayapmiz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Ko'p so'raladigan savollar",
+          "items": [
+            {
+              "q": "Alohida shtrix-kod skaneri kerak bo'ladimi?",
+              "a": "Reja — telefon kamerasi bilan o'qish. Bluetooth skanerlarni qo'llab-quvvatlashni keyinroq ko'rib chiqamiz."
+            },
+            {
+              "q": "Qachon ishga tushadi?",
+              "a": "Sana bermaymiz; AgotaSoft ERP V1 dan keyin chiqadi."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Inventarizatsiyani hali ham qog'ozda qilyapsizmi?",
+          "text": "Kutish ro'yxatiga yoziling; birinchi sinovlar uchun siz bilan bog'lanamiz.",
+          "button": "Kutish ro'yxatiga yoziling",
+          "url": "/contact-us?urun=mobil-barkod#demo"
+        }
+      ]
+    },
+    "web_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Ishga tushirilgan · xizmat",
+          "title": "Boshqaruv paneli bor, tez va qidiruvda topiladigan korporativ sayt",
+          "subtitle": "Kompaniyangiz uchun maxsus loyihalangan, kontentini o'zingiz yangilay oladigan veb-sayt yaratamiz. Ushbu sayt ham xuddi shu tuzilmada ishlaydi.",
+          "cta_primary": "Taklif so'rang",
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
+          "cta_secondary": "Namuna loyiha",
+          "cta_secondary_url": "/portfolio/simad-brode"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Nimalar kiradi",
+          "title": "Korporativ saytda bo'lishi kerak bo'lganlar",
+          "items": [
+            {
+              "icon": "fas fa-pen-ruler",
+              "title": "Maxsus dizayn",
+              "text": "Tayyor shablon emas; brendingiz va kontentingizga qarab loyihalanadi."
+            },
+            {
+              "icon": "fas fa-sliders",
+              "title": "Boshqaruv paneli",
+              "text": "Sahifalar, mahsulotlar, jamoa va savol-javob kontentini dasturlashni bilmasdan yangilaysiz."
+            },
+            {
+              "icon": "fas fa-language",
+              "title": "Ko'p tilli tuzilma",
+              "text": "Har bir til o'z manzilida; agotasoft.com besh tilda ishlaydi."
+            },
+            {
+              "icon": "fas fa-magnifying-glass",
+              "title": "Qidiruv tizimlari uchun asoslar",
+              "text": "Sayt xaritasi, til teglari, tuzilgan ma'lumotlar va tez sahifalar."
+            },
+            {
+              "icon": "fas fa-envelope-open-text",
+              "title": "Aloqa shakli",
+              "text": "Elektron pochta orqali bildirishnoma va suiiste'molga qarshi cheklov bilan."
+            },
+            {
+              "icon": "fas fa-server",
+              "title": "Ishga tushirishda yordam",
+              "text": "Domen, hosting va Cloudflare sozlamalarida yordam."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Jarayon",
+          "title": "Uch qadamda ishga tushirish",
+          "soft": true,
+          "items": [
+            {
+              "title": "O'rganish",
+              "text": "Maqsadingiz, sahifalar va kontentni birgalikda aniqlaymiz."
+            },
+            {
+              "title": "Dizayn",
+              "text": "Bosh sahifa va ichki sahifalar dizaynini tasdiqlashingizga taqdim etamiz."
+            },
+            {
+              "title": "Ishlab chiqish va ishga tushirish",
+              "text": "Saytni quramiz, kontentni joylashtiramiz va ishga tushiramiz; paneldan foydalanishni ko'rsatamiz."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "Namuna",
+          "title": "agotasoft.com qanday qurilgan",
+          "text": "Sahifalar oldindan generatsiya qilinib, statik holda joylashtiriladi; kontent PHP va MySQL asosida ishlaydigan boshqaruv panelidan olinadi.",
+          "bullets": [
+            "Statik sahifalar: tez ochiladi, hujum yuzasi kichik",
+            "Kontent paneldan, nashr bir bosishda",
+            "Besh til, har bir til o'z manzilida"
+          ],
+          "link": "/portfolio/simad-brode",
+          "link_label": "Şimad Brode loyihasini ko'ring"
+        },
+        {
+          "type": "faq",
+          "title": "Ko'p so'raladigan savollar",
+          "items": [
+            {
+              "q": "Narxi qancha?",
+              "a": "Qamrovga qarab farq qiladi. Ehtiyojingizni yozing, taklif tayyorlaymiz. Hozir onlayn to'lov olmayapmiz."
+            },
+            {
+              "q": "Qancha vaqt oladi?",
+              "a": "Sahifalar soniga va kontent tayyor yoki tayyor emasligiga bog'liq. Taklif bilan birga muddatlarni ham beramiz."
+            },
+            {
+              "q": "Keyinchalik saytni o'zim yangilay olamanmi?",
+              "a": "Ha. Matn, rasm, jamoa, savol-javob kabi kontentni boshqaruv panelidan o'zgartira olasiz."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Saytingizni yangilamoqchimisiz?",
+          "text": "Hozirgi saytingiz va maqsadingizni yozing, taklif tayyorlaymiz.",
+          "button": "Taklif so'rang",
+          "url": "/contact-us?urun=kurumsal-website#demo"
+        }
+      ]
     }
   },
   "seo": {
@@ -2475,8 +4069,8 @@
   "partners_heading": "Texnologik hamkorlarimiz va homiylarimiz",
   "testimonials_heading": "Mijozlarimizning AgotaSoft haqidagi fikrlari",
   "footer": {
-    "about": "Biznesingizni o'stiruvchi sun'iy intellekt asosidagi ERP platformasi. Ishlab chiqarish va savdo kompaniyalarining raqamli transformatsiyasiga yordam beramiz.",
-    "about_alt": "AgotaSoft — biznes o'sishini tezlashtiruvchi zamonaviy ERP platformasi. Moliya, ombor va operatsiyalaringizni bitta tizimda birlashtiramiz.",
+    "about": "AgotaSoft Turkiyadagi kichik va o'rta biznes uchun AI-native ERP ishlab chiqmoqda. ERP pilot bosqichida; V1 2027-yil martida chiqadi.",
+    "about_alt": "AgotaSoft ERP'da agentlar tayyorlaydi, siz tasdiqlaysiz. Alohida mahsulotlarimiz shu ERP modullaridir.",
     "col1_title": "Kompaniya",
     "col1_links": [
       {

@@ -10,25 +10,25 @@ const PortfolioList = dynamic(() => import("@/components/portfolio/PortfolioList
 import { buildAlternates } from "@/lib/i18n/config";
 export const metadata = {
 	title: "Наши проекты | AgotaSoft",
-	description: "Наши проекты и реализованные кейсы",
+	description: "Проекты заказной разработки для наших клиентов.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/portfolio", "ru"),
 	openGraph: {
 		title: "Наши проекты | AgotaSoft",
-		description: "Наши проекты и реализованные кейсы",
+		description: "Проекты заказной разработки для наших клиентов.",
 		type: "website",
 		url: "https://agotasoft.com/ru/portfolio",
 	},
 	twitter: {
 		card: "summary_large_image",
 		title: "Наши проекты | AgotaSoft",
-		description: "Наши проекты и реализованные кейсы",
+		description: "Проекты заказной разработки для наших клиентов.",
 	},
 };
 function PortfolioPage() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.portfolio.title" fallback="Наши проекты" />} />
+			<BreadCrumb title={<CmsText path="pages.portfolio.title" fallback="Наши проекты" />} subtitle={<CmsText path="pages.portfolio.hero_subtitle" fallback="" />} />
 			<PortfolioList />
 			<Faq />
 		</>

@@ -6,7 +6,7 @@ export const metadata = {
 	title: "AgotaSoft ERP for accountants | Your client's month, ready for you",
 	description: "Close checklist, pre-checks, accountant notes and export. AgotaSoft ERP accountant pilot, V1 March 2027.",
 	author: "AgotaSoft",
-	alternates: buildAlternates("/musavir", "en", { onlyLocales: ["tr", "en"] }),
+	alternates: buildAlternates("/musavir", "en"),
 	openGraph: { title: "AgotaSoft ERP for accountants | Your client's month, ready for you", description: "Close checklist, pre-checks, accountant notes and export. AgotaSoft ERP accountant pilot, V1 March 2027.", type: "website", url: "https://agotasoft.com/en/musavir" },
 	twitter: { card: "summary_large_image", title: "AgotaSoft ERP for accountants | Your client's month, ready for you", description: "Close checklist, pre-checks, accountant notes and export. AgotaSoft ERP accountant pilot, V1 March 2027." },
 };

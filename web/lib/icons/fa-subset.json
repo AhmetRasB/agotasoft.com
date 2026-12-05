@@ -1,5 +1,5 @@
 {
-"solidFont": "/fonts/fa/fa-solid-900.woff2?v=d8deb98f99",
+"solidFont": "/fonts/fa/fa-solid-900.woff2?v=8d80c1e68f",
 "icons": [
 "address-book",
 "arrow-down",
@@ -67,7 +67,6 @@
 "dolly",
 "envelope",
 "envelope-open-text",
-"eye",
 "eye-slash",
 "face-frown",
 "facebook-f",
@@ -100,6 +99,7 @@
 "industry",
 "instagram",
 "landmark",
+"language",
 "laptop-code",
 "layer-group",
 "life-ring",
@@ -119,6 +119,7 @@
 "money-check",
 "network-wired",
 "paper-plane",
+"pen-ruler",
 "people-carry-box",
 "phone",
 "phone-volume",
@@ -139,6 +140,7 @@
 "scale-balanced",
 "screwdriver-wrench",
 "seedling",
+"server",
 "shield-alt",
 "shield-halved",
 "shirt",

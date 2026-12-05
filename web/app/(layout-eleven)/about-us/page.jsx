@@ -1,29 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import AboutContent from "@/components/about-page/AboutContent";
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	alternates: buildAlternates("/about-us"),
-	title: "AgotaSoft Hakkımızda | İşletmenizi Geleceğe Taşıyan Yazılım Çözümleri",
-	description: "ERP, CRM, Ön Muhasebe ve LMS alanlarında iki kişilik ekibimizle işletmelerin dijital dönüşümüne destek oluyoruz.",
-	keywords: "AgotaSoft hakkımızda, yazılım firması, ERP uzmanı, CRM çözümleri, dijital dönüşüm",
+	title: "Hakkımızda | AgotaSoft",
+	description: "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Ne yaptığımız, nasıl çalıştığımız ve bugün yayında olan ürünlerimiz.",
 	author: "AgotaSoft",
-	openGraph: {
-		title: "AgotaSoft Hakkımızda | Yazılım Çözümlerinde Uzman Ekip",
-		description: "İki kişilik ekibimizle işletmelerin dijital dönüşümüne destek oluyoruz.",
-		type: "website",
-		url: "https://agotasoft.com/about-us",
-	},
+	alternates: buildAlternates("/about-us"),
+	openGraph: { title: "Hakkımızda | AgotaSoft", description: "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Ne yaptığımız, nasıl çalıştığımız ve bugün yayında olan ürünlerimiz.", type: "website", url: "https://agotasoft.com/about-us" },
+	twitter: { card: "summary_large_image", title: "Hakkımızda | AgotaSoft", description: "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Ne yaptığımız, nasıl çalıştığımız ve bugün yayında olan ürünlerimiz." },
 };
 
-function AboutUs() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.about.title" fallback="Hakkımızda" />} />
-			<AboutContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="about_ai" />;
 }
-
-export default AboutUs;

@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. Ähli hukuklar goralan.",
-    "header_cta": "Demo sorap",
+    "header_cta": "Habarlaşmak",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Başla",
     "social_twitter": "",
@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP-niň gurnalyşy näçe wagt alýar?",
-      "answer": "Kompaniýaňyzyň ululygyna we modul sanyna bagly bolup, gurnama adatça 2-4 hepdäniň dowamynda tamamlanýar. Bu döwre maglumat geçirimi, ulanyjy okuwy we integrasiýa synaglary hem girýär.",
-      "column": "1"
+      "question": "AgotaSoft ERP-ni häzir ulanyp bilerinmi?",
+      "answer": "Entek ýok. AgotaSoft ERP pilot tapgyrynda; V1 2027-nji ýylyň martynda çykar. Irki elýeterlilik üçin aragatnaşyk formy arkaly ýazyň.",
+      "column": "1",
+      "title": "AgotaSoft ERP-ni häzir ulanyp bilerinmi?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Häzirki ulgamymyzdaky maglumatlary AgotaSoft-a geçirip bilerismi?",
-      "answer": "Hawa. Excel, häzirki ERP/buhgalteriýa programmalary we beýleki çeşmelerden jari hasap, ammar, hasap-faktura we müşderi maglumatlaryňyzy howpsuz geçirýäris. Geçiriş prosesi bilermenler toparymyz tarapyndan alnyp barylýar.",
-      "column": "1"
+      "question": "\"AI esasly ERP\" näme diýmek?",
+      "answer": "Bank gabat getirmesi, gelen e-resminamalar, töleg ýygnamak boýunça ýatlatmalar we aý ahyry ýaly gaýtalanýan işleri agentler taýýarlaýar; siz tassyklaýarsyňyz. Tassyklamasyz bir setir hem ýazylmaýar.",
+      "column": "1",
+      "title": "\"AI esasly ERP\" näme diýmek?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Maglumatlarymyz näderejede howpsuz?",
-      "answer": "Maglumatlar SSL şifrlemesi arkaly iberilýär. Maglumatlaryň nädip işlenýändigi we saklanýandygy Gizlinlik syýasatymyzda düşündirilýär.",
-      "column": "1"
+      "question": "Maglumatlarym nähili goralýar?",
+      "answer": "Her kompaniýanyň maglumatlary aýry saklanýar, elýeterlilik rol hukuklary bilen çäklendirilýär. Jikme-jiklikler we entek etmedik işlerimiz Howpsuzlyk we KVKK sahypasynda.",
+      "column": "1",
+      "title": "Maglumatlarym nähili goralýar?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "AI goldawyny öçürip bilerismi?",
-      "answer": "Hawa. AgotaSoft çözgütleri hem AI goldawy bilen, hem klassiki režimde işleýär. AI maslahatlary, awtomatlaşdyrmalar we akylly hasabat düýbünden isleg boýunça — islseniz ulgamy doly el bilen ulanyp bilersiňiz.",
-      "column": "1"
+      "question": "Haýsy önümleriňiz häzir elýeterli?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) we Planlayalim. CRM, LMS we Mobil ştrih-kod ulgamy ýakynda.",
+      "column": "1",
+      "title": "Haýsy önümleriňiz häzir elýeterli?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Haýsy töleg usullaryny goldaýarsyňyz?",
-      "answer": "Aýlyk ýa-da ýyllyk abunalyk boýunça bank kartasy we bank geçirimi bilen töleg kabul edýäris. Korporatiw paketlerde hasap-faktura esasynda töleg mümkinçiligi hem bar.",
-      "column": "2"
+      "question": "Häzirki programmamdan geçip bilerinmi?",
+      "answer": "AgotaSoft ERP-de açylyş galyndylaryny we ýapylmadyk ýazgylary geçirmek V1-iň maksatlarynyň hatarynda. Ulanýan programmaňyzy formda görkeziň.",
+      "column": "1",
+      "title": "Häzirki programmamdan geçip bilerinmi?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Näçe ulanyjy bilen başlap bileris?",
-      "answer": "1 ulanyjydan başlap, biznesiňiz ösdükçe ulanyjy sanyny islendik wagt artdyryp bilersiňiz. Paket jikme-jiklikleri üçin bahalar sahypamyza serediň.",
-      "column": "2"
-    },
-    {
-      "question": "Türkiýäniň e-hasap-faktura (GİB) integrasiýasy barmy?",
-      "answer": "AgotaSoft buhgalteriýasynda hasap-fakturalar ulgamyň içinde çykarylýar we her birine resminama görnüşi (e-hasap-faktura, e-arhiw ýa-da kagyz) bellenip bilner. Hasap-fakturalary GİB-e gönüden-göni iberýän integrator birikmesi häzirlikçe ýok.",
-      "column": "2"
-    },
-    {
-      "question": "Goldaw hyzmaty nähili işleýär?",
-      "answer": "Ähli müşderilerimize e-poçta we telefon arkaly goldaw berýäris. Gurnamadan soň toparyňyza mugt okuw berýäris.",
-      "column": "2"
+      "question": "Töleg alýarsyňyzmy?",
+      "answer": "Ýok, häzir töleg almaýarys. Bahasy açyk önümlerde bahany görüp bilersiňiz; satyn almagyň ýerine biz bilen habarlaşyň.",
+      "column": "2",
+      "title": "Töleg alýarsyňyzmy?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Mugt demo ýa-da synag döwri barmy?",
-      "answer": "Hawa, ähli önümlerimiz üçin mugt demo sorap bilersiňiz we kart maglumatyny girizmezden ulgamy synap görüp bilersiňiz. Synag döwri önüme baglylykda 14-30 gün aralygynda üýtgeýär.",
-      "column": "2"
+      "answer": "Elýeterli önümlerimiziň köpüsinde mugt demo ýa-da synag döwri bar; möhleti önüme görä üýtgeýär. AgotaSoft ERP pilot tapgyrynda: irki elýeterlilik üçin biz bilen habarlaşyň.",
+      "column": "2",
+      "title": "Mugt demo ýa-da synag döwri barmy?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil enjamlardan peýdalanyp bilerismi?",
-      "answer": "Hawa, ähli AgotaSoft önümleri brauzer arkaly mobil enjamlarda oňat işleýär; ERP we CRM üçin aýratyn mobil goşundylar hem bar.",
-      "column": "2"
+      "question": "e-Fatura we GİB bilen integrasiýa barmy?",
+      "answer": "Ön Muhasebe-de her hasap-faktura resminama görnüşi (e-Fatura, e-Arşiw ýa-da kagyz) bellenýär; GİB-e (Türkiýäniň Girdejiler dolandyryşy) göni iberýän integrator baglanyşygy ýok. AgotaSoft ERP V1-de resminamalar GİB portalyna el bilen ýüklenýär we yzarlanýar; integrator baglanyşygy indiki wersiýada.",
+      "column": "2",
+      "title": "e-Fatura we GİB bilen integrasiýa barmy?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan ulanyp bilerinmi?",
+      "answer": "Ön Muhasebe-niň iOS programmasy we web paneli bar. AgotaSoft ERP-de tassyklamalar üçin mobil ekran V1 dizaýnynda göz öňünde tutulýar.",
+      "column": "2",
+      "title": "Telefondan ulanyp bilerinmi?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Goldaw nähili işleýär?",
+      "answer": "info@agotasoft.com we telefon arkaly habarlaşyp bilersiňiz; soraglaryňyza esaslandyryjylar jogap berýär. Belli bir jogap möhletini kepillendirmeýäris.",
+      "column": "2",
+      "title": "Goldaw nähili işleýär?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Habarlaşmak",
       "hero_title": "Biz bilen habarlaşyň",
-      "hero_subtitle": "AgotaSoft programma çözgütleri barada jikme-jik maglumat almak, demo sorap ýa-da taslamalaryňyzy maslahatlaşmak üçin biz bilen habarlaşyň.",
-      "form_title": "Demo sorag formasy",
-      "form_intro": "Aşakdaky formy dolduryp, mugt demo sorap ýa-da bilermenler toparymyz bilen duşuşyk belläp bilersiňiz.",
-      "quick_title": "Çalt habarlaşma mümkinçilikleri",
-      "quick_subtitle": "Size laýyk gelýän habarlaşma usulyny saýlaň",
+      "hero_subtitle": "Önümlerimiz, irki elýeterlilik ýa-da taslama barada ýazyň.",
+      "form_title": "Habarlaşma formy",
+      "form_intro": "Formy dolduryň, gysga wagtda size jogap bereris. Häzir töleg kabul etmeýäris; bahalar we irki elýeterlilik barada hem şu ýerden sorap bilersiňiz.",
+      "quick_title": "Beýleki ýollar",
+      "quick_subtitle": "Formuň ýerine göni habarlaşmak isleseňiz.",
       "chat_title": "Janly goldaw",
       "chat_text": "Onlaýn çat arkaly dessine kömek alyň",
       "chat_button": "Çaty başla",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Toparymyz",
-      "hero_title": "Üstünligimiziň arkasyndaky topar",
-      "hero_subtitle": "Bilermenler toparymyz bilen kompaniýalaryň sanly özgertmesine ýol açýarys.",
+      "hero_title": "AgotaSoft-y döredýän topar",
+      "hero_subtitle": "Biz iki esaslandyryjydan ybarat kiçi topar. Önümleri özümiz taslaýarys, ýazýarys we goldaýarys.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Taslamalarymyz",
-      "hero_title": "Taslamalarymyz we tamamlanan işlerimiz",
+      "hero_title": "Müşderilerimiz üçin eden taslamalarymyz",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bular sargyt boýunça programma taslamalary, AgotaSoft ERP gurnalmasy däl.",
+      "more_label": "Taslamany görmek"
     },
     "blog": {
       "title": "Blog",
@@ -2475,8 +2507,8 @@
   "partners_heading": "Tehnologiýa hyzmatdaşlarymyz we hemaýatkärlerimiz",
   "testimonials_heading": "Müşderilerimiziň AgotaSoft hakyndaky pikirleri",
   "footer": {
-    "about": "Işiňizi ösdürýän emeli intellekt esasly ERP platformasy. Önümçilik we söwda kompaniýalarynyň sanly özgertmesine goldaw berýäris.",
-    "about_alt": "AgotaSoft — işewürligiň ösüşini çaltlandyrýan döwrebap ERP platformasy. Maliýe, ammar we amallaryňyzy bir ulgamda birleşdirýäris.",
+    "about": "AgotaSoft Türkiýedäki kiçi we orta kärhanalar üçin AI esasly ERP döredýär. ERP pilot tapgyrynda; V1 2027-nji ýylyň mart aýynda çykar.",
+    "about_alt": "AgotaSoft ERP-de agentler taýýarlaýar, siz tassyklaýarsyňyz. Aýratyn önümlerimiz şol bir ERP-iň modullarydyr.",
     "col1_title": "Kompaniýa",
     "col1_links": [
       {

@@ -6,7 +6,7 @@ export const metadata = {
 	title: "Müşavirler için AgotaSoft ERP | Mükellefin ayı size hazır gelsin",
 	description: "Kapanış listesi, ön kontrol, müşavir notları ve dışa aktarım. AgotaSoft ERP müşavir pilotu, V1 Mart 2027.",
 	author: "AgotaSoft",
-	alternates: buildAlternates("/musavir", "tr", { onlyLocales: ["tr", "en"] }),
+	alternates: buildAlternates("/musavir", "tr"),
 	openGraph: { title: "Müşavirler için AgotaSoft ERP | Mükellefin ayı size hazır gelsin", description: "Kapanış listesi, ön kontrol, müşavir notları ve dışa aktarım. AgotaSoft ERP müşavir pilotu, V1 Mart 2027.", type: "website", url: "https://agotasoft.com/musavir" },
 	twitter: { card: "summary_large_image", title: "Müşavirler için AgotaSoft ERP | Mükellefin ayı size hazır gelsin", description: "Kapanış listesi, ön kontrol, müşavir notları ve dışa aktarım. AgotaSoft ERP müşavir pilotu, V1 Mart 2027." },
 };

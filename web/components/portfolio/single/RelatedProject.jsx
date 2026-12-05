@@ -1,33 +1,39 @@
 "use client";
 
 import Link from "next/link";
-import CmsImg from "@/components/cms/CmsImg";
 import { useCmsList } from "@/hooks/useCmsItem";
-import { useLocalePrefix } from "@/hooks/useLocale";
+import { useLocale, useLocalePrefix } from "@/hooks/useLocale";
 import { itemPath, itemSlug as toSlug } from "@/lib/cms/itemSlug";
+import { SectionHead, Tag } from "@/components/ai/shared";
+import { PORTFOLIO_LABELS } from "./PortfolioDetails";
 
 function RelatedProject({ itemSlug }) {
 	const prefix = useLocalePrefix();
+	const locale = useLocale();
+	const t = PORTFOLIO_LABELS[locale] || PORTFOLIO_LABELS.tr;
 	const items = useCmsList("portfolio");
 	const related = items.filter((item) => toSlug(item) !== toSlug({ slug: itemSlug })).slice(0, 2);
 	if (!related.length) return null;
 
 	return (
-		<section className="agf-section" style={{ background: "var(--bg-soft)" }}>
+		<section className="agf-section ai-band ai-band--soft">
 			<div className="agf-container">
-				<div className="agf-platform-head">
-					<h2 className="agf-headline agf-h2">Diğer Referanslarımız</h2>
-				</div>
-				<div className="agf-grid agf-grid--2">
-					{related.map((item) => (
-						<Link className="agf-case-card" href={`${prefix}${itemPath("portfolio", item)}`} key={item.title}>
-							<CmsImg src={item.image} alt={item.title || "Image"} width={800} height={520} />
-							<div className="agf-case-body">
-								<h3>{item.title}</h3>
-								<p>{item.category_label}</p>
-							</div>
-						</Link>
-					))}
+				<SectionHead title={t.related} />
+				<div className="ai-two">
+					{related.map((item) => {
+						const [kind, ...rest] = String(item.category_label || "").split("·");
+						const detail = rest.join("·").trim();
+						return (
+							<Link className="ai-card ai-trust" href={`${prefix}${itemPath("portfolio", item)}`} key={item.title}>
+								<div className="ai-agent-top">{detail ? <Tag>{kind.trim()}</Tag> : <span />}</div>
+								<h3 className="agf-headline">{item.title}</h3>
+								<p>{detail || kind}</p>
+								<span className="ai-link">
+									{t.more} <i className="fas fa-arrow-right" aria-hidden="true"></i>
+								</span>
+							</Link>
+						);
+					})}
 				</div>
 			</div>
 		</section>

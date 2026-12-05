@@ -37,7 +37,7 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Esasy platforma",
-			"description": "Ähli Agota programmalarynyň esasynda işleýän ERP, CRM we okuw infrastrukturasy.",
+			"description": "AI esasly AgotaSoft ERP we onuň modullary, şeýle hem CRM we LMS.",
 			"products": [
 				{
 					"slug": "erp",

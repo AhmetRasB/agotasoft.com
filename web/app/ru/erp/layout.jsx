@@ -1,26 +1,17 @@
 import Footer from "@/components/home/home-one/footer";
 import Header from "@/components/home/home-one/header/multi-page";
-
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "Система AgotaSoft ERP | AgotaSoft",
-	description: "Управляйте складом, финансами, планированием производства, закупками и кадрами в единой интегрированной системе. Повышайте эффективность, снижайте затраты и ускоряйте рост.",
+	title: "AgotaSoft ERP | AI-native ERP: агенты готовят, вы подтверждаете",
+	description: "Продажи, склад, закупки, банк и бухгалтерия в одной системе; рутинную работу готовят агенты. Состав V1, экраны и дорожная карта. Пилот · V1 в марте 2027.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/erp", "ru"),
-	openGraph: {
-		title: "AgotaSoft ERP: все процессы от производства до финансов на одной платформе",
-		description: "Управляйте складом, финансами, планированием производства, закупками и кадрами в единой интегрированной системе. Повышайте эффективность, снижайте затраты и ускоряйте рост.",
-		type: "website",
-		url: "https://agotasoft.com/ru/erp",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "Система AgotaSoft ERP | AgotaSoft",
-		description: "Управляйте складом, финансами, планированием производства, закупками и кадрами в единой интегрированной системе. Повышайте эффективность, снижайте затраты и ускоряйте рост.",
-	},
+	openGraph: { title: "AgotaSoft ERP | AI-native ERP: агенты готовят, вы подтверждаете", description: "Продажи, склад, закупки, банк и бухгалтерия в одной системе; рутинную работу готовят агенты. Состав V1, экраны и дорожная карта. Пилот · V1 в марте 2027.", type: "website", url: "https://agotasoft.com/ru/erp" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft ERP | AI-native ERP: агенты готовят, вы подтверждаете", description: "Продажи, склад, закупки, банк и бухгалтерия в одной системе; рутинную работу готовят агенты. Состав V1, экраны и дорожная карта. Пилот · V1 в марте 2027." },
 };
 
-function ERPLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function ERPLayout({ children }) {
 	);
 }
 
-export default ERPLayout;
+export default PageLayout;

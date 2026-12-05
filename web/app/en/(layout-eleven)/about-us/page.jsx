@@ -1,33 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import AboutContent from "@/components/about-page/AboutContent";
-
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "About Us | AgotaSoft",
-	description: "With our two-person team, we help businesses with digital transformation across ERP, CRM, Bookkeeping and LMS.",
+	title: "About us | AgotaSoft",
+	description: "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. What we do, how we work and which products are live today.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/about-us", "en"),
-	openGraph: {
-		title: "About Us | AgotaSoft",
-		description: "With our two-person team, we help businesses with digital transformation across ERP, CRM, Bookkeeping and LMS.",
-		type: "website",
-		url: "https://agotasoft.com/en/about-us",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "About Us | AgotaSoft",
-		description: "With our two-person team, we help businesses with digital transformation across ERP, CRM, Bookkeeping and LMS.",
-	},
+	openGraph: { title: "About us | AgotaSoft", description: "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. What we do, how we work and which products are live today.", type: "website", url: "https://agotasoft.com/en/about-us" },
+	twitter: { card: "summary_large_image", title: "About us | AgotaSoft", description: "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. What we do, how we work and which products are live today." },
 };
 
-function AboutUs() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.about.title" fallback="About Us" />} />
-			<AboutContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="about_ai" />;
 }
-
-export default AboutUs;

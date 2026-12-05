@@ -21,10 +21,9 @@ export const LOCALE_HREFLANG = {
 export const SITE_URL = "https://agotasoft.com";
 
 // Pages that exist only in some languages (default-locale path → locales). Other pages exist in all.
-export const PARTIAL_LOCALE_PATHS = {
-	"/musavir": ["tr", "en"],
-	"/guvenlik": ["tr", "en"],
-};
+// Pages that exist only in some languages (path's first segment -> locales). Empty for now:
+// every page ships in all five languages.
+export const PARTIAL_LOCALE_PATHS = {};
 
 export function localesForPath(path) {
 	const clean = `/${String(path || "/").split("/").filter(Boolean)[0] || ""}`;

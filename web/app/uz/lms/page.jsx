@@ -1,14 +1,5 @@
-import Breadcrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import LmsContent from "@/components/product-pages/LmsContent";
+import AiBlocks from "@/components/ai/AiBlocks";
 
-function LMSPage() {
-	return (
-		<>
-			<Breadcrumb title={<CmsText path="pages.lms.title" fallback="AgotaSoft LMS tizimi" />} />
-			<LmsContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="lms_ai" />;
 }
-
-export default LMSPage;

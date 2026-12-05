@@ -10,13 +10,13 @@ const PortfolioList = dynamic(() => import("@/components/portfolio/PortfolioList
 
 export const metadata = {
 	alternates: buildAlternates("/portfolio"),
-	title: "Referanslarımız | AgotaSoft",
-	description: "AgotaSoft'un gerçekleştirdiği projeler ve referans müşterileri.",
+	title: "Referanslar | AgotaSoft",
+	description: "Müşterilerimiz için geliştirdiğimiz özel yazılım projeleri.",
 };
 function PortfolioPage() {
 	return (
 		<>
-			<BreadCrumb title={<CmsText path="pages.portfolio.title" fallback="Referanslar" />} />
+			<BreadCrumb title={<CmsText path="pages.portfolio.title" fallback="Referanslar" />} subtitle={<CmsText path="pages.portfolio.hero_subtitle" fallback="" />} />
 			<PortfolioList />
 			<Faq />
 		</>

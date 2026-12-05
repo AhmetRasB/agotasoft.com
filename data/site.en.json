@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "How long does an AgotaSoft ERP setup take?",
-      "answer": "Depending on the size of your business and the number of modules, setup is usually completed within 2-4 weeks, including data migration, user training and integration testing.",
-      "column": "1"
+      "question": "Can I use AgotaSoft ERP today?",
+      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. For early access, write to us through the contact form.",
+      "column": "1",
+      "title": "Can I use AgotaSoft ERP today?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Can we migrate data from our current system to AgotaSoft?",
-      "answer": "Yes. We securely migrate your current-account, inventory, invoice and customer data from Excel, your existing ERP/accounting software and other sources. Migration is managed by our expert team.",
-      "column": "1"
+      "question": "What does \"AI-native ERP\" mean?",
+      "answer": "Agents prepare repetitive work such as bank matching, incoming e-documents, collection reminders and month-end; you approve. Not a single line is posted without approval.",
+      "column": "1",
+      "title": "What does \"AI-native ERP\" mean?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "How secure is our data?",
-      "answer": "Data is transmitted over SSL encryption. How data is processed and stored is explained in our Privacy Policy.",
-      "column": "1"
+      "question": "How is my data protected?",
+      "answer": "Each company's data is kept separate, and access is limited by role permissions. Details, and what we have not done yet, are on the Security and KVKK page.",
+      "column": "1",
+      "title": "How is my data protected?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Can we turn off the AI features?",
-      "answer": "Yes. AgotaSoft solutions work in both AI-assisted and classic mode. AI suggestions, automations and smart reporting are entirely optional — you can run the system fully manually if you prefer.",
-      "column": "1"
+      "question": "Which of your products are live today?",
+      "answer": "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta) and Planlayalim. CRM, LMS and Mobile Barcode are coming soon.",
+      "column": "1",
+      "title": "Which of your products are live today?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Which payment methods do you support?",
-      "answer": "We accept credit card and bank transfer for monthly or annual subscriptions. Enterprise packages can also be invoiced.",
-      "column": "2"
+      "question": "Can I switch from my current software?",
+      "answer": "Importing opening balances and open items into AgotaSoft ERP is among the V1 goals. Mention the software you use in the form.",
+      "column": "1",
+      "title": "Can I switch from my current software?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "How many users can we start with?",
-      "answer": "You can start with a single user and increase your user count anytime as your business grows. See our pricing page for package details.",
-      "column": "2"
+      "question": "Do you take payments?",
+      "answer": "No, we are not taking payments right now. You can see the price of products with public pricing; instead of buying, contact us.",
+      "column": "2",
+      "title": "Do you take payments?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
-      "question": "Do you support Turkish e-invoice (GİB) integration?",
-      "answer": "In AgotaSoft Bookkeeping, invoices are issued inside the system and each one can be tagged with a document type (e-invoice, e-archive or paper). There is currently no integrator connection that submits invoices directly to GİB.",
-      "column": "2"
+      "question": "Is there a free demo or trial?",
+      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access.",
+      "column": "2",
+      "title": "Is there a free demo or trial?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
+    },
+    {
+      "question": "Do you have e-invoice and GİB integration?",
+      "answer": "In Pre-Accounting, each invoice is assigned a document type (e-invoice, e-archive or paper); there is no integrator connection that sends directly to GİB. In AgotaSoft ERP V1, documents are uploaded to the GİB portal manually and tracked; an integrator connection comes in a later version.",
+      "column": "2",
+      "title": "Do you have e-invoice and GİB integration?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Can I use it on my phone?",
+      "answer": "Pre-Accounting has an iOS app and a web panel. In AgotaSoft ERP, a mobile screen for approvals is part of the V1 design.",
+      "column": "2",
+      "title": "Can I use it on my phone?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
     },
     {
       "question": "How does support work?",
-      "answer": "All customers get email and phone support. We provide free training for your team after setup.",
-      "column": "2"
-    },
-    {
-      "question": "Is there a free demo or trial period?",
-      "answer": "Most of our live products offer a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access. We are not taking payments right now.",
-      "column": "2"
-    },
-    {
-      "question": "Can we access it from mobile devices?",
-      "answer": "Yes, all AgotaSoft products work in a mobile-friendly browser experience; ERP and CRM also offer dedicated mobile apps.",
-      "column": "2"
+      "answer": "You can reach us at info@agotasoft.com and by phone; the founders answer your questions. We do not commit to a specific response time.",
+      "column": "2",
+      "title": "How does support work?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Contact",
       "hero_title": "Get in Touch With Us",
-      "hero_subtitle": "Contact us for detailed information about AgotaSoft software solutions, to request a demo, or to discuss your projects.",
+      "hero_subtitle": "Write to us about our products, early access or a project.",
       "form_title": "Contact form",
       "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here.",
-      "quick_title": "Quick Contact Options",
-      "quick_subtitle": "Choose the contact method that suits you best",
+      "quick_title": "Other ways",
+      "quick_subtitle": "If you would rather reach us directly than use the form.",
       "chat_title": "Live Support",
       "chat_text": "Get instant help via online chat",
       "chat_button": "Start Chat",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Our Team",
-      "hero_title": "The Team Behind Our Success",
-      "hero_subtitle": "Our expert team leads businesses through digital transformation.",
+      "hero_title": "The team building AgotaSoft",
+      "hero_subtitle": "We are a small team of two co-founders. We design, build and support our products ourselves.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Case Studies",
-      "hero_title": "Our Case Studies and Completed Projects",
+      "hero_title": "Projects we built for our clients",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "These are custom software projects, not AgotaSoft ERP installations.",
+      "more_label": "View project"
     },
     "blog": {
       "title": "Blog",

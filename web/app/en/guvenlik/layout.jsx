@@ -6,7 +6,7 @@ export const metadata = {
 	title: "Security and privacy | AgotaSoft ERP",
 	description: "Approval principle, tamper-evident audit log, role permissions and data isolation between companies, plus what we have not done yet.",
 	author: "AgotaSoft",
-	alternates: buildAlternates("/guvenlik", "en", { onlyLocales: ["tr", "en"] }),
+	alternates: buildAlternates("/guvenlik", "en"),
 	openGraph: { title: "Security and privacy | AgotaSoft ERP", description: "Approval principle, tamper-evident audit log, role permissions and data isolation between companies, plus what we have not done yet.", type: "website", url: "https://agotasoft.com/en/guvenlik" },
 	twitter: { card: "summary_large_image", title: "Security and privacy | AgotaSoft ERP", description: "Approval principle, tamper-evident audit log, role permissions and data isolation between companies, plus what we have not done yet." },
 };

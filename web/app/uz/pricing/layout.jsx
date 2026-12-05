@@ -4,20 +4,11 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 export const metadata = {
 	title: "Narxlar | AgotaSoft",
-	description: "AgotaSoft dasturiy yechimlari uchun moslashuvchan narx variantlari. Kichik bizneslardan yirik kompaniyalargacha hammaga mos paketlar.",
+	description: "Ishga tushirilgan mahsulotlarning boshlang'ich narxlari va AgotaSoft ERP, CRM, LMS uchun kutish ro'yxati. Onlayn to'lov qabul qilinmaydi.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/pricing", "uz"),
-	openGraph: {
-		title: "Biznesingiz hajmiga mos paketlar",
-		description: "AgotaSoft dasturiy yechimlari uchun moslashuvchan narx variantlari. Kichik bizneslardan yirik kompaniyalargacha hammaga mos paketlar.",
-		type: "website",
-		url: "https://agotasoft.com/uz/pricing",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "Narxlar | AgotaSoft",
-		description: "AgotaSoft dasturiy yechimlari uchun moslashuvchan narx variantlari. Kichik bizneslardan yirik kompaniyalargacha hammaga mos paketlar.",
-	},
+	openGraph: { title: "Narxlar | AgotaSoft", description: "Ishga tushirilgan mahsulotlarning boshlang'ich narxlari va AgotaSoft ERP, CRM, LMS uchun kutish ro'yxati. Onlayn to'lov qabul qilinmaydi.", type: "website", url: "https://agotasoft.com/uz/pricing" },
+	twitter: { card: "summary_large_image", title: "Narxlar | AgotaSoft", description: "Ishga tushirilgan mahsulotlarning boshlang'ich narxlari va AgotaSoft ERP, CRM, LMS uchun kutish ro'yxati. Onlayn to'lov qabul qilinmaydi." },
 };
 
 function PricingLayout({ children }) {

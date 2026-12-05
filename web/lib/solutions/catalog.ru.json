@@ -37,7 +37,7 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Базовая платформа",
-			"description": "ERP, CRM и платформа обучения, на которых работают все приложения Agota.",
+			"description": "AI-native AgotaSoft ERP и её модули, а также CRM и LMS.",
 			"products": [
 				{
 					"slug": "erp",

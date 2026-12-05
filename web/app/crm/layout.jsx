@@ -3,25 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	alternates: buildAlternates("/crm"),
-	title: "AgotaSoft CRM | Müşteri İlişkilerinizi Güçlendirin, Satışlarınızı Artırın",
-	description: "AgotaSoft CRM sistemi ile müşteri veritabanı yönetimi, satış fırsatı takibi, pazarlama otomasyonu ve müşteri hizmetlerini optimize edin.",
-	keywords: "CRM, müşteri ilişkileri yönetimi, satış yönetimi, pazarlama otomasyonu, müşteri hizmetleri, AgotaSoft CRM",
+	title: "AgotaSoft CRM | Yakında: ERP ile aynı veride müşteri ve satış",
+	description: "Müşteri, fırsat ve satış hattını ERP'deki cari kartla aynı veride tutmak için tasarlanan AgotaSoft CRM. Yakında; bekleme listesi açık.",
 	author: "AgotaSoft",
-	openGraph: {
-		title: "AgotaSoft CRM | Müşteri İlişkileri Yönetim Sistemi",
-		description: "Müşteri ilişkilerinizi güçlendirin, satış süreçlerinizi optimize edin ve büyümenizi hızlandırın.",
-		type: "website",
-		url: "https://agotasoft.com/crm",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft CRM | Müşteri İlişkileri Yönetimi",
-		description: "Satışlarınızı artırın, müşteri memnuniyetini yükseltin",
-	},
+	alternates: buildAlternates("/crm"),
+	openGraph: { title: "AgotaSoft CRM | Yakında: ERP ile aynı veride müşteri ve satış", description: "Müşteri, fırsat ve satış hattını ERP'deki cari kartla aynı veride tutmak için tasarlanan AgotaSoft CRM. Yakında; bekleme listesi açık.", type: "website", url: "https://agotasoft.com/crm" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft CRM | Yakında: ERP ile aynı veride müşteri ve satış", description: "Müşteri, fırsat ve satış hattını ERP'deki cari kartla aynı veride tutmak için tasarlanan AgotaSoft CRM. Yakında; bekleme listesi açık." },
 };
 
-function CRMLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -31,4 +21,4 @@ function CRMLayout({ children }) {
 	);
 }
 
-export default CRMLayout;
+export default PageLayout;
