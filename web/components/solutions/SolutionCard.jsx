@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { productHref } from "@/lib/solutions";
+import { productHref, statusLabel } from "@/lib/solutions";
 
 export default function SolutionCard({ product, prefix, ui }) {
 	return (
@@ -8,7 +8,7 @@ export default function SolutionCard({ product, prefix, ui }) {
 				<span className="agf-card-icon">
 					<i className={product.icon}></i>
 				</span>
-				{product.status === "soon" ? <span className="agf-soon">{ui.soon}</span> : null}
+				{statusLabel(product, ui) ? <span className="agf-soon">{statusLabel(product, ui)}</span> : null}
 			</div>
 			{product.sector ? <div className="agf-sol-card-sector">{product.sector}</div> : null}
 			<h3>{product.name}</h3>

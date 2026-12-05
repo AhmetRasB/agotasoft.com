@@ -8,7 +8,8 @@ export default function Hero() {
 	const cms = useCms();
 	const prefix = useLocalePrefix();
 	const hero = cms.hero || {};
-	const heroImage = cms.pages?.erp?.hero_image || "/images/about/DashboardTR.png";
+	// Always the V1 design preview: the old CMS image was a copy of another project's UI (Brain erp #18).
+	const heroImage = "/images/ai/genel-bakis.png";
 
 	return (
 		<section className="agf-hero">

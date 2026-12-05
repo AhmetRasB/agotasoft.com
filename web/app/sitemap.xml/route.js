@@ -1,4 +1,4 @@
-import { LOCALES, LOCALE_HREFLANG, SITE_URL, localePrefix } from "@/lib/i18n/config";
+import { LOCALE_HREFLANG, SITE_URL, localePrefix, localesForPath } from "@/lib/i18n/config";
 import { detailSlugs } from "@/lib/solutions";
 
 const PATHS = [
@@ -8,6 +8,8 @@ const PATHS = [
 	{ path: "/service", changefreq: "weekly", priority: "0.9" },
 	{ path: "/solutions", changefreq: "weekly", priority: "0.9" },
 	{ path: "/erp", changefreq: "weekly", priority: "0.9" },
+	{ path: "/musavir", changefreq: "monthly", priority: "0.8" },
+	{ path: "/guvenlik", changefreq: "monthly", priority: "0.7" },
 	{ path: "/crm", changefreq: "weekly", priority: "0.9" },
 	{ path: "/pre-accounting", changefreq: "weekly", priority: "0.9" },
 	{ path: "/lms", changefreq: "weekly", priority: "0.9" },
@@ -30,12 +32,13 @@ function urlFor(path, locale) {
 
 export async function GET() {
 	const entries = PATHS.map(({ path, changefreq, priority }) => {
-		const alternates = LOCALES.map(
+		const locales = localesForPath(path);
+		const alternates = locales.map(
 			(locale) => `    <xhtml:link rel="alternate" hreflang="${LOCALE_HREFLANG[locale]}" href="${urlFor(path, locale)}" />`,
 		).join("\n");
 		const xDefault = `    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor(path, "tr")}" />`;
 
-		return LOCALES.map(
+		return locales.map(
 			(locale) => `  <url>
     <loc>${urlFor(path, locale)}</loc>
     <changefreq>${changefreq}</changefreq>

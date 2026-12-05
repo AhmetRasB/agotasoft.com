@@ -90,7 +90,7 @@ export default function ServiceContent() {
 									<span className="agf-browser-dot"></span>
 									<span className="agf-browser-dot"></span>
 								</div>
-								<ResponsiveImage src="/images/about/DashboardTR.png" alt="AgotaSoft Çözümleri" sizes="(max-width: 860px) calc(100vw - 32px), 560px" />
+								<ResponsiveImage src="/images/ai/genel-bakis.png" alt="AgotaSoft Çözümleri" sizes="(max-width: 860px) calc(100vw - 32px), 560px" />
 							</div>
 						</div>
 					</div>

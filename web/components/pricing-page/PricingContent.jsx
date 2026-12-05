@@ -4,8 +4,8 @@ import { useState } from "react";
 import { useCms } from "@/hooks/useCms";
 import { useLocale, useLocalePrefix } from "@/hooks/useLocale";
 import { withLocale } from "@/lib/i18n/config";
-import { findProduct, getCatalog, productHref } from "@/lib/solutions";
-import { READY_COPY, READY_PRODUCTS, formatPrice } from "@/lib/i18n/readyProducts";
+import { findProduct, getCatalog, productHref, statusLabel } from "@/lib/solutions";
+import { NOT_ON_SALE_GROUPS, READY_COPY, READY_PRODUCTS, formatPrice } from "@/lib/i18n/readyProducts";
 
 const DEFAULT_PRODUCTS = [
 	{ id: "all", name: "Tüm Çözümler", icon: "fas fa-th-large" },
@@ -24,7 +24,8 @@ export default function PricingContent() {
 	const page = cms.pages?.pricing || {};
 	const products = cms.pricing_products?.length ? cms.pricing_products : DEFAULT_PRODUCTS;
 	const [selectedProduct, setSelectedProduct] = useState("all");
-	const packages = cms.pricing?.[selectedProduct] || [];
+	const notOnSale = NOT_ON_SALE_GROUPS.includes(selectedProduct);
+	const packages = notOnSale ? [] : cms.pricing?.[selectedProduct] || [];
 
 	return (
 		<>
@@ -69,6 +70,17 @@ export default function PricingContent() {
 							{page.packages_subtitle || "İşletmenizin büyüklüğüne uygun çözüm paketleri"}
 						</p>
 					</div>
+					{notOnSale ? (
+						<div className="ai-info" style={{ background: "#fff", maxWidth: 820, margin: "0 auto" }}>
+							<div>
+								<h3 className="agf-headline ai-h3">{ready.noticeTitle}</h3>
+								<p>{ready.noticeText}</p>
+							</div>
+							<a className="agf-btn agf-btn--primary" href={withLocale(`/contact-us?urun=${selectedProduct === "all" ? "erp" : selectedProduct}#demo`, prefix)}>
+								{ready.contact}
+							</a>
+						</div>
+					) : null}
 					<div className="agf-grid agf-grid--3">
 						{packages.map((pkg, index) => (
 							<div className={`agf-price-card ${pkg.popular ? "agf-price-card--popular" : ""}`} key={pkg.title + index}>
@@ -104,7 +116,7 @@ export default function PricingContent() {
 						</p>
 					</div>
 					<div className="agf-grid agf-grid--4">
-						{READY_PRODUCTS.map(({ slug, price, waitlist }) => {
+						{READY_PRODUCTS.map(({ slug, price, noPrice }) => {
 							const found = findProduct(catalog, slug);
 							if (!found) return null;
 							const { product } = found;
@@ -116,14 +128,27 @@ export default function PricingContent() {
 									<h3>{product.name}</h3>
 									<p className="agf-small">{product.tagline}</p>
 									<p style={{ fontWeight: 700, fontSize: 18, margin: "12px 0" }}>
-										{waitlist ? ready.waitlist : formatPrice(price, ready.units[price.per], locale)}
+										{noPrice ? (
+											<>
+												<span className="agf-soon" style={{ marginRight: 8 }}>
+													{statusLabel(product, catalog.ui)}
+												</span>
+												<span style={{ display: "block", fontSize: 15, marginTop: 6 }}>{ready.noPrice}</span>
+											</>
+										) : (
+											formatPrice(price, ready.units[price.per], locale)
+										)}
 									</p>
+									{/* contact_only: no purchase or sign-up action on price cards */}
 									<a
-										href={waitlist ? withLocale(`/contact-us?urun=${slug}&waitlist=1#demo`, prefix) : productHref(product, prefix)}
-										className={`agf-btn ${waitlist ? "agf-btn--primary" : "agf-btn--ghost"}`}
+										href={withLocale(`/contact-us?urun=${slug}#demo`, prefix)}
+										className="agf-btn agf-btn--primary"
 										style={{ marginTop: "auto" }}
 									>
-										{waitlist ? ready.join : ready.cta}
+										{ready.contact}
+									</a>
+									<a href={productHref(product, prefix)} className="agf-small" style={{ marginTop: 10, textAlign: "center", textDecoration: "underline" }}>
+										{ready.cta}
 									</a>
 								</div>
 							);

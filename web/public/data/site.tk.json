@@ -664,31 +664,31 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Tekstil öndürişi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Ýörite programma taslamasy · Hasaplaşyk, ammar we ştrih-kod satuwy",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil öndüriş meýilnamalaşdyrmasyny, ammar dolandyryşyny we satyn alma proseslerini AgotaSoft ERP arkaly bir platformada dolandyrýar. Integrasiýa jari hasap yzarlamasyny we maliýe hasabatyny hem öz içine alar ýaly giňeldildi."
+      "overview": "Ronex Tekstil üçin hasaplaşyklary, ammary we ştrih-kod bilen satuwy dolandyrýan ýörite programma döretdik we goldaýarys. Bu AgotaSoft ERP däl."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Tekstil keşde önümçiligi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Ýörite programma taslamasy · Katalog we teklip sorag sahypasy",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode üpjün ediji dolandyryşyny, sargyt yzarlamasyny we öndüriş hasabatyny AgotaSoft ERP bilen sanlylaşdyrdy. Tekstil keşde önümçiliginde başyndan ahyryna çenli proses görünişine ýetildi."
+      "overview": "Şimad Brode üçin nusgalar katalogy we teklip soraýyş görnüşli web sahypa döretdik. Bu AgotaSoft ERP däl."
     },
     {
       "title": "Özsim İplik",
@@ -699,7 +699,7 @@
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-söwda infrastrukturasy we integrasiýasy",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://ozsimiplik.com",
       "overview": "Özsim İplik üçin fiziki dükandan e-söwda özgertmesini alyp barýarys: e-söwda infrastrukturasyny gurnamak, mahabat hasaplaryny (Google/Meta) dolandyrmak we onlaýn töleg integrasiýasy bilen dükan internet arkaly satuw edip biler ýaly boldy."
@@ -923,7 +923,7 @@
       "hero_subtitle": "Ammar, maliýe, öndüriş meýilnamalaşdyrmasy, satyn alma we adam resurslary proseslerini ýeke-täk integrirlenen ulgam bilen dolandyryň. Netijeligi ýokarlandyryň, çykdajylary azaldyň we ösüşi çaltlandyryň.",
       "cta_primary": "Demo sorap",
       "cta_secondary": "Aýratynlyklary görüň",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP modullary we aýratynlyklary",
       "modules_subtitle": "Biznesiňiziň ähli proseslerini öz içine alýan giň gerimli ERP çözgüdi",
       "modules": [
@@ -1015,7 +1015,7 @@
       ],
       "showcase_title": "ERP ulgamy bilen gazanjak peýdalaryňyz",
       "showcase_text": "AgotaSoft ERP bilen biznesiňiziň ähli proseslerini optimizirläň we bäsdeşlikde öňe geçiň.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "ERP ulgamyňyzy şu gün gurnamaga başlaň",
       "cta_text": "30 günlük mugt synag döwri bilen AgotaSoft ERP güýjüni açyň. Gurnama we okuw goldawy girýär.",

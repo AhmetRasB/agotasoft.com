@@ -22,7 +22,8 @@ export default function DemoRequestForm() {
 
 	const copy = DEMO_FORM[locale] || DEMO_FORM.tr;
 	const catalog = getCatalog(locale);
-	const liveProducts = catalog.categories.flatMap((cat) => cat.products).filter((p) => p.status === "live");
+	const allProducts = catalog.categories.flatMap((cat) => cat.products);
+	const liveProducts = allProducts.filter((p) => p.status === "live" || p.status === "pilot");
 
 	// /contact-us/?urun=<slug> (from a product page) or ?product=<id>&package=<name> (from pricing)
 	// preselects the product and, for a package, notes it in the message.
@@ -133,6 +134,9 @@ export default function DemoRequestForm() {
 									{product.name}
 								</option>
 							))}
+							{preset?.name && !liveProducts.some((p) => p.name === preset.name) ? (
+								<option value={preset.name}>{preset.name}</option>
+							) : null}
 							<option value={copy.all}>{copy.all}</option>
 							<option value={copy.other}>{copy.other}</option>
 						</select>

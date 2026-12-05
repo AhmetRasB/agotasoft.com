@@ -1,4 +1,4 @@
-# STATE (2026-10-10)
+# STATE (2026-12-06)
 
 ## Hedef
 agotasoft.com: Next.js 14 statik export (`web/`) + PHP/MySQL admin (`admin/`, `api/`), cPanel
@@ -36,7 +36,15 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 - Ana sayfa "Partnerlerimiz": Claude for Startups, ElevenLabs, Cloudflare for Startups, AWS (yakında), metin etiketi (logo yok). 260 ölü şablon bileşeni ve eski build kopyası/zip'ler depodan silindi. Hepsi canlıda (10 Ekim).
 - Canlı sunucuda dosya yedeği: `/home/agotaso1/backup-20261006` (`data/`, `.htaccess`, yükleme zip parçaları).
 
+## Dal `feat/ai-native-site` (PR açık, canlıda değil; 2026-12-06)
+- Konum: "AI-native, agentic ERP; yan ürünler onun modülleri". Tasarım kaynağı Google Stitch "AgotaSoft ERP Financial Dashboard" projesi (Vitrin ekranları); Stitch kodu depoda yok, ekranlar headless Chrome ile PNG'ye çevrildi (`web/public/images/ai/`), örnek veri ve kurgusal firma adları.
+- TR+EN yeni: ana sayfa, /erp, /musavir, /guvenlik (`web/components/ai/`, içerik `web/lib/cms/defaults*.json` > `pages.home_ai|erp_ai|musavir|guvenlik`, stil `web/public/css/agota-ai.css`). ru/uz/tk eski metinle kalır (ERP sayfası `ErpLegacyContent`); /musavir ve /guvenlik yalnız TR/EN (`PARTIAL_LOCALE_PATHS`).
+- Söz–gerçek: ERP "Pilot · V1 Mart 2027"; CRM, LMS, Mobil Barkod "Yakında"; 24 ürün "ERP modülü · Yakında"; Ronex/Şimad/Özsim "Özel yazılım projesi" (ERP değil); ana sayfalardan vaka/istatistik şeritleri kalktı; Teklas kopyası panel görselleri (DashboardTR/TTR, Benefits) silindi; fiyat sayfasında ERP/CRM/LMS paketleri gizli, tüm düğmeler "İletişime geçin" (ödeme yok).
+- Canlıya alırken: derlemeyi yükle, sonra `database/migrations/2026-12-ai-native-site.sql` (yedek tabloları `*_bak_20261206ai`), sonra Yayınla. SQL'siz Yayınla eski metinleri geri getirir.
+- Ölçüm (yerel, gzip'li statik sunucu): ana sayfa mobil 88, /erp, /musavir, /guvenlik mobil 88, masaüstü 95; erişilebilirlik/SEO/en iyi uygulamalar 100.
+
 ## Yarım / açık
+- ru/uz/tk: yeni ana sayfa/ERP metinleri çevrilmedi; eski ERP metni hâlâ üretim/İK modülü anlatıyor; `cekirdek` kategori açıklaması yalnız TR/EN'de güncel.
 - **Sizde (yapılmadı):** eski `public_html/sofax/` klasörü hâlâ erişilebilir (`/sofax/public/data/site.json`), Çöp Kutusu'na taşınmalı; Cloudflare > Purge Everything; canlı admin şifresi değişmeli (varsayılan şifre git geçmişinde ve repo public); yedek tablolar ve `backup-20261006` klasörü işiniz bitince silinebilir.
 - Doğrulanmadı: giriş kilidinin canlıdaki çalışması, iletişim formu hız sınırı ve "Kaynak" alanının admin mesajında görünmesi (bir test talebi gönderip bakın).
 - Karar bekleyenler: Brain fiyat önerisinin kalanı (Kârlılık orta paketi, ücretsiz katmanlar, yıllıkta 2 ay hediye), başvuru önerileri (Aikido, Porter, CircleCI, Auth0, Notion, Framer: ortaklık olmadan partner alanına eklenmez), 76 "Yakında" ürünün vitrini, ana sayfa konumlandırması (ERP mi, hazır ürünler mi), admin için Cloudflare Access/IP kısıtı, diğer dillerde yasal metin, veri sorumlusunun tescilli unvanı ve mesaj saklama süresi.
