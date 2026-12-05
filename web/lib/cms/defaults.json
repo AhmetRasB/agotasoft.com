@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© 2026 AgotaSoft. Tüm hakları saklıdır.",
-    "header_cta": "Demo Talep Edin",
+    "header_cta": "İletişime geçin",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Ücretsiz Başlayın",
     "social_twitter": "",
@@ -664,42 +664,42 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Tekstil Üretimi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Özel yazılım projesi · Cari, stok ve barkodlu satış",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Özel yazılım projesi",
       "date": "Devam eden proje",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil, üretim planlama, stok/depo yönetimi ve satın alma süreçlerini AgotaSoft ERP üzerinden tek platformda yönetiyor. Entegrasyon; cari hesap takibi ve finansal raporlamayı da kapsayacak şekilde genişletildi."
+      "overview": "Ronex Tekstil için cari hesap takibi, stok ve barkodlu satış süreçlerini yöneten özel bir uygulama geliştirdik ve işletiyoruz. Bu proje AgotaSoft ERP değildir."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Tekstil Nakış & İşleme · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Özel yazılım projesi · Kartela ve teklif talebi sitesi",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Özel yazılım projesi",
       "date": "Devam eden proje",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode, tedarikçi yönetimi, sipariş takibi ve üretim raporlamasını AgotaSoft ERP ile dijitalleştirdi. Tekstil nakış üretiminde uçtan uca süreç görünürlüğü sağlandı."
+      "overview": "Şimad Brode için ürün kartelasını sergileyen ve teklif talebi toplayan bir web sitesi geliştirdik. Bu proje AgotaSoft ERP değildir."
     },
     {
       "title": "Özsim İplik",
-      "category_label": "Tekstil Aksesuar & Tuhafiye · E-Ticaret Dönüşümü",
+      "category_label": "Özel yazılım projesi · E-ticaret dönüşümü",
       "mix_class": "eticaret",
       "image": "/images/portfolio/ozsim-iplik.png",
       "url": "/single-portfolio",
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-Ticaret Altyapısı & Entegrasyon",
+      "services": "Özel yazılım projesi",
       "date": "Devam eden proje",
       "website": "https://ozsimiplik.com",
       "overview": "Özsim İplik icin fiziksel mağazadan e-ticarete açılan dijital dönüşüm sürecini yönetiyoruz: e-ticaret altyapısının kurulumu, reklam hesaplarının (Google/Meta) yönetimi ve online ödeme entegrasyonu ile mağazanın internet üzerinden satış yapabilmesi sağlandı."
@@ -708,84 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP kurulumu ne kadar sürede tamamlanır?",
-      "answer": "İşletmenizin büyüklüğüne ve modül sayısına bağlı olarak kurulum genellikle 2-4 hafta içinde tamamlanır. Bu süreçte veri aktarımı, kullanıcı eğitimi ve entegrasyon testleri de dahildir.",
+      "question": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
+      "answer": "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişim formundan yazın.",
       "column": "1",
-      "title": "AgotaSoft ERP kurulumu ne kadar sürede tamamlanır?",
-      "slug": "agotasoft-erp-kurulumu-ne-kadar-surede-tamamlanir",
-      "id": "agotasoft-erp-kurulumu-ne-kadar-surede-tamamlanir"
+      "title": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Mevcut sistemimizdeki verileri AgotaSoft'a aktarabilir miyiz?",
-      "answer": "Evet. Excel, mevcut ERP/muhasebe programları ve diğer veri kaynaklarından cari, stok, fatura ve müşteri verilerinizi güvenli şekilde aktarıyoruz. Aktarım süreci uzman ekibimiz tarafından yönetilir.",
+      "question": "\"AI-native ERP\" ne demek?",
+      "answer": "Banka eşleştirme, gelen e-belge, tahsilat hatırlatma ve ay sonu gibi tekrarlayan işleri ajanlar hazırlar; siz onaylarsınız. Onaysız tek satır kayıt yazılmaz.",
       "column": "1",
-      "title": "Mevcut sistemimizdeki verileri AgotaSoft'a aktarabilir miyiz?",
-      "slug": "mevcut-sistemimizdeki-verileri-agotasoft-a-aktarabilir-miyiz",
-      "id": "mevcut-sistemimizdeki-verileri-agotasoft-a-aktarabilir-miyiz"
+      "title": "\"AI-native ERP\" ne demek?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Verilerimiz ne kadar güvende?",
-      "answer": "Veriler SSL şifreleme ile iletilir. Verilerin nasıl işlendiği ve saklandığı Gizlilik Politikamızda açıklanır.",
+      "question": "Verilerim nasıl korunuyor?",
+      "answer": "Her şirketin verisi ayrı tutulur, erişim rol izinleriyle sınırlanır. Ayrıntılar ve henüz yapmadıklarımız Güvenlik ve KVKK sayfasında.",
       "column": "1",
-      "title": "Verilerimiz ne kadar güvende?",
-      "slug": "verilerimiz-ne-kadar-guvende",
-      "id": "verilerimiz-ne-kadar-guvende"
+      "title": "Verilerim nasıl korunuyor?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Yapay zeka desteğini kapatabilir miyiz?",
-      "answer": "Evet. AgotaSoft çözümleri hem AI destekli hem de klasik modda kullanılabilir. AI önerileri, otomasyonlar ve akıllı raporlama tamamen isteğe bağlıdır; dilerseniz sistemi tamamen manuel kullanabilirsiniz.",
+      "question": "Hangi ürünleriniz bugün yayında?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) ve Planlayalim. CRM, LMS ve Mobil Barkod yakında.",
       "column": "1",
-      "title": "Yapay zeka desteğini kapatabilir miyiz?",
-      "slug": "yapay-zeka-destegini-kapatabilir-miyiz",
-      "id": "yapay-zeka-destegini-kapatabilir-miyiz"
+      "title": "Hangi ürünleriniz bugün yayında?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Hangi ödeme yöntemlerini destekliyorsunuz?",
-      "answer": "Aylık veya yıllık abonelik modeliyle kredi kartı ve havale/EFT ile ödeme kabul ediyoruz. Kurumsal paketlerde fatura karşılığı ödeme seçeneği de sunuyoruz.",
-      "column": "2",
-      "title": "Hangi ödeme yöntemlerini destekliyorsunuz?",
-      "slug": "hangi-odeme-yontemlerini-destekliyorsunuz",
-      "id": "hangi-odeme-yontemlerini-destekliyorsunuz"
+      "question": "Mevcut programımdan geçebilir miyim?",
+      "answer": "AgotaSoft ERP'de açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Kullandığınız programı formda belirtin.",
+      "column": "1",
+      "title": "Mevcut programımdan geçebilir miyim?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Kaç kullanıcıyla başlayabiliriz?",
-      "answer": "1 kullanıcıdan başlayıp işletmeniz büyüdükçe kullanıcı sayınızı istediğiniz zaman artırabilirsiniz. Paket detayları için fiyatlandırma sayfamızı inceleyebilirsiniz.",
+      "question": "Ödeme alıyor musunuz?",
+      "answer": "Hayır, şu an ödeme almıyoruz. Fiyatı açık ürünlerde fiyatı görebilirsiniz; satın almak yerine bizimle iletişime geçin.",
       "column": "2",
-      "title": "Kaç kullanıcıyla başlayabiliriz?",
-      "slug": "kac-kullaniciyla-baslayabiliriz",
-      "id": "kac-kullaniciyla-baslayabiliriz"
-    },
-    {
-      "question": "E-Fatura ve GİB entegrasyonu var mı?",
-      "answer": "AgotaSoft Ön Muhasebe'de faturalar sistem içinde kesilir ve her faturaya belge türü (e-Fatura, e-Arşiv veya fiziki fatura) atanabilir. GİB'e doğrudan gönderim yapan bir entegratör bağlantısı şu an bulunmuyor.",
-      "column": "2",
-      "title": "E-Fatura ve GİB entegrasyonu var mı?",
-      "slug": "e-fatura-ve-gi-b-entegrasyonu-var-mi",
-      "id": "e-fatura-ve-gi-b-entegrasyonu-var-mi"
-    },
-    {
-      "question": "Destek hizmeti nasıl işliyor?",
-      "answer": "Tüm müşterilerimize e-posta ve telefon desteği sağlıyoruz. Kurulum sonrası ekibinize ücretsiz eğitim veriyoruz.",
-      "column": "2",
-      "title": "Destek hizmeti nasıl işliyor?",
-      "slug": "destek-hizmeti-nasil-isliyor",
-      "id": "destek-hizmeti-nasil-isliyor"
+      "title": "Ödeme alıyor musunuz?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Ücretsiz demo veya deneme süresi var mı?",
-      "answer": "Evet, tüm ürünlerimizde ücretsiz demo talep edebilir, kredi kartı bilgisi girmeden sistemi deneyebilirsiniz. Deneme süresi ürüne göre 14-30 gün arasında değişir.",
+      "answer": "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin.",
       "column": "2",
       "title": "Ücretsiz demo veya deneme süresi var mı?",
       "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
       "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil cihazlardan erişebilir miyiz?",
-      "answer": "Evet, tüm AgotaSoft ürünleri tarayıcı üzerinden mobil uyumlu çalışır; ERP ve CRM için ayrıca mobil uygulama seçeneklerimiz mevcuttur.",
+      "question": "E-Fatura ve GİB entegrasyonu var mı?",
+      "answer": "Ön Muhasebe'de her faturaya belge türü (e-Fatura, e-Arşiv ya da kağıt) atanır; GİB'e doğrudan gönderen entegratör bağlantısı yok. AgotaSoft ERP V1'de belgeler GİB portalına elle yüklenir ve izlenir; entegratör bağlantısı sonraki sürümde.",
       "column": "2",
-      "title": "Mobil cihazlardan erişebilir miyiz?",
-      "slug": "mobil-cihazlardan-erisebilir-miyiz",
-      "id": "mobil-cihazlardan-erisebilir-miyiz"
+      "title": "E-Fatura ve GİB entegrasyonu var mı?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan kullanabilir miyim?",
+      "answer": "Ön Muhasebe'nin iOS uygulaması ve web paneli var. AgotaSoft ERP'de onaylar için mobil ekran V1 tasarımında yer alıyor.",
+      "column": "2",
+      "title": "Telefondan kullanabilir miyim?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Destek nasıl işliyor?",
+      "answer": "info@agotasoft.com ve telefonla ulaşabilirsiniz; sorularınızı kurucular yanıtlar. Belirli bir yanıt süresi taahhüt etmiyoruz.",
+      "column": "2",
+      "title": "Destek nasıl işliyor?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -877,11 +877,11 @@
     "contact": {
       "title": "İletişim",
       "hero_title": "Bizimle İletişime Geçin",
-      "hero_subtitle": "AgotaSoft yazılım çözümleri hakkında detaylı bilgi almak, demo talep etmek veya projelerinizi görüşmek için bizimle iletişime geçin.",
-      "form_title": "Demo Talep Formu",
-      "form_intro": "Aşağıdaki formu doldurarak ücretsiz demo talebinde bulunabilir, uzman ekibimizle görüşme ayarlayabilirsiniz.",
-      "quick_title": "Hızlı İletişim Seçenekleri",
-      "quick_subtitle": "Size en uygun iletişim yöntemini seçin",
+      "hero_subtitle": "Ürünlerimiz, erken erişim ya da bir proje için yazın.",
+      "form_title": "İletişim formu",
+      "form_intro": "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve erken erişim sorularınızı da buradan iletebilirsiniz.",
+      "quick_title": "Diğer yollar",
+      "quick_subtitle": "Form yerine doğrudan ulaşmak isterseniz.",
       "chat_title": "Canlı Destek",
       "chat_text": "Online chat ile anında yardım alın",
       "chat_button": "Sohbet Başlat",
@@ -953,7 +953,7 @@
       "hero_subtitle": "Stok yönetimi, finans, üretim planlaması, satın alma ve insan kaynakları süreçlerinizi entegre bir sistemle yönetin. Verimliliği artırın, maliyetleri düşürün ve büyümenizi hızlandırın.",
       "cta_primary": "Ücretsiz Demo",
       "cta_secondary": "Özellikleri İncele",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP Modülleri ve Özellikleri",
       "modules_subtitle": "İşletmenizin tüm süreçlerini kapsayan kapsamlı ERP çözümü",
       "modules": [
@@ -1045,7 +1045,7 @@
       ],
       "showcase_title": "ERP Sistemi ile Elde Edeceğiniz Faydalar",
       "showcase_text": "AgotaSoft ERP ile işletmenizin tüm süreçlerini optimize edin ve rekabette öne geçin.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "ERP Sisteminizi Bugün Kurmaya Başlayın",
       "cta_text": "30 günlük ücretsiz deneme ile AgotaSoft ERP'nin gücünü keşfedin. Kurulum ve eğitim desteği dahil.",
@@ -1522,16 +1522,18 @@
     },
     "team": {
       "title": "Ekibimiz",
-      "hero_title": "Başarımızın arkasındaki ekip",
-      "hero_subtitle": "Uzman kadromuzla işletmelerin dijital dönüşümüne öncülük ediyoruz.",
+      "hero_title": "AgotaSoft'u geliştiren ekip",
+      "hero_subtitle": "İki kurucu ortaklı küçük bir ekibiz. Ürünleri kendimiz tasarlıyor, yazıyor ve destekliyoruz.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Referanslar",
-      "hero_title": "Referanslarımız ve tamamladığımız projeler",
+      "hero_title": "Müşterilerimiz için yaptığımız projeler",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bunlar özel yazılım projeleridir; AgotaSoft ERP kurulumu değildir.",
+      "more_label": "Projeyi incele"
     },
     "blog": {
       "title": "Blog",
@@ -2213,20 +2215,1582 @@
       "cta_secondary_link_url": "https://qrmenu.agotasoft.com/",
       "slug": "adisyon-qr",
       "id": "adisyon-qr"
+    },
+    "home_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "Onaysız tek satır yazmayan ERP.",
+        "subtitle": "AgotaSoft ERP'de ajanlar banka, e-belge, tahsilat ve ay sonu işini hazırlar. Siz onaylarsınız; deftere etkisini kaydetmeden önce görürsünüz.",
+        "cta_primary": "Erken erişim için iletişime geçin",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "Ajanları gör",
+        "cta_secondary_url": "#ajanlar",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP genel bakış ekranı: kasa, alacak, borç ve bekleyen işler",
+        "caption": "Tasarım önizlemesi · örnek veri",
+        "queue": {
+          "title": "Onay kuyruğu",
+          "count": "3 öneri",
+          "approve": "Onayla",
+          "items": [
+            {
+              "agent": "Banka",
+              "text": "14 tahsilat, 14 faturayla eşleşti"
+            },
+            {
+              "agent": "e-Belge",
+              "text": "Kuzey Ambalaj · alış faturası fişi"
+            },
+            {
+              "agent": "Tahsilat",
+              "text": "Deniz Yapı'ya 2. hatırlatma"
+            }
+          ]
+        },
+        "ledger": {
+          "title": "Defter etkisi",
+          "subtitle": "Önerilen yevmiye · onaylanınca yazılır",
+          "account": "Hesap",
+          "debit": "Borç",
+          "credit": "Alacak",
+          "lines": [
+            {
+              "code": "153.01",
+              "name": "Ticari mallar",
+              "debit": "72.000,00",
+              "credit": ""
+            },
+            {
+              "code": "191.01",
+              "name": "İndirilecek KDV",
+              "debit": "14.400,00",
+              "credit": ""
+            },
+            {
+              "code": "320",
+              "name": "Satıcılar · Kuzey Ambalaj",
+              "debit": "",
+              "credit": "86.400,00"
+            }
+          ],
+          "total": "Fiş dengeli"
+        },
+        "ask": {
+          "title": "Sor",
+          "question": "Bu ay en geç kim ödedi?",
+          "answer": "Deniz Yapı: ortalama 23 gün gecikme, açık bakiye ₺48.200. Kaynak: cari ekstre, 1–30 Kasım."
+        }
+      },
+      "how": {
+        "eyebrow": "Nasıl çalışır",
+        "title": "Ajan hazırlar, siz karar verirsiniz",
+        "steps": [
+          {
+            "title": "Ajan hazırlar",
+            "text": "Banka hareketi, gelen fatura ya da vade günü gelince ilgili ajan işi üstlenir ve öneriyi hazırlar."
+          },
+          {
+            "title": "Siz onaylarsınız",
+            "text": "Öneri gerekçesiyle onay kuyruğuna düşer. Düzenler, onaylar ya da reddedersiniz."
+          },
+          {
+            "title": "Etkisi görünür",
+            "text": "Kaydetmeden önce deftere etkisini görürsünüz. Her onay denetim kaydına yazılır, gerekirse ters kayıtla geri alınır."
+          }
+        ]
+      },
+      "agents": {
+        "eyebrow": "Ajanlar",
+        "title": "İlk dalga ajanlar",
+        "subtitle": "Her ajan tek bir işi üstlenir: veriyi toplar, öneriyi hazırlar, gerekçesini yazar. Karar sizde kalır.",
+        "badge": "Geliştiriliyor",
+        "trigger_label": "Ne zaman çalışır",
+        "prepares_label": "Ne hazırlar",
+        "approval_label": "Onay",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Banka ajanı",
+            "text": "Banka hareketlerini fatura ve carilerle eşleştirir.",
+            "trigger": "Banka hareketi içe aktarıldığında",
+            "prepares": "Eşleştirme önerisi, masraf ve komisyon fişi taslağı",
+            "approval": "Siz onaylayınca kaydedilir; kurala uyan hareketler toplu onaya gelir"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Gelen e-belge ajanı",
+            "text": "Gelen e-fatura ve fişleri okur, kaydı hazırlar.",
+            "trigger": "Gelen kutusuna e-fatura, e-arşiv ya da fiş düştüğünde",
+            "prepares": "Hesap kodlu yevmiye önerisi, stok kartı eşleşmesi, mükerrer uyarısı",
+            "approval": "Önerilen fişi görür, \"Onayla ve kaydet\" dersiniz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Kapanış ve müşavir ajanı",
+            "text": "Ay sonunu müşavire hazır hale getirir.",
+            "trigger": "Dönem sonu yaklaştığında ya da müşavir not bıraktığında",
+            "prepares": "Kapanış kontrol listesi, KDV mahsup önizlemesi, eksik evrak listesi",
+            "approval": "Dönemi yalnız yetkili kişi kapatır"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Tahsilat ajanı",
+            "text": "Vadesi gelen alacağı hatırlatır, ödeme sözünü takip eder.",
+            "trigger": "Vade günü geldiğinde ve müşteri yanıt verdiğinde",
+            "prepares": "Kademeli hatırlatma mesajı, ödeme sözü kaydı, plasiyere ziyaret görevi",
+            "approval": "Her mesaj sizin onayınızla gider"
+          }
+        ],
+        "next": {
+          "badge": "Sonraki dalga",
+          "title": "Koşullu sipariş ajanı",
+          "text": "Stok eşiğin altına düştüğünde ve fiyat koşulunuz sağlandığında sipariş taslağını hazırlar."
+        },
+        "principle_title": "İlke",
+        "principle": "Ajanlar onaysız deftere yazmaz. Her öneri gerekçesi ve deftere etkisiyle gelir. Her işlem, kimin onayladığıyla birlikte denetim kaydına düşer; gerekirse ters kayıtla geri alınır."
+      },
+      "tour": {
+        "eyebrow": "Ürün turu",
+        "title": "Ekranlar, V1 tasarımından",
+        "subtitle": "Masada klavyeyle, sahada telefonla. Aşağıdaki görüntüler V1 tasarımındandır ve örnek veri içerir.",
+        "caption": "Tasarım önizlemesi · örnek veri",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Gelen Kutusu",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Gelen Kutusu ekranı: gelen e-fatura için önerilen yevmiye kaydı ve gerekçesi",
+            "text": "Gelen belge için önerilen fiş, gerekçesi ve benzer geçmiş kayıtlar tek ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Banka",
+            "image": "/images/ai/banka.png",
+            "alt": "Banka ekranı: banka hareketleri ve eşleştirme önerileri",
+            "text": "Hareketler soldan, eşleştirme önerileri sağdan. Kurala uyanlar toplu onaya gelir."
+          },
+          {
+            "key": "sor",
+            "label": "Sor",
+            "image": "/images/ai/sor.png",
+            "alt": "Sor ekranı: doğal dilde soru ve tablo yanıtı",
+            "text": "Verinize Türkçe soru sorun; yanıt, hesaplamanın kaynağıyla gelir."
+          },
+          {
+            "key": "aysonu",
+            "label": "Ay sonu",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Ay sonu kapanış ekranı: kontrol listesi ve durumlar",
+            "text": "Kapanış listesi neyin bittiğini, neyin beklediğini gösterir."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil onay",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefonda onay kuyruğu ekranı",
+            "text": "Patron onayları telefondan verir; her kartta deftere etkisi yazar.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modüller",
+        "title": "Tek ERP, ihtiyaca göre açılan modüller",
+        "subtitle": "Yan ürünlerimiz ayrı programlar değil, aynı ERP'nin lisanslı modülleri. Tek veri, tek yetki, aynı ajan altyapısı.",
+        "core_title": "ERP çekirdeği",
+        "core_badge": "V1'de",
+        "core": [
+          "Satış faturası ve klavyeyle fatura kesme",
+          "Cari, tahsilat ve ödeme",
+          "Ürün, stok, depo ve sayım",
+          "Alış faturaları ve mal kabul",
+          "Banka ve kasa eşleştirme",
+          "Yevmiye, mizan ve KDV mahsup",
+          "Raporlar ve Sor",
+          "Müşavir dışa aktarımı",
+          "Barkodlu saha ekranları"
+        ],
+        "roadmap_badge": "Yol haritası",
+        "groups": [
+          {
+            "name": "Satış ve saha",
+            "items": [
+              {
+                "name": "Plasiyer",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Teklif",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Sipariş",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Bayi portalı",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Stok ve lojistik",
+            "items": [
+              {
+                "name": "Depo",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Sevk",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Satın alma",
+            "items": [
+              {
+                "name": "Satınal",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Talep",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Tedarikçi",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Maliyet",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Finans",
+            "items": [
+              {
+                "name": "Banka",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Tahsilat",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Çek ve senet",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Üretim",
+            "items": [
+              {
+                "name": "Üretim",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Atölye",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Müşavir ve onay",
+            "items": [
+              {
+                "name": "Müşavir",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Onay",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Bordro",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Yol haritasındaki modüller geliştirme aşamasındadır; tarih vermiyoruz. Öncelik, pilot işletmelerin ihtiyacına göre belirlenir."
+      },
+      "trust": {
+        "cards": [
+          {
+            "eyebrow": "Müşavirler için",
+            "title": "Mükellefin ayı size hazır gelsin",
+            "text": "Kapanış listesi, ön kontrol ve dışa aktarım. Müşavir notları mükellefin ekranında görünür.",
+            "link_label": "Müşavir sayfası",
+            "link": "/musavir"
+          },
+          {
+            "eyebrow": "Güvenlik ve KVKK",
+            "title": "Neyi yaptığımızı, neyi henüz yapmadığımızı yazıyoruz",
+            "text": "Onay ilkesi, denetim kaydı, rol izinleri ve şirketler arası veri izolasyonu.",
+            "link_label": "Güvenlik sayfası",
+            "link": "/guvenlik"
+          }
+        ]
+      },
+      "ready": {
+        "eyebrow": "Bugün kullanılabilir",
+        "title": "Yayındaki ürünlerimiz",
+        "subtitle": "ERP pilotu sürerken bu ürünleri hemen kullanabilirsiniz.",
+        "beta": "Beta",
+        "items": [
+          {
+            "name": "AgotaSoft Ön Muhasebe",
+            "tagline": "Fatura, cari ve barkodla satış",
+            "href": "/pre-accounting"
+          },
+          {
+            "name": "Kârlılık.NET",
+            "tagline": "Pazaryeri satıcıları için gerçek net kâr",
+            "href": "/karlilik"
+          },
+          {
+            "name": "QR Menü",
+            "tagline": "Masadan sipariş ve adisyon",
+            "href": "/adisyon-qr"
+          },
+          {
+            "name": "Cepte Ne Var",
+            "tagline": "WhatsApp'tan harcama ve bütçe koçu",
+            "href": "https://ceptenevar.com",
+            "external": true
+          },
+          {
+            "name": "Görevim Ne",
+            "tagline": "Mesajlaşma uygulamasından görev yönetimi",
+            "href": "https://gorevimne.com",
+            "external": true,
+            "beta": true
+          }
+        ]
+      },
+      "cta": {
+        "title": "Pilot işletmelerden biri olun.",
+        "text": "Sınırlı sayıda işletmeyle V1'i birlikte canlıya alıyoruz. Ödeme alınmıyor; formu doldurun, sizi arayalım.",
+        "button": "İletişime geçin",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "erp_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "AI-native ERP: ajanlar hazırlar, siz onaylarsınız.",
+        "subtitle": "Satış, stok, alış, banka ve muhasebe tek sistemde. Tekrarlayan işi ajanlar hazırlar; deftere hiçbir şey sizin onayınız olmadan yazılmaz.",
+        "cta_primary": "Erken erişim için iletişime geçin",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "V1 kapsamı",
+        "cta_secondary_url": "#kapsam",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP genel bakış ekranı",
+        "caption": "Tasarım önizlemesi · örnek veri"
+      },
+      "scope": {
+        "eyebrow": "V1 kapsamı",
+        "title": "V1'de neler var",
+        "subtitle": "V1, Mart 2027'de pilot işletmelerle canlıya çıkacak çekirdek. Aşağıdaki her madde için ekran tasarımı ve sunucu tarafı geliştirmesi sürüyor.",
+        "items": [
+          {
+            "icon": "fas fa-file-invoice",
+            "title": "Satış ve fatura",
+            "text": "Klavyeyle hızlı fatura kesme, satış iadesi, e-Fatura durumu."
+          },
+          {
+            "icon": "fas fa-address-book",
+            "title": "Cari ve tahsilat",
+            "text": "Cari kartı, ekstre, yaşlandırma, tahsilat ve ödeme."
+          },
+          {
+            "icon": "fas fa-boxes-stacked",
+            "title": "Stok ve depo",
+            "text": "Ürün, varyant, depo transferi, sayım, mal kabul ve sevk."
+          },
+          {
+            "icon": "fas fa-cart-shopping",
+            "title": "Alış",
+            "text": "Alış faturası, geç gelen faturanın doğru döneme kaydı."
+          },
+          {
+            "icon": "fas fa-building-columns",
+            "title": "Banka ve kasa",
+            "text": "Ekstre içe aktarma, eşleştirme kuralları, komisyon fişi."
+          },
+          {
+            "icon": "fas fa-book",
+            "title": "Muhasebe",
+            "text": "Yevmiye, mizan, KDV mahsup fişi, dönem kilidi."
+          },
+          {
+            "icon": "fas fa-chart-simple",
+            "title": "Raporlar ve Sor",
+            "text": "Hazır raporlar ve verinize doğal dilde soru."
+          },
+          {
+            "icon": "fas fa-mobile-screen",
+            "title": "Saha ekranları",
+            "text": "Telefonda barkodla mal kabul, sevk ve sayım."
+          }
+        ],
+        "edoc_note": "e-Fatura: V1'de belgeler GİB portalına elle yüklenir ve ERP'de \"portala yüklendi\" olarak izlenir. Entegratör bağlantısı sonraki sürümde."
+      },
+      "agents": {
+        "eyebrow": "Ajanlar",
+        "title": "İlk dalga ajanlar",
+        "subtitle": "Her ajan tek bir işi üstlenir: veriyi toplar, öneriyi hazırlar, gerekçesini yazar. Karar sizde kalır.",
+        "badge": "Geliştiriliyor",
+        "trigger_label": "Ne zaman çalışır",
+        "prepares_label": "Ne hazırlar",
+        "approval_label": "Onay",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Banka ajanı",
+            "text": "Banka hareketlerini fatura ve carilerle eşleştirir.",
+            "trigger": "Banka hareketi içe aktarıldığında",
+            "prepares": "Eşleştirme önerisi, masraf ve komisyon fişi taslağı",
+            "approval": "Siz onaylayınca kaydedilir; kurala uyan hareketler toplu onaya gelir"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Gelen e-belge ajanı",
+            "text": "Gelen e-fatura ve fişleri okur, kaydı hazırlar.",
+            "trigger": "Gelen kutusuna e-fatura, e-arşiv ya da fiş düştüğünde",
+            "prepares": "Hesap kodlu yevmiye önerisi, stok kartı eşleşmesi, mükerrer uyarısı",
+            "approval": "Önerilen fişi görür, \"Onayla ve kaydet\" dersiniz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Kapanış ve müşavir ajanı",
+            "text": "Ay sonunu müşavire hazır hale getirir.",
+            "trigger": "Dönem sonu yaklaştığında ya da müşavir not bıraktığında",
+            "prepares": "Kapanış kontrol listesi, KDV mahsup önizlemesi, eksik evrak listesi",
+            "approval": "Dönemi yalnız yetkili kişi kapatır"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Tahsilat ajanı",
+            "text": "Vadesi gelen alacağı hatırlatır, ödeme sözünü takip eder.",
+            "trigger": "Vade günü geldiğinde ve müşteri yanıt verdiğinde",
+            "prepares": "Kademeli hatırlatma mesajı, ödeme sözü kaydı, plasiyere ziyaret görevi",
+            "approval": "Her mesaj sizin onayınızla gider"
+          }
+        ],
+        "next": {
+          "badge": "Sonraki dalga",
+          "title": "Koşullu sipariş ajanı",
+          "text": "Stok eşiğin altına düştüğünde ve fiyat koşulunuz sağlandığında sipariş taslağını hazırlar."
+        },
+        "principle_title": "İlke",
+        "principle": "Ajanlar onaysız deftere yazmaz. Her öneri gerekçesi ve deftere etkisiyle gelir. Her işlem, kimin onayladığıyla birlikte denetim kaydına düşer; gerekirse ters kayıtla geri alınır."
+      },
+      "tour": {
+        "eyebrow": "Ürün turu",
+        "title": "Ekranlar, V1 tasarımından",
+        "subtitle": "Masada klavyeyle, sahada telefonla. Aşağıdaki görüntüler V1 tasarımındandır ve örnek veri içerir.",
+        "caption": "Tasarım önizlemesi · örnek veri",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Gelen Kutusu",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Gelen Kutusu ekranı: gelen e-fatura için önerilen yevmiye kaydı ve gerekçesi",
+            "text": "Gelen belge için önerilen fiş, gerekçesi ve benzer geçmiş kayıtlar tek ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Banka",
+            "image": "/images/ai/banka.png",
+            "alt": "Banka ekranı: banka hareketleri ve eşleştirme önerileri",
+            "text": "Hareketler soldan, eşleştirme önerileri sağdan. Kurala uyanlar toplu onaya gelir."
+          },
+          {
+            "key": "sor",
+            "label": "Sor",
+            "image": "/images/ai/sor.png",
+            "alt": "Sor ekranı: doğal dilde soru ve tablo yanıtı",
+            "text": "Verinize Türkçe soru sorun; yanıt, hesaplamanın kaynağıyla gelir."
+          },
+          {
+            "key": "aysonu",
+            "label": "Ay sonu",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Ay sonu kapanış ekranı: kontrol listesi ve durumlar",
+            "text": "Kapanış listesi neyin bittiğini, neyin beklediğini gösterir."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil onay",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefonda onay kuyruğu ekranı",
+            "text": "Patron onayları telefondan verir; her kartta deftere etkisi yazar.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modüller",
+        "title": "Tek ERP, ihtiyaca göre açılan modüller",
+        "subtitle": "Yan ürünlerimiz ayrı programlar değil, aynı ERP'nin lisanslı modülleri. Tek veri, tek yetki, aynı ajan altyapısı.",
+        "core_title": "ERP çekirdeği",
+        "core_badge": "V1'de",
+        "core": [
+          "Satış faturası ve klavyeyle fatura kesme",
+          "Cari, tahsilat ve ödeme",
+          "Ürün, stok, depo ve sayım",
+          "Alış faturaları ve mal kabul",
+          "Banka ve kasa eşleştirme",
+          "Yevmiye, mizan ve KDV mahsup",
+          "Raporlar ve Sor",
+          "Müşavir dışa aktarımı",
+          "Barkodlu saha ekranları"
+        ],
+        "roadmap_badge": "Yol haritası",
+        "groups": [
+          {
+            "name": "Satış ve saha",
+            "items": [
+              {
+                "name": "Plasiyer",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Teklif",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Sipariş",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Bayi portalı",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Stok ve lojistik",
+            "items": [
+              {
+                "name": "Depo",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Sevk",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Satın alma",
+            "items": [
+              {
+                "name": "Satınal",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Talep",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Tedarikçi",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Maliyet",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Finans",
+            "items": [
+              {
+                "name": "Banka",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Tahsilat",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Çek ve senet",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Üretim",
+            "items": [
+              {
+                "name": "Üretim",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Atölye",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Müşavir ve onay",
+            "items": [
+              {
+                "name": "Müşavir",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Onay",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Bordro",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Yol haritasındaki modüller geliştirme aşamasındadır; tarih vermiyoruz. Öncelik, pilot işletmelerin ihtiyacına göre belirlenir."
+      },
+      "roadmap": {
+        "eyebrow": "Yol haritası",
+        "title": "Nerede olduğumuz",
+        "steps": [
+          {
+            "when": "Bugün",
+            "title": "Çekirdek ve ekranlar",
+            "text": "Sunucu tarafı ve V1 ekranları geliştiriliyor; ajan altyapısı tasarlandı."
+          },
+          {
+            "when": "Pilot",
+            "title": "Pilot işletmeler",
+            "text": "Sınırlı sayıda işletmeyle gerçek veriyle deneme."
+          },
+          {
+            "when": "Mart 2027",
+            "title": "V1",
+            "text": "Çekirdek ERP ve ilk dalga ajanlarla canlıya çıkış."
+          },
+          {
+            "when": "Sonra",
+            "title": "Modüller",
+            "text": "Plasiyer, Depo, Sevk, Satınal ve diğer modüller, pilot ihtiyacına göre sırayla."
+          }
+        ]
+      },
+      "faq_title": "Sık sorulanlar",
+      "faq": [
+        {
+          "q": "ERP'yi bugün kullanabilir miyim?",
+          "a": "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişime geçebilirsiniz."
+        },
+        {
+          "q": "Fiyatı ne kadar?",
+          "a": "Fiyat pilot sonrasında açıklanacak. Şu an ödeme almıyoruz."
+        },
+        {
+          "q": "AI benim yerime kayıt atar mı?",
+          "a": "Hayır. Ajanlar öneri hazırlar; deftere yazmak için her zaman yetkili bir kişinin onayı gerekir."
+        },
+        {
+          "q": "Verilerim nerede, kim görür?",
+          "a": "Her şirketin verisi diğerlerinden ayrı tutulur, erişim rol izinleriyle sınırlanır. Ayrıntılar Güvenlik sayfasında."
+        },
+        {
+          "q": "Mevcut programımdan geçebilir miyim?",
+          "a": "Açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Kullandığınız programı formda belirtin."
+        }
+      ],
+      "cta": {
+        "title": "Pilot işletmelerden biri olun.",
+        "text": "Sınırlı sayıda işletmeyle V1'i birlikte canlıya alıyoruz. Ödeme alınmıyor; formu doldurun, sizi arayalım.",
+        "button": "İletişime geçin",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "musavir": {
+      "title": "Müşavirler için AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "Mükellefin ayı size hazır gelsin.",
+        "subtitle": "Kapanış ajanı ay sonunu listeler, ön kontrol hataları dönem kapanmadan gösterir, eksik evrakı mükellefe hatırlatır. Siz notunuzu bırakırsınız, mükellef kendi ekranında görür.",
+        "cta_primary": "Müşavir pilotuna katılın",
+        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "image": "/images/ai/musavir.png",
+        "image_alt": "Müşavir ekranı: mükellef dönem durumu, ön kontrol ve notlar",
+        "caption": "Tasarım önizlemesi · örnek veri"
+      },
+      "features_eyebrow": "Neler var",
+      "features_title": "Dönem sonu işini parça parça değil, bütün olarak düzenleyin.",
+      "features": [
+        {
+          "icon": "fas fa-list-check",
+          "title": "Kapanış listesi",
+          "text": "Mutabakat, banka eşleştirme, kur değerlemesi ve KDV kontrolünün durumu tek listede.",
+          "status": "V1'de"
+        },
+        {
+          "icon": "fas fa-magnifying-glass",
+          "title": "Ön kontrol",
+          "text": "Carisiz fiş, eksik belge eki, dengesiz kayıt gibi hatalar dönem kapanmadan listelenir.",
+          "status": "V1'de"
+        },
+        {
+          "icon": "fas fa-comment-dots",
+          "title": "Müşavir notları",
+          "text": "Kayda ya da döneme not bırakırsınız; mükellef ekranında görür, yanıtlar.",
+          "status": "V1'de"
+        },
+        {
+          "icon": "fas fa-file-export",
+          "title": "Dışa aktarım",
+          "text": "Yevmiye, genel biçimde dosya olarak dışa aktarılır; dengesiz fişte dosya üretilmez.",
+          "status": "V1'de"
+        },
+        {
+          "icon": "fas fa-paper-plane",
+          "title": "Eksik evrak hatırlatma",
+          "text": "Kapanış ajanı eksik evrakı listeler, mükellefe hatırlatmayı sizin onayınızla gönderir.",
+          "status": "Geliştiriliyor"
+        },
+        {
+          "icon": "fas fa-right-left",
+          "title": "Luca, Logo, Mikro biçimleri",
+          "text": "Hedef programınıza doğrudan aktarım. Gerçek içe aktarım örneği bekliyoruz.",
+          "status": "Yakında"
+        },
+        {
+          "icon": "fas fa-table-cells",
+          "title": "Çoklu mükellef panosu",
+          "text": "Bütün mükelleflerin dönem durumu, ön kontrol hatası ve açık notları tek ekranda.",
+          "status": "Yol haritası"
+        },
+        {
+          "icon": "fas fa-lock",
+          "title": "Beyan kilidi",
+          "text": "Müşavirin kilitlediği dönem, onayı ve gerekçesi olmadan açılamaz.",
+          "status": "Yol haritası"
+        }
+      ],
+      "access": {
+        "title": "Müşavir verisi kime açık",
+        "text": "Ön kontrol sonuçları ve müşavir notlarını yalnız işletme sahibi, yönetici, muhasebeci ve müşavir rolleri görür. Satış ve satın alma kullanıcılarına kapalıdır."
+      },
+      "sample": {
+        "title": "Örnek dosyanızla bize yardım edin",
+        "text": "Luca, Logo ya da Mikro'ya içe aktardığınız gerçek bir dosya örneği, aktarım biçimini doğru kurmamızı sağlar. Kişisel veri içermeyen bir örnek yeterli.",
+        "button": "İletişime geçin",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      },
+      "cta": {
+        "title": "Müşavir pilotuna katılın.",
+        "text": "Mükelleflerinizden biriyle V1'i birlikte deneyin. Ödeme alınmıyor.",
+        "button": "İletişime geçin",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      }
+    },
+    "guvenlik": {
+      "title": "Güvenlik ve KVKK",
+      "hero": {
+        "badge": "Güvenlik",
+        "title": "Güven, iddiayla değil tasarımla.",
+        "subtitle": "AgotaSoft ERP'de neyin nasıl korunduğunu ve henüz neyi yapmadığımızı açıkça yazıyoruz."
+      },
+      "principles_title": "Nasıl tasarlandı",
+      "principles": [
+        {
+          "icon": "fas fa-user-check",
+          "title": "Onaysız yazmaz",
+          "text": "AI önerileri deftere yetkili kişinin onayı olmadan yazılmaz. Otomatik eylem varsayılan olarak kapalıdır."
+        },
+        {
+          "icon": "fas fa-link",
+          "title": "Değiştirilemeyen denetim kaydı",
+          "text": "Her işlem kimin yaptığı ve ne zaman yapıldığıyla kaydedilir. Kayıtlar zincirleme özetle korunur; sonradan değiştirilirse fark edilir."
+        },
+        {
+          "icon": "fas fa-book",
+          "title": "Kesin kayıt değişmez",
+          "text": "Kesinleşmiş yevmiye düzenlenmez ve silinmez; düzeltme ters kayıtla yapılır. Kapalı dönem gerekçesiz açılmaz."
+        },
+        {
+          "icon": "fas fa-user-shield",
+          "title": "Rol izinleri",
+          "text": "Her kullanıcı yalnız rolünün izin verdiği ekranı ve işlemi görür. Hassas izinler açıkça verilmeden tanınmaz."
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "title": "Şirketler arası izolasyon",
+          "text": "Her kuruluşun verisi ayrı şemada ve satır düzeyi güvenlikle tutulur. İzolasyon testleri her değişiklikte otomatik çalışır."
+        },
+        {
+          "icon": "fas fa-eye-slash",
+          "title": "AI'ya giden veri",
+          "text": "Kişisel veriler modele gönderilmeden önce maskelenir. Model sağlayıcısı ve yurt dışı aktarım için hukuki değerlendirme tamamlanmadan AI özellikleri açılmaz."
+        }
+      ],
+      "kvkk": {
+        "title": "KVKK",
+        "text": "Veri sorumlusu, işleme amaçları ve haklarınız Gizlilik Politikası'nda yer alır. ERP'ye özel aydınlatma metni pilot başlamadan yayımlanacak.",
+        "link_label": "Gizlilik Politikası",
+        "link": "/privacy-policy"
+      },
+      "todo": {
+        "title": "Henüz yapmadıklarımız",
+        "items": [
+          "Bağımsız sızma testi V1 öncesinde yapılacak.",
+          "Yedekleme ve geri yükleme provası canlıya çıkıştan önce tamamlanacak.",
+          "Herhangi bir güvenlik sertifikamız yok; olmayan bir sertifikayı iddia etmiyoruz."
+        ]
+      },
+      "cta": {
+        "title": "Sorunuz mu var?",
+        "text": "Güvenlik ve veri işleme sorularınızı yazın, yanıtlayalım.",
+        "button": "İletişime geçin",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "about_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "İstanbul · iki kurucu",
+          "title": "Tekrarlayan işi ajanlara, kararı insana bırakan bir ERP yapıyoruz",
+          "subtitle": "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Yan ürünlerimizi aynı ERP'nin modülleri olarak tasarlıyoruz; bazıları bugün yayında.",
+          "cta_primary": "İletişime geçin",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Ekibi tanıyın",
+          "cta_secondary_url": "/team"
+        },
+        {
+          "type": "facts",
+          "eyebrow": "Kısaca",
+          "title": "AgotaSoft hakkında bilmeniz gerekenler",
+          "rows": [
+            {
+              "label": "Konum",
+              "value": "İstanbul, Üsküdar"
+            },
+            {
+              "label": "Ekip",
+              "value": "İki kişi: kurucu ve ortak kurucu"
+            },
+            {
+              "label": "Ana ürün",
+              "value": "AgotaSoft ERP · pilot aşamasında, V1 Mart 2027"
+            },
+            {
+              "label": "Yayındaki ürünler",
+              "value": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim"
+            },
+            {
+              "label": "Yakında",
+              "value": "CRM, LMS, Mobil Barkod ve ERP modülleri"
+            },
+            {
+              "label": "Referanslar",
+              "value": "Üç özel yazılım projesi (AgotaSoft ERP değil)"
+            },
+            {
+              "label": "Ödeme",
+              "value": "Şu an ödeme almıyoruz"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "eyebrow": "Nasıl çalışıyoruz",
+          "title": "Dört kural",
+          "soft": true,
+          "items": [
+            {
+              "icon": "fas fa-user-check",
+              "title": "Önce onay",
+              "text": "Ajanlar hazırlar, yetkili kişi onaylar. Onaysız tek satır kayıt yazılmaz."
+            },
+            {
+              "icon": "fas fa-scale-balanced",
+              "title": "Var olanı yazarız",
+              "text": "Sitede yalnızca çalışanı anlatırız. Geliştirilenler pilot, yakında ya da yol haritası etiketi taşır."
+            },
+            {
+              "icon": "fas fa-comments",
+              "title": "Doğrudan iletişim",
+              "text": "Arada satış ekibi yok; sorularınızı kurucular yanıtlar."
+            },
+            {
+              "icon": "fas fa-cubes",
+              "title": "Tek çekirdek",
+              "text": "Dağınık uygulamalar yerine tek ERP ve onun modülleri: ortak veri, ortak yetki, tek giriş."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Yer aldığımız startup programları",
+          "text": "Bu programlara katılmak, ürünlerimizin onaylandığı ya da bir ortaklık kurulduğu anlamına gelmez.",
+          "items": [
+            "Claude for Startups (Anthropic)",
+            "ElevenLabs",
+            "Cloudflare for Startups",
+            "AWS (yakında)"
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Devamı",
+          "title": "Daha yakından bakın",
+          "items": [
+            {
+              "eyebrow": "Ürün",
+              "title": "AgotaSoft ERP",
+              "text": "V1 kapsamı, ajanlar, ekranlar ve yol haritası.",
+              "url": "/erp",
+              "link_label": "ERP sayfası"
+            },
+            {
+              "eyebrow": "Güven",
+              "title": "Güvenlik ve KVKK",
+              "text": "Verinin nasıl korunduğu ve henüz yapmadıklarımız.",
+              "url": "/guvenlik",
+              "link_label": "Güvenlik sayfası"
+            },
+            {
+              "eyebrow": "İşler",
+              "title": "Referanslar",
+              "text": "Geliştirdiğimiz özel yazılım projeleri.",
+              "url": "/portfolio",
+              "link_label": "Referanslar"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Bir sorunuz mu var?",
+          "text": "Ürün, erken erişim ya da özel proje için yazın; kurucular yanıtlar.",
+          "button": "İletişime geçin",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "service_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Çekirdek ERP + modüller + hazır ürünler",
+          "title": "Tek çekirdek, ihtiyaca göre büyüyen ürünler",
+          "subtitle": "AgotaSoft ERP çekirdektir; modüller onun üzerine kurulur. Bunun yanında bugün kullanabileceğiniz hazır ürünlerimiz ve özel yazılım hizmetimiz var.",
+          "cta_primary": "İhtiyacınızı yazın",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Tüm katalog",
+          "cta_secondary_url": "/solutions"
+        },
+        {
+          "type": "links",
+          "eyebrow": "Dört başlık",
+          "title": "Ne sunuyoruz",
+          "items": [
+            {
+              "eyebrow": "Çekirdek",
+              "tag": "Pilot",
+              "title": "AgotaSoft ERP",
+              "text": "Satış, stok, alış, banka ve muhasebe tek sistemde; tekrarlayan işi ajanlar hazırlar.",
+              "url": "/erp",
+              "link_label": "ERP'yi inceleyin"
+            },
+            {
+              "eyebrow": "Modüller",
+              "tag": "Yakında",
+              "title": "ERP modülleri",
+              "text": "Banka, tahsilat, teklif, depo, bordro ve diğerleri: aynı veriyle çalışan ek modüller.",
+              "url": "/solutions",
+              "link_label": "Katalogda görün"
+            },
+            {
+              "eyebrow": "Hazır ürünler",
+              "tag": "Yayında",
+              "done": true,
+              "title": "Bugün kullanılabilenler",
+              "text": "Ön Muhasebe, Kârlılık.NET, QR Menü ve diğerleri; fiyatı açık, demo ya da deneme ile.",
+              "url": "/pricing",
+              "link_label": "Fiyatlara bakın"
+            },
+            {
+              "eyebrow": "Hizmet",
+              "tag": "Yayında",
+              "done": true,
+              "title": "Özel yazılım ve kurumsal web",
+              "text": "Şirketinize özel uygulama ya da yönetim panelli kurumsal site.",
+              "url": "/kurumsal-website",
+              "link_label": "Kurumsal web"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Yayında",
+          "title": "Bugün kullanabileceğiniz ürünler",
+          "soft": true,
+          "items": [
+            {
+              "tag": "Yayında",
+              "done": true,
+              "title": "AgotaSoft Ön Muhasebe",
+              "text": "Çoklu döviz, barkodla satış; iOS uygulaması ve web paneli.",
+              "url": "/pre-accounting",
+              "link_label": "Ürünü inceleyin"
+            },
+            {
+              "tag": "Yayında",
+              "done": true,
+              "title": "Kârlılık.NET",
+              "text": "Pazaryeri satıcıları için komisyon, kargo ve reklam düşülmüş net kâr.",
+              "url": "/karlilik",
+              "link_label": "Ürünü inceleyin"
+            },
+            {
+              "tag": "Yayında",
+              "done": true,
+              "title": "AgotaSoft QR Menü",
+              "text": "QR menü, masadan sipariş, mutfak ekranı ve adisyon.",
+              "url": "/adisyon-qr",
+              "link_label": "Ürünü inceleyin"
+            },
+            {
+              "tag": "Yayında",
+              "done": true,
+              "title": "Cepte Ne Var",
+              "text": "WhatsApp'tan harcama ve bütçe koçu.",
+              "url": "https://ceptenevar.com",
+              "link_label": "ceptenevar.com"
+            },
+            {
+              "tag": "Beta",
+              "title": "Görevim Ne",
+              "text": "Mesajlaşma uygulamasından görev yönetimi.",
+              "url": "https://gorevimne.com",
+              "link_label": "gorevimne.com"
+            },
+            {
+              "tag": "Yayında",
+              "done": true,
+              "title": "Planlayalim",
+              "text": "Takvim, online randevu ve müşteri defteri tek uygulamada.",
+              "url": "https://planlayalim.com",
+              "link_label": "planlayalim.com"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Yakında",
+          "title": "Hazırlananlar",
+          "items": [
+            {
+              "tag": "Yakında",
+              "title": "AgotaSoft CRM",
+              "text": "Müşteri, fırsat ve satış hattı; ERP'deki cari kartla aynı veride.",
+              "url": "/crm",
+              "link_label": "Planı görün"
+            },
+            {
+              "tag": "Yakında",
+              "title": "AgotaSoft LMS",
+              "text": "Kurumsal eğitim, sınav ve gelişim takibi.",
+              "url": "/lms",
+              "link_label": "Planı görün"
+            },
+            {
+              "tag": "Yakında",
+              "title": "Mobil Barkod",
+              "text": "Telefonla stok sayımı; fark ERP'de onaya düşer.",
+              "url": "/mobil-barkod",
+              "link_label": "Planı görün"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Başlangıç",
+          "title": "Nasıl başlarız",
+          "items": [
+            {
+              "title": "Yazın",
+              "text": "İhtiyacınızı ve kullandığınız programı iletişim formundan iletin."
+            },
+            {
+              "title": "Görüşelim",
+              "text": "Kurucularla kısa bir görüşmede hangi ürünün uyduğunu birlikte belirleriz."
+            },
+            {
+              "title": "Başlayalım",
+              "text": "Yayındaki ürünlerin çoğunda demo ya da deneme var; ERP için pilot sırasına alırız."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Hangisinin size uyduğundan emin değil misiniz?",
+          "text": "Kısaca anlatın, doğru ürünü birlikte seçelim. Şu an ödeme almıyoruz.",
+          "button": "İletişime geçin",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "crm_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Yakında · tarih henüz belli değil",
+          "title": "Müşteriyle ilgili her şey, ERP'deki cari kartın yanında",
+          "subtitle": "AgotaSoft CRM; müşteri, fırsat ve satış hattını ERP ile aynı veride tutmak için tasarlanıyor. Henüz yayında değil; ilk kullanıcılar için bekleme listesi açık.",
+          "cta_primary": "Bekleme listesine yazılın",
+          "cta_primary_url": "/contact-us?urun=crm#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planlanan kapsam",
+          "title": "İlk sürüm için düşündüklerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planlanıyor",
+              "title": "Müşteri ve kişi kartları",
+              "text": "ERP'deki cari kartla ortak kayıt; aynı müşteri iki kez açılmaz."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Fırsat ve satış hattı",
+              "text": "Teklifleri aşamalara göre izleme, beklenen tutar ve tarih."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Tekliften siparişe",
+              "text": "Onaylanan teklif ERP'de siparişe dönüşür; kopya veri oluşmaz."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Aktivite ve görevler",
+              "text": "Arama, toplantı ve hatırlatmalar müşteri kartında."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Bakiye görünürlüğü",
+              "text": "Satışçı, müşterinin açık bakiyesini ve vadesini görür."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Satış raporları",
+              "text": "Hat değeri, kazanma oranı ve satışçı bazında özet."
+            }
+          ],
+          "note": "Kapsam pilot kullanıcılarla birlikte netleşecek. Burada yazanlar söz değil, plan."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Neden ERP ile birlikte",
+          "title": "Ayrı CRM'de kaybolan üç şey",
+          "text": "Ayrı bir CRM'de müşteri iki kez açılır, bakiye görünmez, teklif siparişe dönünce veri kopyalanır. AgotaSoft CRM, ERP'deki cari, teklif ve tahsilat verisini doğrudan kullanacak şekilde tasarlanıyor.",
+          "bullets": [
+            "Tek müşteri kaydı",
+            "Satışçı açık bakiyeyi görür",
+            "Onaylanan teklif ERP'de siparişe döner"
+          ],
+          "aside_title": "Durum",
+          "aside": [
+            {
+              "label": "Durum",
+              "value": "Yakında"
+            },
+            {
+              "label": "Tarih",
+              "value": "Henüz belli değil"
+            },
+            {
+              "label": "Bağlı ürün",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Fiyat",
+              "value": "Açıklanmadı; şu an ödeme almıyoruz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Sık sorulanlar",
+          "items": [
+            {
+              "q": "Ne zaman yayına girecek?",
+              "a": "Tarih vermiyoruz. Önce AgotaSoft ERP V1 (Mart 2027) çıkacak. Bekleme listesindekilere ilk biz haber veririz."
+            },
+            {
+              "q": "CRM'i ERP olmadan kullanabilecek miyim?",
+              "a": "Henüz karar vermedik. Tasarım ERP ile ortak veri üzerine; ayrı kullanımı pilot geri bildirimine göre değerlendireceğiz."
+            },
+            {
+              "q": "Mevcut müşteri listemi taşıyabilecek miyim?",
+              "a": "Excel ya da CSV ile müşteri ve kişi aktarımı planlanıyor. Ayrıntı yayına yakın netleşecek."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "İlk kullanıcılardan olun",
+          "text": "Bekleme listesine yazılın; plan netleştikçe size haber verelim.",
+          "button": "Bekleme listesine yazılın",
+          "url": "/contact-us?urun=crm#demo"
+        }
+      ]
+    },
+    "lms_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Yakında · tarih henüz belli değil",
+          "title": "Kurumsal eğitimi tek yerden planlayın ve ölçün",
+          "subtitle": "AgotaSoft LMS; ders, sınav ve gelişim takibini bir arada sunmak için tasarlanıyor. Henüz yayında değil; bekleme listesi açık.",
+          "cta_primary": "Bekleme listesine yazılın",
+          "cta_primary_url": "/contact-us?urun=lms#demo",
+          "cta_secondary": "Diğer ürünler",
+          "cta_secondary_url": "/service"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planlanan kapsam",
+          "title": "İlk sürüm için düşündüklerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planlanıyor",
+              "title": "Ders ve içerik",
+              "text": "Video, doküman ve ders akışı; içerik sırasını siz belirlersiniz."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Online sınav",
+              "text": "Soru bankası, süre sınırı ve otomatik puanlama."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Eğitim planı",
+              "text": "Role ya da departmana göre zorunlu eğitim atama."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "İlerleme raporları",
+              "text": "Kim hangi eğitimi tamamladı, kimde eksik kaldı."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Sertifika",
+              "text": "Eğitimi tamamlayana otomatik belge."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Telefondan erişim",
+              "text": "Ayrı uygulama gerektirmeden tarayıcıdan telefonda çalışır."
+            }
+          ],
+          "note": "Kapsam pilot kullanıcılarla birlikte netleşecek. Burada yazanlar söz değil, plan."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Kimin için",
+          "title": "Eğitimi Excel'de ve e-postada takip eden ekipler için",
+          "text": "Zorunlu eğitimleri, oryantasyonu ve iç sınavları dağınık dosyalarla yürüten işletmeler için tek bir yer hazırlıyoruz.",
+          "bullets": [
+            "İnsan kaynakları ve eğitim sorumluları",
+            "Şube ya da sahada çalışan ekipler",
+            "Yeni çalışan oryantasyonu"
+          ],
+          "aside_title": "Durum",
+          "aside": [
+            {
+              "label": "Durum",
+              "value": "Yakında"
+            },
+            {
+              "label": "Tarih",
+              "value": "Henüz belli değil"
+            },
+            {
+              "label": "Fiyat",
+              "value": "Açıklanmadı; şu an ödeme almıyoruz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Sık sorulanlar",
+          "items": [
+            {
+              "q": "Ne zaman yayına girecek?",
+              "a": "Tarih vermiyoruz. Bekleme listesindekilere ilk biz haber veririz."
+            },
+            {
+              "q": "AgotaSoft ERP ile bağlantısı olacak mı?",
+              "a": "Personel listesini ERP'den almayı değerlendiriyoruz; LMS'in tek başına da kullanılabilmesini istiyoruz."
+            },
+            {
+              "q": "Mevcut eğitim içeriklerimi yükleyebilecek miyim?",
+              "a": "Video ve doküman yükleme planlanıyor. SCORM desteği henüz kararlaştırılmadı."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "İlk kullanıcılardan olun",
+          "text": "Bekleme listesine yazılın; plan netleştikçe size haber verelim.",
+          "button": "Bekleme listesine yazılın",
+          "url": "/contact-us?urun=lms#demo"
+        }
+      ]
+    },
+    "barkod_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Yakında · ERP modülü",
+          "title": "Telefonla stok sayımı, ERP'deki stokla aynı veride",
+          "subtitle": "Mobil Barkod; depo ve mağazada sayım, giriş-çıkış ve transferi telefon kamerasıyla yapmak için tasarlanıyor. AgotaSoft ERP'nin stok verisiyle çalışacak.",
+          "cta_primary": "Bekleme listesine yazılın",
+          "cta_primary_url": "/contact-us?urun=mobil-barkod#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planlanan kapsam",
+          "title": "İlk sürüm için düşündüklerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planlanıyor",
+              "title": "Kamerayla okuma",
+              "text": "Ayrı okuyucu olmadan telefon kamerasıyla barkod ve QR okuma."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Stok sayımı",
+              "text": "Sayım fişi, raf bazında sayım ve fark listesi."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Giriş, çıkış, transfer",
+              "text": "Mal kabul, sevk ve depolar arası transfer."
+            },
+            {
+              "status": "Planlanıyor",
+              "title": "Ürün sorgulama",
+              "text": "Okutulan ürünün stoğu, fiyatı ve raf yeri."
+            }
+          ],
+          "note": "Kapsam pilot kullanıcılarla birlikte netleşecek. Burada yazanlar söz değil, plan."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Onay ilkesi",
+          "title": "Sayım farkı stoğu kendiliğinden değiştirmez",
+          "text": "Sayım sonucu bir düzeltme önerisi olarak ERP'de onay kuyruğuna düşer. Yetkili kişi farkı görüp onaylayınca stok kaydı oluşur; her işlem kimin onayladığıyla kaydedilir.",
+          "bullets": [
+            "Fark listesi önce incelenir",
+            "Onaylanınca düzeltme fişi oluşur",
+            "Gerekirse ters kayıtla geri alınır"
+          ],
+          "aside_title": "Durum",
+          "aside": [
+            {
+              "label": "Durum",
+              "value": "Yakında"
+            },
+            {
+              "label": "Tarih",
+              "value": "Henüz belli değil"
+            },
+            {
+              "label": "Bağlı ürün",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Fiyat",
+              "value": "Açıklanmadı; şu an ödeme almıyoruz"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Sık sorulanlar",
+          "items": [
+            {
+              "q": "Ayrı barkod okuyucu gerekecek mi?",
+              "a": "Plan, telefon kamerasıyla okumak. Bluetooth okuyucu desteğini sonra değerlendireceğiz."
+            },
+            {
+              "q": "Ne zaman yayına girecek?",
+              "a": "Tarih vermiyoruz; AgotaSoft ERP V1'den sonra gelecek."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Sayımı hâlâ kağıtla mı yapıyorsunuz?",
+          "text": "Bekleme listesine yazılın; ilk denemeler için size ulaşalım.",
+          "button": "Bekleme listesine yazılın",
+          "url": "/contact-us?urun=mobil-barkod#demo"
+        }
+      ]
+    },
+    "web_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Yayında · hizmet",
+          "title": "Yönetim panelli, hızlı ve aranabilir kurumsal site",
+          "subtitle": "Şirketinize özel tasarlanan, içeriğini kendiniz güncelleyebildiğiniz bir web sitesi kuruyoruz. Bu site de aynı yapıyla çalışıyor.",
+          "cta_primary": "Teklif isteyin",
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
+          "cta_secondary": "Örnek proje",
+          "cta_secondary_url": "/portfolio/simad-brode"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Neler dahil",
+          "title": "Bir kurumsal sitede olması gerekenler",
+          "items": [
+            {
+              "icon": "fas fa-pen-ruler",
+              "title": "Size özel tasarım",
+              "text": "Hazır tema değil; markanıza ve içeriğinize göre tasarlanır."
+            },
+            {
+              "icon": "fas fa-sliders",
+              "title": "Yönetim paneli",
+              "text": "Sayfa, ürün, ekip ve SSS içeriğini kod bilmeden güncellersiniz."
+            },
+            {
+              "icon": "fas fa-language",
+              "title": "Çok dilli yapı",
+              "text": "Her dil kendi adresinde; agotasoft.com beş dilde yayında."
+            },
+            {
+              "icon": "fas fa-magnifying-glass",
+              "title": "Arama motoru temelleri",
+              "text": "Site haritası, dil etiketleri, yapısal veri ve hızlı sayfalar."
+            },
+            {
+              "icon": "fas fa-envelope-open-text",
+              "title": "İletişim formu",
+              "text": "E-posta bildirimi ve kötüye kullanım sınırı ile."
+            },
+            {
+              "icon": "fas fa-server",
+              "title": "Yayın desteği",
+              "text": "Alan adı, hosting ve Cloudflare ayarlarında yardım."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Süreç",
+          "title": "Üç adımda yayın",
+          "soft": true,
+          "items": [
+            {
+              "title": "Keşif",
+              "text": "Hedefinizi, sayfaları ve içeriği birlikte çıkarırız."
+            },
+            {
+              "title": "Tasarım",
+              "text": "Ana sayfa ve iç sayfa tasarımını onayınıza sunarız."
+            },
+            {
+              "title": "Geliştirme ve yayın",
+              "text": "Siteyi kurar, içeriği yerleştirir, yayına alırız; panel kullanımını gösteririz."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "Örnek",
+          "title": "agotasoft.com nasıl kurulu",
+          "text": "Sayfalar önceden üretilip statik olarak yayınlanır; içerik PHP ve MySQL ile çalışan bir yönetim panelinden gelir.",
+          "bullets": [
+            "Statik sayfalar: hızlı açılır, saldırı yüzeyi küçük",
+            "İçerik panelden, yayın tek tıkla",
+            "Beş dil, her dil kendi adresinde"
+          ],
+          "link": "/portfolio/simad-brode",
+          "link_label": "Şimad Brode projesine bakın"
+        },
+        {
+          "type": "faq",
+          "title": "Sık sorulanlar",
+          "items": [
+            {
+              "q": "Fiyatı ne kadar?",
+              "a": "Kapsama göre değişir. İhtiyacınızı yazın, teklif hazırlayalım. Şu an online ödeme almıyoruz."
+            },
+            {
+              "q": "Ne kadar sürer?",
+              "a": "Sayfa sayısına ve içeriğin hazır olup olmamasına bağlı. Teklifle birlikte takvim veririz."
+            },
+            {
+              "q": "Siteyi sonra kendim güncelleyebilir miyim?",
+              "a": "Evet. Metin, görsel, ekip, SSS gibi içerikleri yönetim panelinden değiştirebilirsiniz."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Sitenizi yenilemek mi istiyorsunuz?",
+          "text": "Mevcut sitenizi ve hedefinizi yazın, teklif hazırlayalım.",
+          "button": "Teklif isteyin",
+          "url": "/contact-us?urun=kurumsal-website#demo"
+        }
+      ]
     }
   },
   "seo": {
     "/": {
       "path": "/",
       "label": "Anasayfa",
-      "title": "AgotaSoft | ERP, CRM, Ön Muhasebe ve LMS Yazılım Çözümleri",
-      "description": "İşletmenizi dijital dönüşümle güçlendirin. AgotaSoft ERP, CRM, Ön Muhasebe ve LMS yazılım çözümleriyle operasyonel verimliliğinizi artırın, maliyetlerinizi düşürün.",
-      "keywords": "ERP, CRM, ön muhasebe, LMS, yazılım çözümleri, dijital dönüşüm, işletme yönetimi, AgotaSoft",
+      "title": "AgotaSoft ERP | Onaysız tek satır yazmayan AI-native ERP",
+      "description": "AgotaSoft ERP'de ajanlar banka, e-belge, tahsilat ve ay sonu işini hazırlar; siz onaylarsınız. Pilot aşamasında, V1 Mart 2027.",
+      "keywords": "AI-native ERP, ajan, muhasebe, e-fatura, banka mutabakatı, ön muhasebe, KOBİ, AgotaSoft",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com",
-      "og_title": "AgotaSoft | İşletmenizi Geleceğe Taşıyan Akıllı Yazılım Çözümleri",
-      "og_description": "Entegre ERP, CRM, Ön Muhasebe ve LMS sistemlerimizle dijital dönüşümünüzü tamamlayın.",
+      "og_title": "AgotaSoft ERP: onaysız tek satır yazmayan ERP",
+      "og_description": "Ajanlar hazırlar, siz onaylarsınız. Deftere etkisini kaydetmeden önce görürsünüz. Pilot · V1 Mart 2027.",
       "og_image": "/images/agotasoft-logo.png",
       "og_url": "https://agotasoft.com",
       "og_type": "website",
@@ -2242,9 +3806,9 @@
     "/about-us": {
       "path": "/about-us",
       "label": "Hakkımızda",
-      "title": "AgotaSoft Hakkımızda | İşletmenizi Geleceğe Taşıyan Yazılım Çözümleri",
-      "description": "AgotaSoft olarak, ERP, CRM, Ön Muhasebe ve LMS alanlarında uzman ekibimizle işletmelerin dijital dönüşümüne öncülük ediyoruz.",
-      "keywords": "AgotaSoft hakkımızda, yazılım firması, ERP uzmanı, CRM çözümleri, dijital dönüşüm",
+      "title": "Hakkımızda | AgotaSoft",
+      "description": "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiren iki kişilik bir ekip. Ne yaptığımız, nasıl çalıştığımız ve bugün yayında olan ürünlerimiz.",
+      "keywords": "AgotaSoft, hakkımızda, AI-native ERP, yazılım ekibi",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/about-us",
@@ -2265,9 +3829,9 @@
     "/service": {
       "path": "/service",
       "label": "Çözümlerimiz",
-      "title": "AgotaSoft Çözümlerimiz | ERP, CRM, Ön Muhasebe ve LMS Hizmetleri",
-      "description": "AgotaSoft'ın sunduğu ERP, CRM, Ön Muhasebe ve LMS çözümlerini keşfedin.",
-      "keywords": "AgotaSoft hizmetler, ERP çözümleri, CRM hizmetleri, ön muhasebe, LMS",
+      "title": "Çözümlerimiz | AgotaSoft ERP, modüller ve hazır ürünler",
+      "description": "AgotaSoft ERP çekirdeği, yakında gelecek modüller, bugün kullanılabilen hazır ürünler ve özel yazılım hizmeti.",
+      "keywords": "AgotaSoft ERP, ERP modülleri, ön muhasebe, QR menü, özel yazılım",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/service",
@@ -2288,9 +3852,9 @@
     "/erp": {
       "path": "/erp",
       "label": "ERP",
-      "title": "AgotaSoft ERP | Üretimden Finansa Tüm Süreçleriniz Tek Platformda",
-      "description": "AgotaSoft ERP sistemi ile stok, finans, üretim ve satın alma süreçlerinizi tek platformda yönetin.",
-      "keywords": "ERP, stok yönetimi, finans yönetimi, üretim planlaması, AgotaSoft ERP",
+      "title": "AgotaSoft ERP | AI-native ERP: ajanlar hazırlar, siz onaylarsınız",
+      "description": "Satış, stok, alış, banka ve muhasebe tek sistemde; tekrarlayan işi ajanlar hazırlar. V1 kapsamı, ekranlar ve yol haritası. Pilot · V1 Mart 2027.",
+      "keywords": "AI-native ERP, AgotaSoft ERP, muhasebe ajanı, banka mutabakatı, e-belge, ay sonu kapanış",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/erp",
@@ -2311,9 +3875,9 @@
     "/crm": {
       "path": "/crm",
       "label": "CRM",
-      "title": "AgotaSoft CRM | Müşteri İlişkilerinizi Güçlendirin",
-      "description": "Müşteri veritabanı, satış fırsatı takibi, pazarlama otomasyonu ve müşteri hizmetleri.",
-      "keywords": "CRM, müşteri ilişkileri, satış yönetimi, AgotaSoft CRM",
+      "title": "AgotaSoft CRM | Yakında: ERP ile aynı veride müşteri ve satış",
+      "description": "Müşteri, fırsat ve satış hattını ERP'deki cari kartla aynı veride tutmak için tasarlanan AgotaSoft CRM. Yakında; bekleme listesi açık.",
+      "keywords": "CRM, müşteri yönetimi, satış hattı, AgotaSoft CRM",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/crm",
@@ -2357,9 +3921,9 @@
     "/lms": {
       "path": "/lms",
       "label": "LMS",
-      "title": "AgotaSoft LMS | Kurumsal Eğitim ve Gelişim Platformunuz",
-      "description": "Ders yönetimi, online sınav, performans raporlama ve kurumsal eğitim.",
-      "keywords": "LMS, öğrenme yönetim sistemi, kurumsal eğitim, AgotaSoft LMS",
+      "title": "AgotaSoft LMS | Yakında: kurumsal eğitim ve sınav",
+      "description": "Ders, sınav, eğitim planı ve ilerleme raporlarını bir araya getirecek AgotaSoft LMS. Yakında; bekleme listesi açık.",
+      "keywords": "LMS, kurumsal eğitim, online sınav, AgotaSoft LMS",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/lms",
@@ -2380,9 +3944,9 @@
     "/pricing": {
       "path": "/pricing",
       "label": "Fiyatlandırma",
-      "title": "AgotaSoft Fiyatlandırma | ERP, CRM, Ön Muhasebe ve LMS Paketleri",
-      "description": "AgotaSoft yazılım çözümleri için uygun fiyat paketlerini keşfedin.",
-      "keywords": "AgotaSoft fiyat, ERP fiyat, CRM fiyat, yazılım paketleri",
+      "title": "Fiyatlandırma | AgotaSoft",
+      "description": "Yayındaki hazır ürünlerin başlangıç fiyatları; AgotaSoft ERP, CRM ve LMS için bekleme listesi. Online ödeme alınmaz, bizimle iletişime geçin.",
+      "keywords": "AgotaSoft fiyat, ön muhasebe fiyat, ERP bekleme listesi",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/pricing",
@@ -2403,8 +3967,8 @@
     "/contact-us": {
       "path": "/contact-us",
       "label": "İletişim",
-      "title": "AgotaSoft İletişim | Demo Talep Edin",
-      "description": "Demo talep etmek veya projelerinizi görüşmek için bizimle iletişime geçin.",
+      "title": "AgotaSoft İletişim | Bize ulaşın",
+      "description": "Ürünlerimiz, erken erişim ya da projeleriniz için bizimle iletişime geçin.",
       "keywords": "AgotaSoft iletişim, demo talep, ERP demo, CRM demo",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2426,8 +3990,8 @@
     "/team": {
       "path": "/team",
       "label": "Ekip",
-      "title": "AgotaSoft Ekip | Uzman Kadromuz",
-      "description": "AgotaSoft yazılım ekibi ve uzman kadromuz.",
+      "title": "Ekibimiz | AgotaSoft",
+      "description": "AgotaSoft'u geliştiren ekip.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2449,8 +4013,8 @@
     "/portfolio": {
       "path": "/portfolio",
       "label": "Referanslar",
-      "title": "AgotaSoft Referanslar | Projelerimiz",
-      "description": "AgotaSoft referansları ve tamamlanan projeler.",
+      "title": "Referanslar | AgotaSoft",
+      "description": "Müşterilerimiz için geliştirdiğimiz özel yazılım projeleri. Bunlar AgotaSoft ERP kurulumu değildir.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2472,8 +4036,8 @@
     "/faq": {
       "path": "/faq",
       "label": "SSS",
-      "title": "AgotaSoft SSS | Sıkça Sorulan Sorular",
-      "description": "AgotaSoft ürünleri hakkında sıkça sorulan sorular.",
+      "title": "Sıkça Sorulan Sorular | AgotaSoft",
+      "description": "AgotaSoft ERP'nin durumu, verilerin korunması, yayındaki ürünler, geçiş ve destek hakkında kısa ve açık cevaplar.",
       "keywords": "",
       "author": "AgotaSoft",
       "robots": "index, follow",
@@ -2595,8 +4159,8 @@
   "partners_heading": "Teknoloji Partnerlerimiz ve Sponsorlarımız",
   "testimonials_heading": "Müşterilerimizin AgotaSoft Deneyimi",
   "footer": {
-    "about": "İşletmenizi büyüten yapay zekâ destekli ERP platformu. Üretim ve ticaret şirketlerinin dijital dönüşümüne destek oluyoruz.",
-    "about_alt": "AgotaSoft, işletmelerin büyümesini hızlandıran modern ERP platformudur. Finans, stok ve operasyonlarınızı tek bir sistemde birleştiriyoruz.",
+    "about": "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiriyor. ERP pilot aşamasında; V1 Mart 2027'de.",
+    "about_alt": "AgotaSoft ERP'de ajanlar hazırlar, siz onaylarsınız. Yan ürünlerimiz aynı ERP'nin modülleridir.",
     "col1_title": "Kurumsal",
     "col1_links": [
       {

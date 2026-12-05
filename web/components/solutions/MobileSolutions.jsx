@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useLocale } from "@/hooks/useLocale";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { getCatalog, productCount, productHref } from "@/lib/solutions";
+import { getCatalog, productCount, productHref, statusLabel } from "@/lib/solutions";
 
 export default function MobileSolutions({ title, onNavigate }) {
 	const locale = useLocale();
@@ -40,7 +40,7 @@ export default function MobileSolutions({ title, onNavigate }) {
 										<Link href={productHref(product, prefix)} key={product.slug} onClick={onNavigate}>
 											<i className={product.icon}></i>
 											<span>{product.name}</span>
-											{product.status === "soon" ? <span className="agf-soon">{ui.soon}</span> : null}
+											{statusLabel(product, ui) ? <span className="agf-soon">{statusLabel(product, ui)}</span> : null}
 										</Link>
 									))}
 								</div>

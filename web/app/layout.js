@@ -12,6 +12,7 @@ import iconSubset from "@/lib/icons/fa-subset.json";
 // render-blocking request to a third-party CDN.
 import "./fa-subset.css";
 import "../public/css/agota-theme.css";
+import "../public/css/agota-ai.css";
 
 const settings = cms.settings || {};
 

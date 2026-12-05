@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import BreadCrumb from "@/components/common/Breadcrumb";
 import SolutionCard from "@/components/solutions/SolutionCard";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { findProduct, getCatalog } from "@/lib/solutions";
+import { findProduct, getCatalog, statusLabel } from "@/lib/solutions";
 import { getDetails } from "@/lib/solutions/server";
 
 export default function SolutionDetail({ locale, slug }) {
@@ -33,7 +33,7 @@ export default function SolutionDetail({ locale, slug }) {
 							{soon ? (
 								<span className="agf-hero-badge agf-sol-soon-badge">
 									<span className="agf-status-dot agf-status-dot--soon"></span>
-									{ui.soon}
+									{statusLabel(product, ui)}
 								</span>
 							) : null}
 							<p className="agf-lede" style={{ margin: "0 0 28px" }}>

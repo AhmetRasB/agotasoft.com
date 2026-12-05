@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. Barcha huquqlar himoyalangan.",
-    "header_cta": "Demo so'rash",
+    "header_cta": "Bog'lanish",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Boshlash",
     "social_twitter": "",
@@ -664,31 +664,31 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "To'qimachilik ishlab chiqarish · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Maxsus dasturiy loyiha · Hisob-kitob, ombor va shtrix-kodli savdo",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil ishlab chiqarishni rejalashtirish, ombor boshqaruvi va xarid jarayonlarini AgotaSoft ERP orqali bitta platformada boshqaradi. Integratsiya joriy hisob kuzatuvi va moliyaviy hisobotni ham qamrab olishi uchun kengaytirildi."
+      "overview": "Ronex Tekstil uchun kontragent hisob-kitoblari, ombor va shtrix-kod orqali sotuvni yurituvchi maxsus ilova ishlab chiqdik va qo'llab-quvvatlaymiz. Bu AgotaSoft ERP emas."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "To'qimachilik kashtachiligi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Maxsus dasturiy loyiha · Katalog va taklif so'rovi sayti",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode ta'minotchilar boshqaruvi, buyurtmalarni kuzatish va ishlab chiqarish hisobotini AgotaSoft ERP bilan raqamlashtirdi. To'qimachilik kashtachiligi ishlab chiqarishida boshidan oxirigacha jarayon ko'rinishiga erishildi."
+      "overview": "Şimad Brode uchun namunalar katalogi va tijorat taklifi so'rovi shakli bo'lgan veb-sayt yaratdik. Bu AgotaSoft ERP emas."
     },
     {
       "title": "Özsim İplik",
@@ -699,7 +699,7 @@
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-tijorat infratuzilmasi va integratsiyasi",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://ozsimiplik.com",
       "overview": "Özsim İplik uchun fizik do'kondan e-tijoratga o'tish raqamli transformatsiyasini boshqaramiz: e-tijorat infratuzilmasini o'rnatish, reklama hisoblarini (Google/Meta) boshqarish va onlayn to'lov integratsiyasi orqali do'kon internet orqali sotuv qila oladigan bo'ldi."
@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP o'rnatilishi qancha vaqt oladi?",
-      "answer": "Kompaniyangiz hajmi va modullar soniga qarab, o'rnatish odatda 2-4 hafta ichida yakunlanadi. Bu jarayonga ma'lumotlarni ko'chirish, foydalanuvchilarni o'qitish va integratsiya testlari ham kiradi.",
-      "column": "1"
+      "question": "AgotaSoft ERPdan bugun foydalana olamanmi?",
+      "answer": "Hozircha yo'q. AgotaSoft ERP pilot bosqichida; V1 2027-yil martida chiqadi. Erta kirish uchun aloqa shakli orqali yozing.",
+      "column": "1",
+      "title": "AgotaSoft ERPdan bugun foydalana olamanmi?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Mavjud tizimimizdagi ma'lumotlarni AgotaSoft'ga ko'chirish mumkinmi?",
-      "answer": "Ha. Excel, mavjud ERP/buxgalteriya dasturlari va boshqa manbalardan joriy hisob, ombor, hisob-faktura va mijozlar ma'lumotlarini xavfsiz tarzda ko'chiramiz. Ko'chirish jarayonini mutaxassis jamoamiz boshqaradi.",
-      "column": "1"
+      "question": "\"AI-native ERP\" nimani anglatadi?",
+      "answer": "Bank moslashtirish, kiruvchi e-hujjatlar, to'lov eslatmalari va oy oxiri kabi takrorlanadigan ishlarni agentlar tayyorlaydi; siz tasdiqlaysiz. Tasdiqsiz birorta qator ham yozilmaydi.",
+      "column": "1",
+      "title": "\"AI-native ERP\" nimani anglatadi?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Ma'lumotlarimiz qanchalik xavfsiz?",
-      "answer": "Ma'lumotlar SSL shifrlash orqali uzatiladi. Ma'lumotlar qanday qayta ishlanishi va saqlanishi Maxfiylik siyosatimizda tushuntirilgan.",
-      "column": "1"
+      "question": "Ma'lumotlarim qanday himoyalanadi?",
+      "answer": "Har bir kompaniyaning ma'lumotlari alohida saqlanadi, kirish rol ruxsatlari bilan cheklanadi. Tafsilotlar va nimani hali qilmaganimiz Xavfsizlik va KVKK sahifasida.",
+      "column": "1",
+      "title": "Ma'lumotlarim qanday himoyalanadi?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Sun'iy intellekt yordamini o'chirib qo'yish mumkinmi?",
-      "answer": "Ha. AgotaSoft yechimlari ham AI yordamida, ham klassik rejimda ishlaydi. AI tavsiyalari, avtomatlashtirishlar va aqlli hisobot butunlay ixtiyoriy — xohlasangiz tizimni to'liq qo'lda boshqarishingiz mumkin.",
-      "column": "1"
+      "question": "Qaysi mahsulotlaringiz bugun ishga tushirilgan?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) va Planlayalim. CRM, LMS va Mobil Barkod tez orada.",
+      "column": "1",
+      "title": "Qaysi mahsulotlaringiz bugun ishga tushirilgan?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Qanday to'lov usullarini qo'llab-quvvatlaysiz?",
-      "answer": "Oylik yoki yillik obuna bo'yicha bank kartasi va bank o'tkazmasi orqali to'lovni qabul qilamiz. Korporativ paketlarda hisob-faktura asosida to'lov imkoniyati ham mavjud.",
-      "column": "2"
+      "question": "Hozirgi dasturimdan o'ta olamanmi?",
+      "answer": "AgotaSoft ERPda boshlang'ich qoldiqlar va ochiq pozitsiyalarni ko'chirish V1 maqsadlari qatoriga kiradi. Qaysi dasturdan foydalanayotganingizni shaklda ko'rsating.",
+      "column": "1",
+      "title": "Hozirgi dasturimdan o'ta olamanmi?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Nechta foydalanuvchi bilan boshlash mumkin?",
-      "answer": "1 foydalanuvchidan boshlab, biznesingiz o'sishi bilan foydalanuvchilar sonini istalgan vaqtda oshirishingiz mumkin. Paket tafsilotlari uchun narxlar sahifamizni ko'ring.",
-      "column": "2"
-    },
-    {
-      "question": "Turkiya e-hisob-faktura (GİB) integratsiyasi bormi?",
-      "answer": "AgotaSoft buxgalteriyasida hisob-fakturalar tizim ichida chiqariladi va har biriga hujjat turi (e-hisob-faktura, e-arxiv yoki qog'oz) belgilanishi mumkin. Hisob-fakturalarni GİB'ga to'g'ridan-to'g'ri yuboradigan integrator ulanishi hozircha yo'q.",
-      "column": "2"
-    },
-    {
-      "question": "Qo'llab-quvvatlash xizmati qanday ishlaydi?",
-      "answer": "Barcha mijozlarimizga elektron pochta va telefon orqali yordam ko'rsatamiz. O'rnatishdan so'ng jamoangiz uchun bepul o'qitish o'tkazamiz.",
-      "column": "2"
+      "question": "To'lov olasizmi?",
+      "answer": "Yo'q, hozir to'lov olmayapmiz. Narxi ochiq mahsulotlarda narxni ko'rishingiz mumkin; sotib olish o'rniga biz bilan bog'laning.",
+      "column": "2",
+      "title": "To'lov olasizmi?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Bepul demo yoki sinov muddati bormi?",
-      "answer": "Ha, barcha mahsulotlarimiz uchun bepul demo so'rashingiz va karta ma'lumotlarisiz tizimni sinab ko'rishingiz mumkin. Sinov muddati mahsulotga qarab 14-30 kun oralig'ida.",
-      "column": "2"
+      "answer": "Ishga tushirilgan mahsulotlarimizning ko'pchiligida bepul demo yoki sinov muddati bor; muddat mahsulotga qarab farq qiladi. AgotaSoft ERP pilot bosqichida: erta kirish uchun biz bilan bog'laning.",
+      "column": "2",
+      "title": "Bepul demo yoki sinov muddati bormi?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil qurilmalardan foydalanish mumkinmi?",
-      "answer": "Ha, barcha AgotaSoft mahsulotlari brauzer orqali mobil qurilmalarga mos ishlaydi; ERP va CRM uchun alohida mobil ilovalar ham mavjud.",
-      "column": "2"
+      "question": "E-Fatura va GİB integratsiyasi bormi?",
+      "answer": "Ön Muhasebeda har bir hisob-fakturaga hujjat turi (e-Fatura — elektron hisob-faktura, e-Arşiv yoki qog'oz) belgilanadi; hujjatlarni GİBga (Turkiya soliq ma'muriyati) to'g'ridan-to'g'ri yuboradigan integrator ulanishi yo'q. AgotaSoft ERP V1 da hujjatlar GİB portaliga qo'lda yuklanadi va kuzatiladi; integrator ulanishi keyingi versiyada.",
+      "column": "2",
+      "title": "E-Fatura va GİB integratsiyasi bormi?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan foydalana olamanmi?",
+      "answer": "Ön Muhasebening iOS ilovasi va veb-paneli bor. AgotaSoft ERPda tasdiqlash uchun mobil ekran V1 dizayniga kiritilgan.",
+      "column": "2",
+      "title": "Telefondan foydalana olamanmi?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Qo'llab-quvvatlash qanday ishlaydi?",
+      "answer": "info@agotasoft.com va telefon orqali bog'lanishingiz mumkin; savollaringizga asoschilar javob beradi. Muayyan javob berish muddatini kafolatlamaymiz.",
+      "column": "2",
+      "title": "Qo'llab-quvvatlash qanday ishlaydi?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Aloqa",
       "hero_title": "Biz bilan bog'laning",
-      "hero_subtitle": "AgotaSoft dasturiy yechimlari haqida batafsil ma'lumot olish, demo so'rash yoki loyihalaringizni muhokama qilish uchun biz bilan bog'laning.",
-      "form_title": "Demo so'rov shakli",
-      "form_intro": "Quyidagi shaklni to'ldirib, bepul demo so'rashingiz yoki mutaxassis jamoamiz bilan uchrashuv belgilashingiz mumkin.",
-      "quick_title": "Tezkor aloqa variantlari",
-      "quick_subtitle": "Sizga qulay bo'lgan aloqa usulini tanlang",
+      "hero_subtitle": "Mahsulotlarimiz, erta kirish yoki loyiha haqida yozing.",
+      "form_title": "Aloqa shakli",
+      "form_intro": "Shaklni to'ldiring, tez orada siz bilan bog'lanamiz. Biz to'lov qabul qilmayapmiz; narxlar va erta kirish haqida ham shu yerda so'rashingiz mumkin.",
+      "quick_title": "Boshqa yo'llar",
+      "quick_subtitle": "Shakl o'rniga to'g'ridan-to'g'ri bog'lanmoqchi bo'lsangiz.",
       "chat_title": "Jonli qo'llab-quvvatlash",
       "chat_text": "Onlayn chat orqali darhol yordam oling",
       "chat_button": "Chatni boshlash",
@@ -923,7 +953,7 @@
       "hero_subtitle": "Ombor, moliya, ishlab chiqarishni rejalashtirish, xarid va inson resurslari jarayonlarini yagona integratsiyalashgan tizim bilan boshqaring. Samaradorlikni oshiring, xarajatlarni kamaytiring va o'sishni tezlashtiring.",
       "cta_primary": "Demo so'rash",
       "cta_secondary": "Imkoniyatlarni ko'rish",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP modullari va imkoniyatlari",
       "modules_subtitle": "Biznesingizning barcha jarayonlarini qamrab oluvchi keng qamrovli ERP yechimi",
       "modules": [
@@ -1015,7 +1045,7 @@
       ],
       "showcase_title": "ERP tizimi bilan qo'lga kiritadigan foydalar",
       "showcase_text": "AgotaSoft ERP bilan biznesingizning barcha jarayonlarini optimallashtiring va raqobatda oldinga chiqing.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "ERP tizimingizni bugun o'rnatishni boshlang",
       "cta_text": "30 kunlik bepul sinov muddati bilan AgotaSoft ERP kuchini his qiling. O'rnatish va o'qitish yordami kiritilgan.",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Jamoamiz",
-      "hero_title": "Muvaffaqiyatimiz ortidagi jamoa",
-      "hero_subtitle": "Mutaxassis jamoamiz bilan kompaniyalarning raqamli transformatsiyasiga yo'l boshlaymiz.",
+      "hero_title": "AgotaSoft'ni yaratayotgan jamoa",
+      "hero_subtitle": "Biz ikki hammuassisdan iborat kichik jamoamiz. Mahsulotlarni o'zimiz loyihalaymiz, yozamiz va qo'llab-quvvatlaymiz.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Loyihalarimiz",
-      "hero_title": "Loyihalarimiz va yakunlangan ishlarimiz",
+      "hero_title": "Mijozlarimiz uchun qilgan loyihalarimiz",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bular buyurtma asosidagi dasturiy loyihalar, AgotaSoft ERP o'rnatilishi emas.",
+      "more_label": "Loyihani ko'rish"
     },
     "blog": {
       "title": "Blog",
@@ -2475,8 +2507,8 @@
   "partners_heading": "Texnologik hamkorlarimiz va homiylarimiz",
   "testimonials_heading": "Mijozlarimizning AgotaSoft haqidagi fikrlari",
   "footer": {
-    "about": "Biznesingizni o'stiruvchi sun'iy intellekt asosidagi ERP platformasi. Ishlab chiqarish va savdo kompaniyalarining raqamli transformatsiyasiga yordam beramiz.",
-    "about_alt": "AgotaSoft — biznes o'sishini tezlashtiruvchi zamonaviy ERP platformasi. Moliya, ombor va operatsiyalaringizni bitta tizimda birlashtiramiz.",
+    "about": "AgotaSoft Turkiyadagi kichik va o'rta biznes uchun AI-native ERP ishlab chiqmoqda. ERP pilot bosqichida; V1 2027-yil martida chiqadi.",
+    "about_alt": "AgotaSoft ERP'da agentlar tayyorlaydi, siz tasdiqlaysiz. Alohida mahsulotlarimiz shu ERP modullaridir.",
     "col1_title": "Kompaniya",
     "col1_links": [
       {

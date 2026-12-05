@@ -1,33 +1,15 @@
-import BreadCrumb from "@/components/common/Breadcrumb";
-import CmsText from "@/components/cms/CmsText";
-import AboutContent from "@/components/about-page/AboutContent";
-
+import AiBlocks from "@/components/ai/AiBlocks";
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "Biz hakda | AgotaSoft",
-	description: "Iki adamdan ybarat toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda kompaniýalaryň sanly özgertmesine kömek edýär.",
+	title: "Biz barada | AgotaSoft",
+	description: "AgotaSoft Türkiýäniň kiçi we orta kärhanalary üçin AI esasly ERP işläp düzýän iki adamlyk topar. Näme edýändigimiz, nähili işleýändigimiz we häzir elýeterli önümlerimiz.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/about-us", "tk"),
-	openGraph: {
-		title: "Biz hakda | AgotaSoft",
-		description: "Iki adamdan ybarat toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda kompaniýalaryň sanly özgertmesine kömek edýär.",
-		type: "website",
-		url: "https://agotasoft.com/tk/about-us",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "Biz hakda | AgotaSoft",
-		description: "Iki adamdan ybarat toparymyz ERP, CRM, buhgalteriýa we LMS ugurlarynda kompaniýalaryň sanly özgertmesine kömek edýär.",
-	},
+	openGraph: { title: "Biz barada | AgotaSoft", description: "AgotaSoft Türkiýäniň kiçi we orta kärhanalary üçin AI esasly ERP işläp düzýän iki adamlyk topar. Näme edýändigimiz, nähili işleýändigimiz we häzir elýeterli önümlerimiz.", type: "website", url: "https://agotasoft.com/tk/about-us" },
+	twitter: { card: "summary_large_image", title: "Biz barada | AgotaSoft", description: "AgotaSoft Türkiýäniň kiçi we orta kärhanalary üçin AI esasly ERP işläp düzýän iki adamlyk topar. Näme edýändigimiz, nähili işleýändigimiz we häzir elýeterli önümlerimiz." },
 };
 
-function AboutUs() {
-	return (
-		<>
-			<BreadCrumb title={<CmsText path="pages.about.title" fallback="Biz hakda" />} />
-			<AboutContent />
-		</>
-	);
+export default function Page() {
+	return <AiBlocks slug="about_ai" />;
 }
-
-export default AboutUs;

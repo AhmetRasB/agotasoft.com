@@ -3,24 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	title: "AgotaSoft Mobile Barcode System | AgotaSoft",
-	description: "Speed up stock counting, check-in/out and inventory tracking in your warehouses and stores with mobile barcode scanners.",
+	title: "Mobile Barcode | Coming soon: stock counts by phone",
+	description: "Stock counts, goods in and out, and transfers with the phone camera. Count differences go to the ERP for approval. Coming soon; waiting list open.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/mobil-barkod", "en"),
-	openGraph: {
-		title: "AgotaSoft Mobile Barcode System",
-		description: "Speed up stock counting, check-in/out and inventory tracking in your warehouses and stores with mobile barcode scanners.",
-		type: "website",
-		url: "https://agotasoft.com/en/mobil-barkod",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft Mobile Barcode System",
-		description: "Speed up stock counting, check-in/out and inventory tracking in your warehouses and stores with mobile barcode scanners.",
-	},
+	openGraph: { title: "Mobile Barcode | Coming soon: stock counts by phone", description: "Stock counts, goods in and out, and transfers with the phone camera. Count differences go to the ERP for approval. Coming soon; waiting list open.", type: "website", url: "https://agotasoft.com/en/mobil-barkod" },
+	twitter: { card: "summary_large_image", title: "Mobile Barcode | Coming soon: stock counts by phone", description: "Stock counts, goods in and out, and transfers with the phone camera. Count differences go to the ERP for approval. Coming soon; waiting list open." },
 };
 
-function MobilBarkodLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function MobilBarkodLayout({ children }) {
 	);
 }
 
-export default MobilBarkodLayout;
+export default PageLayout;

@@ -27,7 +27,9 @@
 		"solutions": "Yechimlar",
 		"contact_message": "{product} haqida ma'lumot olish va demo so'rash istagidaman.",
 		"meta_catalog_title": "Yechimlar | AgotaSoft",
-		"meta_catalog_description": "Moliya, marketpleys, sotuv, ishlab chiqarish, kadrlar, mijozlar bilan muloqot va sohaviy yechimlar: AgotaSoft mahsulotlar katalogi."
+		"meta_catalog_description": "Moliya, marketpleys, sotuv, ishlab chiqarish, kadrlar, mijozlar bilan muloqot va sohaviy yechimlar: AgotaSoft mahsulotlar katalogi.",
+		"pilot": "Pilot",
+		"module": "ERP moduli"
 	},
 	"categories": [
 		{
@@ -35,13 +37,13 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Asosiy platforma",
-			"description": "Barcha Agota ilovalari ishlaydigan ERP, CRM va ta'lim infratuzilmasi.",
+			"description": "AI-native AgotaSoft ERP va uning modullari, shuningdek CRM va LMS.",
 			"products": [
 				{
 					"slug": "erp",
 					"name": "AgotaSoft ERP",
 					"icon": "fas fa-diagram-project",
-					"status": "live",
+					"status": "pilot",
 					"href": "/erp",
 					"tagline": "Ombor, sotuv, xarid va moliya yagona tizimda"
 				},
@@ -49,7 +51,7 @@
 					"slug": "crm",
 					"name": "AgotaSoft CRM",
 					"icon": "fas fa-address-book",
-					"status": "live",
+					"status": "soon",
 					"href": "/crm",
 					"tagline": "Mijozlar, imkoniyatlar va sotuv voronkasini boshqarish"
 				},
@@ -57,7 +59,7 @@
 					"slug": "lms",
 					"name": "AgotaSoft LMS",
 					"icon": "fas fa-graduation-cap",
-					"status": "live",
+					"status": "soon",
 					"href": "/lms",
 					"tagline": "Korporativ ta'lim, test va rivojlanish platformasi"
 				}
@@ -83,21 +85,24 @@
 					"name": "AgotaFatura",
 					"icon": "fas fa-file-invoice",
 					"status": "soon",
-					"tagline": "Hisob-faktura va chekni o'qib, yozuvni o'zi ochadi"
+					"tagline": "Hisob-faktura va chekni o'qib, yozuvni o'zi ochadi",
+					"module": true
 				},
 				{
 					"slug": "agota-banka",
 					"name": "AgotaBanka",
 					"icon": "fas fa-building-columns",
 					"status": "soon",
-					"tagline": "Bank operatsiyalarini hisob-fakturalar bilan moslaydi"
+					"tagline": "Bank operatsiyalarini hisob-fakturalar bilan moslaydi",
+					"module": true
 				},
 				{
 					"slug": "agota-tahsilat",
 					"name": "AgotaTahsilat",
 					"icon": "fas fa-hand-holding-dollar",
 					"status": "soon",
-					"tagline": "Muddati kelgan qarzni eslatadi, va'dani kuzatadi"
+					"tagline": "Muddati kelgan qarzni eslatadi, va'dani kuzatadi",
+					"module": true
 				},
 				{
 					"slug": "agota-mutabakat",
@@ -118,7 +123,8 @@
 					"name": "AgotaCek",
 					"icon": "fas fa-money-check",
 					"status": "soon",
-					"tagline": "Chek va veksel portfeli, to'lov muddatlari taqvimi"
+					"tagline": "Chek va veksel portfeli, to'lov muddatlari taqvimi",
+					"module": true
 				},
 				{
 					"slug": "agota-masraf",
@@ -178,7 +184,8 @@
 					"name": "AgotaStokSenk",
 					"icon": "fas fa-arrows-rotate",
 					"status": "soon",
-					"tagline": "Barcha savdo kanallarida yagona zaxira"
+					"tagline": "Barcha savdo kanallarida yagona zaxira",
+					"module": true
 				},
 				{
 					"slug": "agota-yorum",
@@ -220,7 +227,8 @@
 					"name": "AgotaKatalog",
 					"icon": "fas fa-table-list",
 					"status": "soon",
-					"tagline": "Yetkazib beruvchi narx ro'yxatidan mahsulot kartasigacha"
+					"tagline": "Yetkazib beruvchi narx ro'yxatidan mahsulot kartasigacha",
+					"module": true
 				}
 			]
 		},
@@ -236,14 +244,16 @@
 					"name": "AgotaTeklif",
 					"icon": "fas fa-file-invoice-dollar",
 					"status": "soon",
-					"tagline": "WhatsApp xabaridan PDF tijorat taklifi"
+					"tagline": "WhatsApp xabaridan PDF tijorat taklifi",
+					"module": true
 				},
 				{
 					"slug": "agota-siparis",
 					"name": "AgotaSiparis",
 					"icon": "fas fa-cart-shopping",
 					"status": "soon",
-					"tagline": "Har qanday kanaldan kelgan buyurtmani tartibga soladi"
+					"tagline": "Har qanday kanaldan kelgan buyurtmani tartibga soladi",
+					"module": true
 				},
 				{
 					"slug": "agota-musteri",
@@ -257,14 +267,16 @@
 					"name": "AgotaBayi",
 					"icon": "fas fa-network-wired",
 					"status": "soon",
-					"tagline": "Dilerlaringiz uchun o'z-o'ziga xizmat portali"
+					"tagline": "Dilerlaringiz uchun o'z-o'ziga xizmat portali",
+					"module": true
 				},
 				{
 					"slug": "agota-plasiyer",
 					"name": "AgotaPlasiyer",
 					"icon": "fas fa-route",
 					"status": "soon",
-					"tagline": "Savdo agenti uchun ovozli yordamchi"
+					"tagline": "Savdo agenti uchun ovozli yordamchi",
+					"module": true
 				}
 			]
 		},
@@ -280,14 +292,16 @@
 					"name": "AgotaSatinal",
 					"icon": "fas fa-cart-arrow-down",
 					"status": "soon",
-					"tagline": "Zaxira kamaysa, taklif yig'ib, buyurtma loyihasini tuzadi"
+					"tagline": "Zaxira kamaysa, taklif yig'ib, buyurtma loyihasini tuzadi",
+					"module": true
 				},
 				{
 					"slug": "agota-tedarikci",
 					"name": "AgotaTedarikci",
 					"icon": "fas fa-star-half-stroke",
 					"status": "soon",
-					"tagline": "Yetkazib beruvchilar samaradorligi bahosi"
+					"tagline": "Yetkazib beruvchilar samaradorligi bahosi",
+					"module": true
 				},
 				{
 					"slug": "agota-ihale",
@@ -301,7 +315,8 @@
 					"name": "AgotaMaliyet",
 					"icon": "fas fa-sack-dollar",
 					"status": "soon",
-					"tagline": "Resurslar narxi o'zgarsa, tannarxni yangilaydi"
+					"tagline": "Resurslar narxi o'zgarsa, tannarxni yangilaydi",
+					"module": true
 				}
 			]
 		},
@@ -316,7 +331,7 @@
 					"slug": "mobil-barkod",
 					"name": "Mobil shtrix-kod tizimi",
 					"icon": "fas fa-barcode",
-					"status": "live",
+					"status": "soon",
 					"href": "/mobil-barkod",
 					"tagline": "Telefon orqali inventarizatsiya va zaxira nazorati"
 				},
@@ -325,21 +340,24 @@
 					"name": "AgotaDepo",
 					"icon": "fas fa-boxes-stacked",
 					"status": "soon",
-					"tagline": "Kamera bilan sanash, shtrix-kodsiz mahsulotni tanish"
+					"tagline": "Kamera bilan sanash, shtrix-kodsiz mahsulotni tanish",
+					"module": true
 				},
 				{
 					"slug": "agota-talep",
 					"name": "AgotaTalep",
 					"icon": "fas fa-chart-column",
 					"status": "soon",
-					"tagline": "Qaysi mahsulotdan qancha xarid qilish kerak?"
+					"tagline": "Qaysi mahsulotdan qancha xarid qilish kerak?",
+					"module": true
 				},
 				{
 					"slug": "agota-sevk",
 					"name": "AgotaSevk",
 					"icon": "fas fa-truck",
 					"status": "soon",
-					"tagline": "Marshrut, yuk xati va suratli yetkazib berish"
+					"tagline": "Marshrut, yuk xati va suratli yetkazib berish",
+					"module": true
 				}
 			]
 		},
@@ -355,7 +373,8 @@
 					"name": "AgotaUretim",
 					"icon": "fas fa-gears",
 					"status": "soon",
-					"tagline": "Buyurtmadan ish topshirig'i va ishlab chiqarish rejasi"
+					"tagline": "Buyurtmadan ish topshirig'i va ishlab chiqarish rejasi",
+					"module": true
 				},
 				{
 					"slug": "agota-fason",
@@ -392,7 +411,8 @@
 					"name": "AgotaBordro",
 					"icon": "fas fa-money-bill-wave",
 					"status": "soon",
-					"tagline": "Tabel asosida ish haqi hisob-kitobi loyihasi"
+					"tagline": "Tabel asosida ish haqi hisob-kitobi loyihasi",
+					"module": true
 				},
 				{
 					"slug": "agota-aday",
@@ -482,7 +502,8 @@
 					"name": "AgotaStudyo",
 					"icon": "fas fa-camera",
 					"status": "soon",
-					"tagline": "Mahsulot suratidan kontent taqvimi"
+					"tagline": "Mahsulot suratidan kontent taqvimi",
+					"module": true
 				},
 				{
 					"slug": "agota-site",
@@ -540,7 +561,8 @@
 					"name": "AgotaOnay",
 					"icon": "fas fa-stamp",
 					"status": "soon",
-					"tagline": "Xarajat, ta'til va chegirmalarni tasdiqlash jarayonlari"
+					"tagline": "Xarajat, ta'til va chegirmalarni tasdiqlash jarayonlari",
+					"module": true
 				},
 				{
 					"slug": "agota-dilekce",
@@ -563,7 +585,8 @@
 					"name": "AgotaSor",
 					"icon": "fas fa-magnifying-glass-chart",
 					"status": "soon",
-					"tagline": "Ma'lumotlaringizga oddiy tilda savol bering"
+					"tagline": "Ma'lumotlaringizga oddiy tilda savol bering",
+					"module": true
 				},
 				{
 					"slug": "agota-panel",
@@ -683,7 +706,8 @@
 					"sector": "Qurilish",
 					"icon": "fas fa-helmet-safety",
 					"status": "soon",
-					"tagline": "Bajarilgan ishlar dalolatnomasi, hajmlar va tabel"
+					"tagline": "Bajarilgan ishlar dalolatnomasi, hajmlar va tabel",
+					"module": true
 				},
 				{
 					"slug": "agota-tarla",
@@ -707,7 +731,8 @@
 					"sector": "Moliyaviy maslahatchi",
 					"icon": "fas fa-briefcase",
 					"status": "soon",
-					"tagline": "Mijozlardan hujjat yig'ish, deklaratsiyalar taqvimi"
+					"tagline": "Mijozlardan hujjat yig'ish, deklaratsiyalar taqvimi",
+					"module": true
 				},
 				{
 					"slug": "agota-atolye",
@@ -715,7 +740,8 @@
 					"sector": "Tikuvchilik",
 					"icon": "fas fa-shirt",
 					"status": "soon",
-					"tagline": "Model, namuna, bichish rejasi va subpudrat nazorati"
+					"tagline": "Model, namuna, bichish rejasi va subpudrat nazorati",
+					"module": true
 				},
 				{
 					"slug": "agota-filo",

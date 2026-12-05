@@ -1,26 +1,17 @@
 import Footer from "@/components/home/home-one/footer";
 import Header from "@/components/home/home-one/header/multi-page";
-
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "AgotaSoft LMS tizimi | AgotaSoft",
-	description: "Kurs boshqaruvi, onlayn imtihon, samaradorlik hisoboti bilan korporativ ta'lim jarayonlaringizni raqamlashtiring.",
+	title: "AgotaSoft LMS | Tez orada: korporativ ta'lim va testlar",
+	description: "Darslar, testlar, ta'lim rejasi va o'zlashtirish hisobotlarini birlashtiradigan AgotaSoft LMS. Tez orada; kutish ro'yxati ochiq.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/lms", "uz"),
-	openGraph: {
-		title: "AgotaSoft LMS: korporativ ta'lim va rivojlanish platformangiz",
-		description: "Kurs boshqaruvi, onlayn imtihon, samaradorlik hisoboti bilan korporativ ta'lim jarayonlaringizni raqamlashtiring.",
-		type: "website",
-		url: "https://agotasoft.com/uz/lms",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft LMS tizimi | AgotaSoft",
-		description: "Kurs boshqaruvi, onlayn imtihon, samaradorlik hisoboti bilan korporativ ta'lim jarayonlaringizni raqamlashtiring.",
-	},
+	openGraph: { title: "AgotaSoft LMS | Tez orada: korporativ ta'lim va testlar", description: "Darslar, testlar, ta'lim rejasi va o'zlashtirish hisobotlarini birlashtiradigan AgotaSoft LMS. Tez orada; kutish ro'yxati ochiq.", type: "website", url: "https://agotasoft.com/uz/lms" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft LMS | Tez orada: korporativ ta'lim va testlar", description: "Darslar, testlar, ta'lim rejasi va o'zlashtirish hisobotlarini birlashtiradigan AgotaSoft LMS. Tez orada; kutish ro'yxati ochiq." },
 };
 
-function LMSLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function LMSLayout({ children }) {
 	);
 }
 
-export default LMSLayout;
+export default PageLayout;

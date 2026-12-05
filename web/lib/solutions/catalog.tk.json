@@ -27,7 +27,9 @@
 		"solutions": "Çözgütler",
 		"contact_message": "{product} barada maglumat almak we demo görmek isleýärin.",
 		"meta_catalog_title": "Çözgütler | AgotaSoft",
-		"meta_catalog_description": "Maliýe, marketpleýs, satuw, öndüriş, adam resurslary, müşderi aragatnaşygy we pudak çözgütleri: AgotaSoft önüm katalogy."
+		"meta_catalog_description": "Maliýe, marketpleýs, satuw, öndüriş, adam resurslary, müşderi aragatnaşygy we pudak çözgütleri: AgotaSoft önüm katalogy.",
+		"pilot": "Pilot",
+		"module": "ERP moduly"
 	},
 	"categories": [
 		{
@@ -35,13 +37,13 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Esasy platforma",
-			"description": "Ähli Agota programmalarynyň esasynda işleýän ERP, CRM we okuw infrastrukturasy.",
+			"description": "AI esasly AgotaSoft ERP we onuň modullary, şeýle hem CRM we LMS.",
 			"products": [
 				{
 					"slug": "erp",
 					"name": "AgotaSoft ERP",
 					"icon": "fas fa-diagram-project",
-					"status": "live",
+					"status": "pilot",
 					"href": "/erp",
 					"tagline": "Ätiýaçlyk, satuw, satyn alma we maliýe bir ulgamda"
 				},
@@ -49,7 +51,7 @@
 					"slug": "crm",
 					"name": "AgotaSoft CRM",
 					"icon": "fas fa-address-book",
-					"status": "live",
+					"status": "soon",
 					"href": "/crm",
 					"tagline": "Müşderi, mümkinçilik we satuw akymy dolandyryşy"
 				},
@@ -57,7 +59,7 @@
 					"slug": "lms",
 					"name": "AgotaSoft LMS",
 					"icon": "fas fa-graduation-cap",
-					"status": "live",
+					"status": "soon",
 					"href": "/lms",
 					"tagline": "Korporatiw okuw, synag we ösüş platformasy"
 				}
@@ -83,21 +85,24 @@
 					"name": "AgotaFatura",
 					"icon": "fas fa-file-invoice",
 					"status": "soon",
-					"tagline": "Faktura we çekleri okaýar, ýazgyny özi açýar"
+					"tagline": "Faktura we çekleri okaýar, ýazgyny özi açýar",
+					"module": true
 				},
 				{
 					"slug": "agota-banka",
 					"name": "AgotaBanka",
 					"icon": "fas fa-building-columns",
 					"status": "soon",
-					"tagline": "Bank hereketlerini fakturalar bilen gabat getirýär"
+					"tagline": "Bank hereketlerini fakturalar bilen gabat getirýär",
+					"module": true
 				},
 				{
 					"slug": "agota-tahsilat",
 					"name": "AgotaTahsilat",
 					"icon": "fas fa-hand-holding-dollar",
 					"status": "soon",
-					"tagline": "Möhleti ýetýän bergini ýatladýar, töleg wadasyny yzarlaýar"
+					"tagline": "Möhleti ýetýän bergini ýatladýar, töleg wadasyny yzarlaýar",
+					"module": true
 				},
 				{
 					"slug": "agota-mutabakat",
@@ -118,7 +123,8 @@
 					"name": "AgotaCek",
 					"icon": "fas fa-money-check",
 					"status": "soon",
-					"tagline": "Çek we weksel portfeli, möhletler senenamasy"
+					"tagline": "Çek we weksel portfeli, möhletler senenamasy",
+					"module": true
 				},
 				{
 					"slug": "agota-masraf",
@@ -178,7 +184,8 @@
 					"name": "AgotaStokSenk",
 					"icon": "fas fa-arrows-rotate",
 					"status": "soon",
-					"tagline": "Ähli satuw kanallarynda ýeke-täk ätiýaçlyk"
+					"tagline": "Ähli satuw kanallarynda ýeke-täk ätiýaçlyk",
+					"module": true
 				},
 				{
 					"slug": "agota-yorum",
@@ -220,7 +227,8 @@
 					"name": "AgotaKatalog",
 					"icon": "fas fa-table-list",
 					"status": "soon",
-					"tagline": "Üpjün edijiniň baha sanawyndan önüm kartasyna"
+					"tagline": "Üpjün edijiniň baha sanawyndan önüm kartasyna",
+					"module": true
 				}
 			]
 		},
@@ -236,14 +244,16 @@
 					"name": "AgotaTeklif",
 					"icon": "fas fa-file-invoice-dollar",
 					"status": "soon",
-					"tagline": "WhatsApp habaryndan PDF teklip"
+					"tagline": "WhatsApp habaryndan PDF teklip",
+					"module": true
 				},
 				{
 					"slug": "agota-siparis",
 					"name": "AgotaSiparis",
 					"icon": "fas fa-cart-shopping",
 					"status": "soon",
-					"tagline": "Her kanaldan gelen sargydy tertipli ýazga öwürýär"
+					"tagline": "Her kanaldan gelen sargydy tertipli ýazga öwürýär",
+					"module": true
 				},
 				{
 					"slug": "agota-musteri",
@@ -257,14 +267,16 @@
 					"name": "AgotaBayi",
 					"icon": "fas fa-network-wired",
 					"status": "soon",
-					"tagline": "Dilerleriňiz üçin öz-özüne hyzmat portaly"
+					"tagline": "Dilerleriňiz üçin öz-özüne hyzmat portaly",
+					"module": true
 				},
 				{
 					"slug": "agota-plasiyer",
 					"name": "AgotaPlasiyer",
 					"icon": "fas fa-route",
 					"status": "soon",
-					"tagline": "Meýdan satuw işgäri üçin sesli kömekçi"
+					"tagline": "Meýdan satuw işgäri üçin sesli kömekçi",
+					"module": true
 				}
 			]
 		},
@@ -280,14 +292,16 @@
 					"name": "AgotaSatinal",
 					"icon": "fas fa-cart-arrow-down",
 					"status": "soon",
-					"tagline": "Ätiýaçlyk azalsa teklip ýygnaýar, sargyt taslamasyny düzýär"
+					"tagline": "Ätiýaçlyk azalsa teklip ýygnaýar, sargyt taslamasyny düzýär",
+					"module": true
 				},
 				{
 					"slug": "agota-tedarikci",
 					"name": "AgotaTedarikci",
 					"icon": "fas fa-star-half-stroke",
 					"status": "soon",
-					"tagline": "Üpjün edijiniň netijelilik baly"
+					"tagline": "Üpjün edijiniň netijelilik baly",
+					"module": true
 				},
 				{
 					"slug": "agota-ihale",
@@ -301,7 +315,8 @@
 					"name": "AgotaMaliyet",
 					"icon": "fas fa-sack-dollar",
 					"status": "soon",
-					"tagline": "Çykdajylar üýtgände özüne düşýän bahany täzeleýär"
+					"tagline": "Çykdajylar üýtgände özüne düşýän bahany täzeleýär",
+					"module": true
 				}
 			]
 		},
@@ -316,7 +331,7 @@
 					"slug": "mobil-barkod",
 					"name": "Mobil ştrih-kod ulgamy",
 					"icon": "fas fa-barcode",
-					"status": "live",
+					"status": "soon",
 					"href": "/mobil-barkod",
 					"tagline": "Telefon bilen ätiýaçlyk sanawy we yzarlamasy"
 				},
@@ -325,21 +340,24 @@
 					"name": "AgotaDepo",
 					"icon": "fas fa-boxes-stacked",
 					"status": "soon",
-					"tagline": "Kamera bilen sanaw, ştrih-kodsyz önümi tanamak"
+					"tagline": "Kamera bilen sanaw, ştrih-kodsyz önümi tanamak",
+					"module": true
 				},
 				{
 					"slug": "agota-talep",
 					"name": "AgotaTalep",
 					"icon": "fas fa-chart-column",
 					"status": "soon",
-					"tagline": "Haýsy önümden näçe almaly?"
+					"tagline": "Haýsy önümden näçe almaly?",
+					"module": true
 				},
 				{
 					"slug": "agota-sevk",
 					"name": "AgotaSevk",
 					"icon": "fas fa-truck",
 					"status": "soon",
-					"tagline": "Marşrut, ýük haty we suratly eltip bermek"
+					"tagline": "Marşrut, ýük haty we suratly eltip bermek",
+					"module": true
 				}
 			]
 		},
@@ -355,7 +373,8 @@
 					"name": "AgotaUretim",
 					"icon": "fas fa-gears",
 					"status": "soon",
-					"tagline": "Sargytdan iş tabşyrygy we öndüriş meýilnamasy"
+					"tagline": "Sargytdan iş tabşyrygy we öndüriş meýilnamasy",
+					"module": true
 				},
 				{
 					"slug": "agota-fason",
@@ -392,7 +411,8 @@
 					"name": "AgotaBordro",
 					"icon": "fas fa-money-bill-wave",
 					"status": "soon",
-					"tagline": "Iş wagty tabelinden aýlyk taslamasy"
+					"tagline": "Iş wagty tabelinden aýlyk taslamasy",
+					"module": true
 				},
 				{
 					"slug": "agota-aday",
@@ -482,7 +502,8 @@
 					"name": "AgotaStudyo",
 					"icon": "fas fa-camera",
 					"status": "soon",
-					"tagline": "Önüm suratyndan mazmun meýilnamasyna"
+					"tagline": "Önüm suratyndan mazmun meýilnamasyna",
+					"module": true
 				},
 				{
 					"slug": "agota-site",
@@ -540,7 +561,8 @@
 					"name": "AgotaOnay",
 					"icon": "fas fa-stamp",
 					"status": "soon",
-					"tagline": "Çykdajy, rugsat we arzanladyş üçin tassyklama akymlary"
+					"tagline": "Çykdajy, rugsat we arzanladyş üçin tassyklama akymlary",
+					"module": true
 				},
 				{
 					"slug": "agota-dilekce",
@@ -563,7 +585,8 @@
 					"name": "AgotaSor",
 					"icon": "fas fa-magnifying-glass-chart",
 					"status": "soon",
-					"tagline": "Maglumatlaryňyza gündelik dilde sorag beriň"
+					"tagline": "Maglumatlaryňyza gündelik dilde sorag beriň",
+					"module": true
 				},
 				{
 					"slug": "agota-panel",
@@ -683,7 +706,8 @@
 					"sector": "Gurluşyk",
 					"icon": "fas fa-helmet-safety",
 					"status": "soon",
-					"tagline": "Ýerine ýetirilen işler, iş göwrümi we iş wagty tabeli"
+					"tagline": "Ýerine ýetirilen işler, iş göwrümi we iş wagty tabeli",
+					"module": true
 				},
 				{
 					"slug": "agota-tarla",
@@ -707,7 +731,8 @@
 					"sector": "Maliýe geňeşçisi",
 					"icon": "fas fa-briefcase",
 					"status": "soon",
-					"tagline": "Müşderilerden resminama ýygnamak, beýannama senenamasy"
+					"tagline": "Müşderilerden resminama ýygnamak, beýannama senenamasy",
+					"module": true
 				},
 				{
 					"slug": "agota-atolye",
@@ -715,7 +740,8 @@
 					"sector": "Tikinçilik",
 					"icon": "fas fa-shirt",
 					"status": "soon",
-					"tagline": "Model, nusga, biçiş meýilnamasy we daşarky ussahanalar"
+					"tagline": "Model, nusga, biçiş meýilnamasy we daşarky ussahanalar",
+					"module": true
 				},
 				{
 					"slug": "agota-filo",

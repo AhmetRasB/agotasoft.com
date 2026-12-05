@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. All rights reserved.",
-    "header_cta": "Request a Demo",
+    "header_cta": "Contact us",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Get started",
     "social_twitter": "",
@@ -664,42 +664,42 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Textile Manufacturing · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Custom software project · Accounts, stock and barcode sales",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil manages production planning, inventory/warehouse management and procurement in one platform with AgotaSoft ERP. The integration has since expanded to cover current-account tracking and financial reporting."
+      "overview": "We built and run a custom application for Ronex Tekstil that handles customer accounts, stock and barcode sales. This project is not AgotaSoft ERP."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Textile Embroidery · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Custom software project · Swatch catalogue and quote request site",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode digitized supplier management, order tracking and production reporting with AgotaSoft ERP, gaining end-to-end process visibility in textile embroidery manufacturing."
+      "overview": "We built a website for Şimad Brode that presents its swatch catalogue and collects quote requests. This project is not AgotaSoft ERP."
     },
     {
       "title": "Özsim İplik",
-      "category_label": "Textile Accessories & Haberdashery · E-Commerce Transformation",
+      "category_label": "Custom software project · E-commerce transformation",
       "mix_class": "eticaret",
       "image": "/images/portfolio/ozsim-iplik.png",
       "url": "/single-portfolio",
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-Commerce Setup & Integration",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://ozsimiplik.com",
       "overview": "We manage Özsim İplik's digital transformation from a physical store to e-commerce: setting up the e-commerce infrastructure, managing ad accounts (Google/Meta) and integrating online payments so the store can sell over the internet."
@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "How long does an AgotaSoft ERP setup take?",
-      "answer": "Depending on the size of your business and the number of modules, setup is usually completed within 2-4 weeks, including data migration, user training and integration testing.",
-      "column": "1"
+      "question": "Can I use AgotaSoft ERP today?",
+      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. For early access, write to us through the contact form.",
+      "column": "1",
+      "title": "Can I use AgotaSoft ERP today?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Can we migrate data from our current system to AgotaSoft?",
-      "answer": "Yes. We securely migrate your current-account, inventory, invoice and customer data from Excel, your existing ERP/accounting software and other sources. Migration is managed by our expert team.",
-      "column": "1"
+      "question": "What does \"AI-native ERP\" mean?",
+      "answer": "Agents prepare repetitive work such as bank matching, incoming e-documents, collection reminders and month-end; you approve. Not a single line is posted without approval.",
+      "column": "1",
+      "title": "What does \"AI-native ERP\" mean?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "How secure is our data?",
-      "answer": "Data is transmitted over SSL encryption. How data is processed and stored is explained in our Privacy Policy.",
-      "column": "1"
+      "question": "How is my data protected?",
+      "answer": "Each company's data is kept separate, and access is limited by role permissions. Details, and what we have not done yet, are on the Security and KVKK page.",
+      "column": "1",
+      "title": "How is my data protected?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "Can we turn off the AI features?",
-      "answer": "Yes. AgotaSoft solutions work in both AI-assisted and classic mode. AI suggestions, automations and smart reporting are entirely optional — you can run the system fully manually if you prefer.",
-      "column": "1"
+      "question": "Which of your products are live today?",
+      "answer": "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta) and Planlayalim. CRM, LMS and Mobile Barcode are coming soon.",
+      "column": "1",
+      "title": "Which of your products are live today?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Which payment methods do you support?",
-      "answer": "We accept credit card and bank transfer for monthly or annual subscriptions. Enterprise packages can also be invoiced.",
-      "column": "2"
+      "question": "Can I switch from my current software?",
+      "answer": "Importing opening balances and open items into AgotaSoft ERP is among the V1 goals. Mention the software you use in the form.",
+      "column": "1",
+      "title": "Can I switch from my current software?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "How many users can we start with?",
-      "answer": "You can start with a single user and increase your user count anytime as your business grows. See our pricing page for package details.",
-      "column": "2"
+      "question": "Do you take payments?",
+      "answer": "No, we are not taking payments right now. You can see the price of products with public pricing; instead of buying, contact us.",
+      "column": "2",
+      "title": "Do you take payments?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
-      "question": "Do you support Turkish e-invoice (GİB) integration?",
-      "answer": "In AgotaSoft Bookkeeping, invoices are issued inside the system and each one can be tagged with a document type (e-invoice, e-archive or paper). There is currently no integrator connection that submits invoices directly to GİB.",
-      "column": "2"
+      "question": "Is there a free demo or trial?",
+      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access.",
+      "column": "2",
+      "title": "Is there a free demo or trial?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
+    },
+    {
+      "question": "Do you have e-invoice and GİB integration?",
+      "answer": "In Pre-Accounting, each invoice is assigned a document type (e-invoice, e-archive or paper); there is no integrator connection that sends directly to GİB. In AgotaSoft ERP V1, documents are uploaded to the GİB portal manually and tracked; an integrator connection comes in a later version.",
+      "column": "2",
+      "title": "Do you have e-invoice and GİB integration?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Can I use it on my phone?",
+      "answer": "Pre-Accounting has an iOS app and a web panel. In AgotaSoft ERP, a mobile screen for approvals is part of the V1 design.",
+      "column": "2",
+      "title": "Can I use it on my phone?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
     },
     {
       "question": "How does support work?",
-      "answer": "All customers get email and phone support. We provide free training for your team after setup.",
-      "column": "2"
-    },
-    {
-      "question": "Is there a free demo or trial period?",
-      "answer": "Yes, you can request a free demo for any of our products and try the system without entering card details. Trial length ranges from 14-30 days depending on the product.",
-      "column": "2"
-    },
-    {
-      "question": "Can we access it from mobile devices?",
-      "answer": "Yes, all AgotaSoft products work in a mobile-friendly browser experience; ERP and CRM also offer dedicated mobile apps.",
-      "column": "2"
+      "answer": "You can reach us at info@agotasoft.com and by phone; the founders answer your questions. We do not commit to a specific response time.",
+      "column": "2",
+      "title": "How does support work?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Contact",
       "hero_title": "Get in Touch With Us",
-      "hero_subtitle": "Contact us for detailed information about AgotaSoft software solutions, to request a demo, or to discuss your projects.",
-      "form_title": "Demo Request Form",
-      "form_intro": "Fill out the form below to request a free demo or schedule a call with our expert team.",
-      "quick_title": "Quick Contact Options",
-      "quick_subtitle": "Choose the contact method that suits you best",
+      "hero_subtitle": "Write to us about our products, early access or a project.",
+      "form_title": "Contact form",
+      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here.",
+      "quick_title": "Other ways",
+      "quick_subtitle": "If you would rather reach us directly than use the form.",
       "chat_title": "Live Support",
       "chat_text": "Get instant help via online chat",
       "chat_button": "Start Chat",
@@ -923,7 +953,7 @@
       "hero_subtitle": "Manage inventory, finance, production planning, procurement and HR with one integrated system. Increase efficiency, cut costs and accelerate growth.",
       "cta_primary": "Request a Demo",
       "cta_secondary": "See Features",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP Modules & Features",
       "modules_subtitle": "A comprehensive ERP solution covering every process in your business",
       "modules": [
@@ -1015,7 +1045,7 @@
       ],
       "showcase_title": "Benefits You'll Gain With the ERP System",
       "showcase_text": "Optimize every process in your business and get ahead of the competition with AgotaSoft ERP.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "Start Setting Up Your ERP System Today",
       "cta_text": "Discover the power of AgotaSoft ERP with a 30-day free trial. Setup and training support included.",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Our Team",
-      "hero_title": "The Team Behind Our Success",
-      "hero_subtitle": "Our expert team leads businesses through digital transformation.",
+      "hero_title": "The team building AgotaSoft",
+      "hero_subtitle": "We are a small team of two co-founders. We design, build and support our products ourselves.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Case Studies",
-      "hero_title": "Our Case Studies and Completed Projects",
+      "hero_title": "Projects we built for our clients",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "These are custom software projects, not AgotaSoft ERP installations.",
+      "more_label": "View project"
     },
     "blog": {
       "title": "Blog",
@@ -2093,6 +2125,1568 @@
       "cta_secondary_link_url": "https://qrmenu.agotasoft.com/",
       "slug": "adisyon-qr",
       "id": "adisyon-qr"
+    },
+    "home_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 March 2027",
+        "title": "The ERP that never writes a line without your approval.",
+        "subtitle": "In AgotaSoft ERP, agents prepare the bank, e-document, collections and month-end work. You approve, and you see the effect on the ledger before anything is posted.",
+        "cta_primary": "Contact us for early access",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "See the agents",
+        "cta_secondary_url": "#ajanlar",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP overview screen: cash, receivables, payables and pending work",
+        "caption": "Design preview · sample data",
+        "queue": {
+          "title": "Approval queue",
+          "count": "3 proposals",
+          "approve": "Approve",
+          "items": [
+            {
+              "agent": "Bank",
+              "text": "14 receipts matched to 14 invoices"
+            },
+            {
+              "agent": "e-Doc",
+              "text": "Kuzey Ambalaj · purchase invoice entry"
+            },
+            {
+              "agent": "Collections",
+              "text": "2nd reminder to Deniz Yapı"
+            }
+          ]
+        },
+        "ledger": {
+          "title": "Ledger effect",
+          "subtitle": "Proposed entry · posted once approved",
+          "account": "Account",
+          "debit": "Debit",
+          "credit": "Credit",
+          "lines": [
+            {
+              "code": "153.01",
+              "name": "Merchandise",
+              "debit": "72,000.00",
+              "credit": ""
+            },
+            {
+              "code": "191.01",
+              "name": "Deductible VAT",
+              "debit": "14,400.00",
+              "credit": ""
+            },
+            {
+              "code": "320",
+              "name": "Suppliers · Kuzey Ambalaj",
+              "debit": "",
+              "credit": "86,400.00"
+            }
+          ],
+          "total": "Entry balanced"
+        },
+        "ask": {
+          "title": "Ask",
+          "question": "Who paid latest this month?",
+          "answer": "Deniz Yapı: 23 days late on average, open balance ₺48,200. Source: account statement, 1–30 Nov."
+        }
+      },
+      "how": {
+        "eyebrow": "How it works",
+        "title": "Move faster without giving up control",
+        "steps": [
+          {
+            "title": "The agent prepares",
+            "text": "When a bank transaction, an incoming invoice or a due date arrives, the right agent takes the job and drafts a proposal."
+          },
+          {
+            "title": "You approve",
+            "text": "The proposal lands in the approval queue with its reasoning. Edit, approve or reject it."
+          },
+          {
+            "title": "The effect is visible",
+            "text": "You see the ledger effect before posting. Every approval is logged and can be undone with a reversing entry."
+          }
+        ]
+      },
+      "agents": {
+        "eyebrow": "Agents",
+        "title": "The four repetitive jobs in accounting and finance",
+        "subtitle": "Each agent owns one job: it gathers the data, drafts the proposal and writes down why. The decision stays with you.",
+        "badge": "In development",
+        "trigger_label": "Runs when",
+        "prepares_label": "Prepares",
+        "approval_label": "Approval",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agent",
+            "text": "Matches bank transactions to invoices and accounts.",
+            "trigger": "A bank statement is imported",
+            "prepares": "Match proposals, fee and commission entry drafts",
+            "approval": "Saved once you approve; rule-based matches come as a batch"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Incoming e-document agent",
+            "text": "Reads incoming e-invoices and receipts and drafts the entry.",
+            "trigger": "An e-invoice, e-archive invoice or receipt arrives",
+            "prepares": "Journal proposal with account codes, stock item match, duplicate warning",
+            "approval": "You review the entry and click \"Approve and post\""
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Close and advisor agent",
+            "text": "Gets month-end ready for your accountant.",
+            "trigger": "The period end approaches or the accountant leaves a note",
+            "prepares": "Close checklist, VAT offset preview, missing document list",
+            "approval": "Only an authorised person closes the period"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Collections agent",
+            "text": "Reminds customers of due receivables and tracks payment promises.",
+            "trigger": "A due date arrives or a customer replies",
+            "prepares": "Stepped reminder message, payment promise record, visit task for the sales rep",
+            "approval": "Every message goes out with your approval"
+          }
+        ],
+        "next": {
+          "badge": "Next wave",
+          "title": "Conditional order agent",
+          "text": "Drafts a purchase order when stock falls below the threshold and your price condition is met."
+        },
+        "principle_title": "Principle",
+        "principle": "Agents never write to the ledger without approval. Every proposal comes with its reason and its effect on the ledger. Every action is logged with who approved it, and can be undone with a reversing entry."
+      },
+      "tour": {
+        "eyebrow": "Product tour",
+        "title": "Screens from the V1 design",
+        "subtitle": "Keyboard-first at the desk, phone-first in the field. These images come from the V1 design and use sample data.",
+        "caption": "Design preview · sample data",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Inbox",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Inbox screen: proposed journal entry and its reasoning for an incoming e-invoice",
+            "text": "The proposed entry for an incoming document, its reasoning and similar past entries on one screen."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank screen: transactions and match proposals",
+            "text": "Transactions on the left, match proposals on the right. Rule-based matches come as a batch."
+          },
+          {
+            "key": "sor",
+            "label": "Ask",
+            "image": "/images/ai/sor.png",
+            "alt": "Ask screen: a natural-language question and a table answer",
+            "text": "Ask your data a question in plain language; the answer shows where the numbers come from."
+          },
+          {
+            "key": "aysonu",
+            "label": "Month-end",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Month-end close screen: checklist and statuses",
+            "text": "The close checklist shows what is done and what is still waiting."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobile approvals",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Approval queue on a phone",
+            "text": "Owners approve from their phone; every card shows its effect on the ledger.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modules",
+        "title": "A solid core today, modular growth tomorrow",
+        "subtitle": "Our side products are not separate programs but licensed modules of the same ERP. One dataset, one set of permissions, the same agent infrastructure.",
+        "core_title": "ERP core",
+        "core_badge": "In V1",
+        "core": [
+          "Sales invoices and keyboard-first invoicing",
+          "Accounts, collections and payments",
+          "Products, stock, warehouses and counts",
+          "Purchase invoices and goods receipt",
+          "Bank and cash matching",
+          "Journal, trial balance and VAT offset",
+          "Reports and Ask",
+          "Accountant export",
+          "Barcode field screens"
+        ],
+        "roadmap_badge": "Roadmap",
+        "groups": [
+          {
+            "name": "Sales and field",
+            "items": [
+              {
+                "name": "Field sales",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Quotes",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Orders",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Dealer portal",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Stock and logistics",
+            "items": [
+              {
+                "name": "Warehouse",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Dispatch",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StockSync",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Procurement",
+            "items": [
+              {
+                "name": "Purchasing",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Demand",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Suppliers",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Costing",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Collections",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Cheques and notes",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Production",
+            "items": [
+              {
+                "name": "Production",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Workshop",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Accountant and approvals",
+            "items": [
+              {
+                "name": "Accountant",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Approvals",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Payroll",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Roadmap modules are in development and have no dates yet. Priority follows what pilot businesses need."
+      },
+      "trust": {
+        "cards": [
+          {
+            "eyebrow": "For accountants",
+            "title": "Your client's month, ready for you",
+            "text": "Close checklist, pre-checks and export. Accountant notes show up on the client's screen.",
+            "link_label": "Accountant page",
+            "link": "/musavir"
+          },
+          {
+            "eyebrow": "Security and privacy",
+            "title": "What we do, and what we have not done yet",
+            "text": "Approval principle, audit log, role permissions and data isolation between companies.",
+            "link_label": "Security page",
+            "link": "/guvenlik"
+          }
+        ]
+      },
+      "ready": {
+        "eyebrow": "Available today",
+        "title": "Our live products",
+        "subtitle": "While the ERP pilot runs, you can start using these products right away.",
+        "beta": "Beta",
+        "items": [
+          {
+            "name": "AgotaSoft Pre-Accounting",
+            "tagline": "Invoices, accounts and barcode sales",
+            "href": "/pre-accounting"
+          },
+          {
+            "name": "Kârlılık.NET",
+            "tagline": "Real net profit for marketplace sellers",
+            "href": "/karlilik"
+          },
+          {
+            "name": "QR Menu",
+            "tagline": "Table ordering and bills",
+            "href": "/adisyon-qr"
+          },
+          {
+            "name": "Cepte Ne Var",
+            "tagline": "Spending and budget coach on WhatsApp",
+            "href": "https://ceptenevar.com",
+            "external": true
+          },
+          {
+            "name": "Görevim Ne",
+            "tagline": "Task management from your messaging app",
+            "href": "https://gorevimne.com",
+            "external": true,
+            "beta": true
+          }
+        ]
+      },
+      "cta": {
+        "title": "Become one of the pilot businesses.",
+        "text": "We are taking V1 live together with a small number of businesses. No payment is taken; fill in the form and we will call you.",
+        "button": "Contact us",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "erp_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 March 2027",
+        "title": "AI-native ERP: agents prepare, you approve.",
+        "subtitle": "Sales, stock, purchasing, bank and accounting in one system. Agents prepare the repetitive work; nothing is written to the ledger without your approval.",
+        "cta_primary": "Contact us for early access",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "V1 scope",
+        "cta_secondary_url": "#kapsam",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP overview screen",
+        "caption": "Design preview · sample data"
+      },
+      "scope": {
+        "eyebrow": "V1 scope",
+        "title": "What is in V1",
+        "subtitle": "V1 is the core that goes live with pilot businesses in March 2027. Screen design and server-side development are under way for every item below.",
+        "items": [
+          {
+            "icon": "fas fa-file-invoice",
+            "title": "Sales and invoicing",
+            "text": "Keyboard-first invoicing, sales returns, e-invoice status."
+          },
+          {
+            "icon": "fas fa-address-book",
+            "title": "Accounts and collections",
+            "text": "Account cards, statements, ageing, collections and payments."
+          },
+          {
+            "icon": "fas fa-boxes-stacked",
+            "title": "Stock and warehouse",
+            "text": "Products, variants, transfers, counts, goods receipt and dispatch."
+          },
+          {
+            "icon": "fas fa-cart-shopping",
+            "title": "Purchasing",
+            "text": "Purchase invoices, late invoices posted to the right period."
+          },
+          {
+            "icon": "fas fa-building-columns",
+            "title": "Bank and cash",
+            "text": "Statement import, matching rules, fee entries."
+          },
+          {
+            "icon": "fas fa-book",
+            "title": "Accounting",
+            "text": "Journal, trial balance, VAT offset entry, period lock."
+          },
+          {
+            "icon": "fas fa-chart-simple",
+            "title": "Reports and Ask",
+            "text": "Ready-made reports and plain-language questions on your data."
+          },
+          {
+            "icon": "fas fa-mobile-screen",
+            "title": "Field screens",
+            "text": "Barcode goods receipt, dispatch and counts on a phone."
+          }
+        ],
+        "edoc_note": "e-Invoice: in V1, documents are uploaded to the GİB portal manually and tracked in the ERP as \"uploaded to portal\". Integrator connection comes in a later release."
+      },
+      "agents": {
+        "eyebrow": "Agents",
+        "title": "The four repetitive jobs in accounting and finance",
+        "subtitle": "Each agent owns one job: it gathers the data, drafts the proposal and writes down why. The decision stays with you.",
+        "badge": "In development",
+        "trigger_label": "Runs when",
+        "prepares_label": "Prepares",
+        "approval_label": "Approval",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agent",
+            "text": "Matches bank transactions to invoices and accounts.",
+            "trigger": "A bank statement is imported",
+            "prepares": "Match proposals, fee and commission entry drafts",
+            "approval": "Saved once you approve; rule-based matches come as a batch"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Incoming e-document agent",
+            "text": "Reads incoming e-invoices and receipts and drafts the entry.",
+            "trigger": "An e-invoice, e-archive invoice or receipt arrives",
+            "prepares": "Journal proposal with account codes, stock item match, duplicate warning",
+            "approval": "You review the entry and click \"Approve and post\""
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Close and advisor agent",
+            "text": "Gets month-end ready for your accountant.",
+            "trigger": "The period end approaches or the accountant leaves a note",
+            "prepares": "Close checklist, VAT offset preview, missing document list",
+            "approval": "Only an authorised person closes the period"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Collections agent",
+            "text": "Reminds customers of due receivables and tracks payment promises.",
+            "trigger": "A due date arrives or a customer replies",
+            "prepares": "Stepped reminder message, payment promise record, visit task for the sales rep",
+            "approval": "Every message goes out with your approval"
+          }
+        ],
+        "next": {
+          "badge": "Next wave",
+          "title": "Conditional order agent",
+          "text": "Drafts a purchase order when stock falls below the threshold and your price condition is met."
+        },
+        "principle_title": "Principle",
+        "principle": "Agents never write to the ledger without approval. Every proposal comes with its reason and its effect on the ledger. Every action is logged with who approved it, and can be undone with a reversing entry."
+      },
+      "tour": {
+        "eyebrow": "Product tour",
+        "title": "Screens from the V1 design",
+        "subtitle": "Keyboard-first at the desk, phone-first in the field. These images come from the V1 design and use sample data.",
+        "caption": "Design preview · sample data",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Inbox",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Inbox screen: proposed journal entry and its reasoning for an incoming e-invoice",
+            "text": "The proposed entry for an incoming document, its reasoning and similar past entries on one screen."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank screen: transactions and match proposals",
+            "text": "Transactions on the left, match proposals on the right. Rule-based matches come as a batch."
+          },
+          {
+            "key": "sor",
+            "label": "Ask",
+            "image": "/images/ai/sor.png",
+            "alt": "Ask screen: a natural-language question and a table answer",
+            "text": "Ask your data a question in plain language; the answer shows where the numbers come from."
+          },
+          {
+            "key": "aysonu",
+            "label": "Month-end",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Month-end close screen: checklist and statuses",
+            "text": "The close checklist shows what is done and what is still waiting."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobile approvals",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Approval queue on a phone",
+            "text": "Owners approve from their phone; every card shows its effect on the ledger.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modules",
+        "title": "A solid core today, modular growth tomorrow",
+        "subtitle": "Our side products are not separate programs but licensed modules of the same ERP. One dataset, one set of permissions, the same agent infrastructure.",
+        "core_title": "ERP core",
+        "core_badge": "In V1",
+        "core": [
+          "Sales invoices and keyboard-first invoicing",
+          "Accounts, collections and payments",
+          "Products, stock, warehouses and counts",
+          "Purchase invoices and goods receipt",
+          "Bank and cash matching",
+          "Journal, trial balance and VAT offset",
+          "Reports and Ask",
+          "Accountant export",
+          "Barcode field screens"
+        ],
+        "roadmap_badge": "Roadmap",
+        "groups": [
+          {
+            "name": "Sales and field",
+            "items": [
+              {
+                "name": "Field sales",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Quotes",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Orders",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Dealer portal",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Stock and logistics",
+            "items": [
+              {
+                "name": "Warehouse",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Dispatch",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StockSync",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Procurement",
+            "items": [
+              {
+                "name": "Purchasing",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Demand",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Suppliers",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Costing",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Collections",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Cheques and notes",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Production",
+            "items": [
+              {
+                "name": "Production",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Workshop",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Accountant and approvals",
+            "items": [
+              {
+                "name": "Accountant",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Approvals",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Payroll",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Roadmap modules are in development and have no dates yet. Priority follows what pilot businesses need."
+      },
+      "roadmap": {
+        "eyebrow": "Roadmap",
+        "title": "Where we are",
+        "steps": [
+          {
+            "when": "Today",
+            "title": "Core and screens",
+            "text": "Server side and V1 screens are in development; the agent infrastructure is designed."
+          },
+          {
+            "when": "Pilot",
+            "title": "Pilot businesses",
+            "text": "Trial with real data together with a small number of businesses."
+          },
+          {
+            "when": "March 2027",
+            "title": "V1",
+            "text": "Go-live with the core ERP and the first wave of agents."
+          },
+          {
+            "when": "Later",
+            "title": "Modules",
+            "text": "Field sales, Warehouse, Dispatch, Purchasing and more, in the order pilots need them."
+          }
+        ]
+      },
+      "faq_title": "Frequently asked",
+      "faq": [
+        {
+          "q": "Can I use the ERP today?",
+          "a": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. Contact us for early access."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Pricing will be announced after the pilot. We are not taking payments right now."
+        },
+        {
+          "q": "Will the AI post entries for me?",
+          "a": "No. Agents prepare proposals; writing to the ledger always needs approval from an authorised person."
+        },
+        {
+          "q": "Where is my data and who sees it?",
+          "a": "Each company's data is kept apart from the others and access is limited by role permissions. Details are on the Security page."
+        },
+        {
+          "q": "Can I move from my current software?",
+          "a": "Moving opening balances and open items is among the V1 goals. Tell us which software you use in the form."
+        }
+      ],
+      "cta": {
+        "title": "Become one of the pilot businesses.",
+        "text": "We are taking V1 live together with a small number of businesses. No payment is taken; fill in the form and we will call you.",
+        "button": "Contact us",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "musavir": {
+      "title": "AgotaSoft ERP for accountants",
+      "hero": {
+        "badge": "Pilot · V1 March 2027",
+        "title": "Your client's month, ready for you.",
+        "subtitle": "The close agent lists the month-end work, pre-checks show errors before the period closes, and missing documents are chased with the client. You leave a note; your client sees it on their own screen.",
+        "cta_primary": "Join the accountant pilot",
+        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "image": "/images/ai/musavir.png",
+        "image_alt": "Accountant screen: client period status, pre-checks and notes",
+        "caption": "Design preview · sample data"
+      },
+      "features_eyebrow": "What is included",
+      "features_title": "Organise month-end as a whole, not piece by piece.",
+      "features": [
+        {
+          "icon": "fas fa-list-check",
+          "title": "Close checklist",
+          "text": "Reconciliation, bank matching, FX revaluation and VAT check status on one list.",
+          "status": "In V1"
+        },
+        {
+          "icon": "fas fa-magnifying-glass",
+          "title": "Pre-checks",
+          "text": "Entries without an account, missing attachments and unbalanced entries are listed before the period closes.",
+          "status": "In V1"
+        },
+        {
+          "icon": "fas fa-comment-dots",
+          "title": "Accountant notes",
+          "text": "Leave a note on an entry or a period; your client sees and answers it.",
+          "status": "In V1"
+        },
+        {
+          "icon": "fas fa-file-export",
+          "title": "Export",
+          "text": "The journal is exported as a file in a generic format; no file is produced for an unbalanced entry.",
+          "status": "In V1"
+        },
+        {
+          "icon": "fas fa-paper-plane",
+          "title": "Missing document reminders",
+          "text": "The close agent lists missing documents and sends reminders to the client with your approval.",
+          "status": "In development"
+        },
+        {
+          "icon": "fas fa-right-left",
+          "title": "Luca, Logo, Mikro formats",
+          "text": "Direct export to your target software. We are waiting for real import samples.",
+          "status": "Coming soon"
+        },
+        {
+          "icon": "fas fa-table-cells",
+          "title": "Multi-client board",
+          "text": "Period status, pre-check errors and open notes for all your clients on one screen.",
+          "status": "Roadmap"
+        },
+        {
+          "icon": "fas fa-lock",
+          "title": "Filing lock",
+          "text": "A period the accountant has locked cannot be reopened without their approval and a reason.",
+          "status": "Roadmap"
+        }
+      ],
+      "access": {
+        "title": "Who can see accountant data",
+        "text": "Pre-check results and accountant notes are visible only to the owner, admin, accountant and advisor roles. They are hidden from sales and purchasing users."
+      },
+      "sample": {
+        "title": "Help us with a sample file",
+        "text": "A real file you import into Luca, Logo or Mikro lets us build the export format correctly. A sample without personal data is enough.",
+        "button": "Contact us",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      },
+      "cta": {
+        "title": "Join the accountant pilot.",
+        "text": "Try V1 with one of your clients. No payment is taken.",
+        "button": "Contact us",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      }
+    },
+    "guvenlik": {
+      "title": "Security and privacy",
+      "hero": {
+        "badge": "Security",
+        "title": "Trust by design, not by claim.",
+        "subtitle": "We state plainly how AgotaSoft ERP protects your data, and what we have not done yet."
+      },
+      "principles_title": "How it is designed",
+      "principles": [
+        {
+          "icon": "fas fa-user-check",
+          "title": "No posting without approval",
+          "text": "AI proposals are never written to the ledger without approval from an authorised person. Automatic actions are off by default."
+        },
+        {
+          "icon": "fas fa-link",
+          "title": "Tamper-evident audit log",
+          "text": "Every action is recorded with who did it and when. Records are protected by a hash chain, so later changes are detectable."
+        },
+        {
+          "icon": "fas fa-book",
+          "title": "Posted entries do not change",
+          "text": "Posted journal entries are not edited or deleted; corrections are made with a reversing entry. A closed period is not reopened without a reason."
+        },
+        {
+          "icon": "fas fa-user-shield",
+          "title": "Role permissions",
+          "text": "Each user sees only the screens and actions their role allows. Sensitive permissions are never granted implicitly."
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "title": "Isolation between companies",
+          "text": "Each organisation's data lives in its own schema with row-level security. Isolation tests run automatically on every change."
+        },
+        {
+          "icon": "fas fa-eye-slash",
+          "title": "Data sent to AI",
+          "text": "Personal data is masked before it is sent to a model. AI features stay off until the legal review of the model provider and cross-border transfer is complete."
+        }
+      ],
+      "kvkk": {
+        "title": "KVKK (Turkish data protection law)",
+        "text": "The data controller, purposes of processing and your rights are set out in the Privacy Policy. An ERP-specific notice will be published before the pilot starts.",
+        "link_label": "Privacy Policy",
+        "link": "/privacy-policy"
+      },
+      "todo": {
+        "title": "What we have not done yet",
+        "items": [
+          "An independent penetration test will be done before V1.",
+          "A backup and restore drill will be completed before go-live.",
+          "We hold no security certification, and we do not claim one."
+        ]
+      },
+      "cta": {
+        "title": "Have a question?",
+        "text": "Send us your security and data processing questions and we will answer.",
+        "button": "Contact us",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "about_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Istanbul · two founders",
+          "title": "We are building an ERP that leaves repetitive work to agents and decisions to people",
+          "subtitle": "AgotaSoft is a two-person team building an AI-native ERP for Turkish SMEs. We design our side products as modules of the same ERP; some are live today.",
+          "cta_primary": "Contact us",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Meet the team",
+          "cta_secondary_url": "/team"
+        },
+        {
+          "type": "facts",
+          "eyebrow": "In short",
+          "title": "What to know about AgotaSoft",
+          "rows": [
+            {
+              "label": "Location",
+              "value": "Üsküdar, Istanbul"
+            },
+            {
+              "label": "Team",
+              "value": "Two people: founder and co-founder"
+            },
+            {
+              "label": "Main product",
+              "value": "AgotaSoft ERP · in pilot, V1 March 2027"
+            },
+            {
+              "label": "Live products",
+              "value": "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta), Planlayalim"
+            },
+            {
+              "label": "Coming soon",
+              "value": "CRM, LMS, Mobile Barcode and ERP modules"
+            },
+            {
+              "label": "References",
+              "value": "Three custom software projects (not AgotaSoft ERP)"
+            },
+            {
+              "label": "Payment",
+              "value": "We are not taking payments right now"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "eyebrow": "How we work",
+          "title": "Four rules",
+          "soft": true,
+          "items": [
+            {
+              "icon": "fas fa-user-check",
+              "title": "Approval first",
+              "text": "Agents prepare, an authorised person approves. Not a single line is posted without approval."
+            },
+            {
+              "icon": "fas fa-scale-balanced",
+              "title": "We describe what exists",
+              "text": "On this site we only describe what works. Anything in development is labelled pilot, coming soon or roadmap."
+            },
+            {
+              "icon": "fas fa-comments",
+              "title": "Direct contact",
+              "text": "There is no sales team in between; the founders answer your questions."
+            },
+            {
+              "icon": "fas fa-cubes",
+              "title": "One core",
+              "text": "One ERP and its modules instead of scattered apps: shared data, shared permissions, one login."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Startup programmes we are part of",
+          "text": "Taking part in these programmes does not mean our products are endorsed or that a partnership exists.",
+          "items": [
+            "Claude for Startups (Anthropic)",
+            "ElevenLabs",
+            "Cloudflare for Startups",
+            "AWS (coming soon)"
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "More",
+          "title": "Take a closer look",
+          "items": [
+            {
+              "eyebrow": "Product",
+              "title": "AgotaSoft ERP",
+              "text": "V1 scope, agents, screens and roadmap.",
+              "url": "/erp",
+              "link_label": "ERP page"
+            },
+            {
+              "eyebrow": "Trust",
+              "title": "Security and KVKK",
+              "text": "How data is protected, and what we have not done yet.",
+              "url": "/guvenlik",
+              "link_label": "Security page"
+            },
+            {
+              "eyebrow": "Work",
+              "title": "References",
+              "text": "Custom software projects we have built.",
+              "url": "/portfolio",
+              "link_label": "References"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Have a question?",
+          "text": "Write to us about a product, early access or a custom project; the founders will reply.",
+          "button": "Contact us",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "service_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Core ERP + modules + ready products",
+          "title": "One core, products that grow with your needs",
+          "subtitle": "AgotaSoft ERP is the core; modules are built on top of it. We also have ready products you can use today and a custom software service.",
+          "cta_primary": "Tell us what you need",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Full catalogue",
+          "cta_secondary_url": "/solutions"
+        },
+        {
+          "type": "links",
+          "eyebrow": "Four areas",
+          "title": "What we offer",
+          "items": [
+            {
+              "eyebrow": "Core",
+              "tag": "Pilot",
+              "title": "AgotaSoft ERP",
+              "text": "Sales, stock, purchasing, bank and accounting in one system; agents prepare the repetitive work.",
+              "url": "/erp",
+              "link_label": "Explore the ERP"
+            },
+            {
+              "eyebrow": "Modules",
+              "tag": "Coming soon",
+              "title": "ERP modules",
+              "text": "Bank, collections, quotes, warehouse, payroll and more: add-on modules that work on the same data.",
+              "url": "/solutions",
+              "link_label": "See the catalogue"
+            },
+            {
+              "eyebrow": "Ready products",
+              "tag": "Live",
+              "done": true,
+              "title": "Available today",
+              "text": "Pre-Accounting, Kârlılık.NET, QR Menu and more; public prices, with a demo or trial.",
+              "url": "/pricing",
+              "link_label": "See pricing"
+            },
+            {
+              "eyebrow": "Service",
+              "tag": "Live",
+              "done": true,
+              "title": "Custom software and corporate websites",
+              "text": "An app built for your company, or a corporate site with an admin panel.",
+              "url": "/kurumsal-website",
+              "link_label": "Corporate websites"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Live",
+          "title": "Products you can use today",
+          "soft": true,
+          "items": [
+            {
+              "tag": "Live",
+              "done": true,
+              "title": "AgotaSoft Pre-Accounting",
+              "text": "Multi-currency, barcode sales; iOS app and web panel.",
+              "url": "/pre-accounting",
+              "link_label": "View the product"
+            },
+            {
+              "tag": "Live",
+              "done": true,
+              "title": "Kârlılık.NET",
+              "text": "Net profit for marketplace sellers, after commission, shipping and ads.",
+              "url": "/karlilik",
+              "link_label": "View the product"
+            },
+            {
+              "tag": "Live",
+              "done": true,
+              "title": "AgotaSoft QR Menu",
+              "text": "QR menu, table ordering, kitchen display and bills.",
+              "url": "/adisyon-qr",
+              "link_label": "View the product"
+            },
+            {
+              "tag": "Live",
+              "done": true,
+              "title": "Cepte Ne Var",
+              "text": "Spending and budget coach on WhatsApp.",
+              "url": "https://ceptenevar.com",
+              "link_label": "ceptenevar.com"
+            },
+            {
+              "tag": "Beta",
+              "title": "Görevim Ne",
+              "text": "Task management from your messaging app.",
+              "url": "https://gorevimne.com",
+              "link_label": "gorevimne.com"
+            },
+            {
+              "tag": "Live",
+              "done": true,
+              "title": "Planlayalim",
+              "text": "Calendar, online booking and client book in one app.",
+              "url": "https://planlayalim.com",
+              "link_label": "planlayalim.com"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Coming soon",
+          "title": "In preparation",
+          "items": [
+            {
+              "tag": "Coming soon",
+              "title": "AgotaSoft CRM",
+              "text": "Customers, opportunities and sales pipeline, on the same data as the ERP customer account.",
+              "url": "/crm",
+              "link_label": "See the plan"
+            },
+            {
+              "tag": "Coming soon",
+              "title": "AgotaSoft LMS",
+              "text": "Corporate training, exams and progress tracking.",
+              "url": "/lms",
+              "link_label": "See the plan"
+            },
+            {
+              "tag": "Coming soon",
+              "title": "Mobile Barcode",
+              "text": "Stock counts by phone; differences go to the ERP for approval.",
+              "url": "/mobil-barkod",
+              "link_label": "See the plan"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Getting started",
+          "title": "How we start",
+          "items": [
+            {
+              "title": "Write to us",
+              "text": "Tell us what you need and which software you use through the contact form."
+            },
+            {
+              "title": "Let's talk",
+              "text": "In a short call with the founders, we work out which product fits."
+            },
+            {
+              "title": "Let's begin",
+              "text": "Most live products have a demo or trial; for the ERP, we add you to the pilot queue."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Not sure which one fits?",
+          "text": "Tell us briefly and we will choose the right product together. We are not taking payments right now.",
+          "button": "Contact us",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "crm_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Coming soon · date not set yet",
+          "title": "Everything about a customer, next to their ERP account",
+          "subtitle": "AgotaSoft CRM is being designed to keep customers, opportunities and the sales pipeline on the same data as the ERP. It is not live yet; the waiting list for early users is open.",
+          "cta_primary": "Join the waiting list",
+          "cta_primary_url": "/contact-us?urun=crm#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planned scope",
+          "title": "What we have in mind for the first version",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planned",
+              "title": "Customer and contact cards",
+              "text": "One shared record with the ERP customer account; the same customer is never created twice."
+            },
+            {
+              "status": "Planned",
+              "title": "Opportunities and sales pipeline",
+              "text": "Track quotes by stage, with expected amount and date."
+            },
+            {
+              "status": "Planned",
+              "title": "From quote to order",
+              "text": "An approved quote becomes an order in the ERP; no duplicate data."
+            },
+            {
+              "status": "Planned",
+              "title": "Activities and tasks",
+              "text": "Calls, meetings and reminders on the customer card."
+            },
+            {
+              "status": "Planned",
+              "title": "Balance visibility",
+              "text": "Sales reps see the customer's open balance and due dates."
+            },
+            {
+              "status": "Planned",
+              "title": "Sales reports",
+              "text": "Pipeline value, win rate and a summary per sales rep."
+            }
+          ],
+          "note": "The scope will be settled together with pilot users. What is written here is a plan, not a promise."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Why together with the ERP",
+          "title": "Three things lost in a separate CRM",
+          "text": "In a separate CRM, customers get created twice, balances are not visible, and data is copied when a quote becomes an order. AgotaSoft CRM is being designed to use the customer account, quote and collections data in the ERP directly.",
+          "bullets": [
+            "One customer record",
+            "Sales reps see the open balance",
+            "An approved quote becomes an order in the ERP"
+          ],
+          "aside_title": "Status",
+          "aside": [
+            {
+              "label": "Status",
+              "value": "Coming soon"
+            },
+            {
+              "label": "Date",
+              "value": "Not set yet"
+            },
+            {
+              "label": "Linked product",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Price",
+              "value": "Not announced; we are not taking payments right now"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "q": "When will it go live?",
+              "a": "We are not giving a date. AgotaSoft ERP V1 (March 2027) comes first. People on the waiting list will hear from us first."
+            },
+            {
+              "q": "Will I be able to use the CRM without the ERP?",
+              "a": "We have not decided yet. The design is built on shared data with the ERP; we will consider standalone use based on pilot feedback."
+            },
+            {
+              "q": "Will I be able to bring over my current customer list?",
+              "a": "Importing customers and contacts from Excel or CSV is planned. Details will be settled closer to launch."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Be one of the first users",
+          "text": "Join the waiting list; we will let you know as the plan takes shape.",
+          "button": "Join the waiting list",
+          "url": "/contact-us?urun=crm#demo"
+        }
+      ]
+    },
+    "lms_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Coming soon · date not set yet",
+          "title": "Plan and measure corporate training in one place",
+          "subtitle": "AgotaSoft LMS is being designed to bring courses, exams and progress tracking together. It is not live yet; the waiting list is open.",
+          "cta_primary": "Join the waiting list",
+          "cta_primary_url": "/contact-us?urun=lms#demo",
+          "cta_secondary": "Other products",
+          "cta_secondary_url": "/service"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planned scope",
+          "title": "What we have in mind for the first version",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planned",
+              "title": "Courses and content",
+              "text": "Videos, documents and course flow; you set the order of the content."
+            },
+            {
+              "status": "Planned",
+              "title": "Online exams",
+              "text": "Question bank, time limits and automatic scoring."
+            },
+            {
+              "status": "Planned",
+              "title": "Training plan",
+              "text": "Assign required training by role or department."
+            },
+            {
+              "status": "Planned",
+              "title": "Progress reports",
+              "text": "Who has completed which training, and who still has gaps."
+            },
+            {
+              "status": "Planned",
+              "title": "Certificates",
+              "text": "An automatic certificate for those who complete a course."
+            },
+            {
+              "status": "Planned",
+              "title": "Phone access",
+              "text": "Works in the phone's browser, with no separate app needed."
+            }
+          ],
+          "note": "The scope will be settled together with pilot users. What is written here is a plan, not a promise."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Who it is for",
+          "title": "For teams that track training in Excel and email",
+          "text": "We are building one place for businesses that run required training, onboarding and internal exams with scattered files.",
+          "bullets": [
+            "HR and training managers",
+            "Branch and field teams",
+            "New employee onboarding"
+          ],
+          "aside_title": "Status",
+          "aside": [
+            {
+              "label": "Status",
+              "value": "Coming soon"
+            },
+            {
+              "label": "Date",
+              "value": "Not set yet"
+            },
+            {
+              "label": "Price",
+              "value": "Not announced; we are not taking payments right now"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "q": "When will it go live?",
+              "a": "We are not giving a date. People on the waiting list will hear from us first."
+            },
+            {
+              "q": "Will it connect to AgotaSoft ERP?",
+              "a": "We are considering pulling the staff list from the ERP; we also want the LMS to work on its own."
+            },
+            {
+              "q": "Will I be able to upload my existing training content?",
+              "a": "Video and document uploads are planned. SCORM support has not been decided yet."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Be one of the first users",
+          "text": "Join the waiting list; we will let you know as the plan takes shape.",
+          "button": "Join the waiting list",
+          "url": "/contact-us?urun=lms#demo"
+        }
+      ]
+    },
+    "barkod_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Coming soon · ERP module",
+          "title": "Stock counts by phone, on the same data as ERP stock",
+          "subtitle": "Mobile Barcode is being designed for counts, goods in and out, and transfers in the warehouse and store using the phone camera. It will work with AgotaSoft ERP stock data.",
+          "cta_primary": "Join the waiting list",
+          "cta_primary_url": "/contact-us?urun=mobil-barkod#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Planned scope",
+          "title": "What we have in mind for the first version",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Planned",
+              "title": "Camera scanning",
+              "text": "Scan barcodes and QR codes with the phone camera, with no separate scanner."
+            },
+            {
+              "status": "Planned",
+              "title": "Stock counts",
+              "text": "Count sheets, counts by shelf and a list of differences."
+            },
+            {
+              "status": "Planned",
+              "title": "Goods in, goods out, transfers",
+              "text": "Goods receipt, dispatch and transfers between warehouses."
+            },
+            {
+              "status": "Planned",
+              "title": "Product lookup",
+              "text": "Stock, price and shelf location of the scanned product."
+            }
+          ],
+          "note": "The scope will be settled together with pilot users. What is written here is a plan, not a promise."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Approval principle",
+          "title": "A count difference does not change stock on its own",
+          "text": "The count result goes to the ERP approval queue as a proposed adjustment. Once an authorised person reviews and approves the difference, the stock entry is created; every action is logged with who approved it.",
+          "bullets": [
+            "The difference list is reviewed first",
+            "Once approved, an adjustment slip is created",
+            "If needed, it is undone with a reversing entry"
+          ],
+          "aside_title": "Status",
+          "aside": [
+            {
+              "label": "Status",
+              "value": "Coming soon"
+            },
+            {
+              "label": "Date",
+              "value": "Not set yet"
+            },
+            {
+              "label": "Linked product",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Price",
+              "value": "Not announced; we are not taking payments right now"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "q": "Will I need a separate barcode scanner?",
+              "a": "The plan is to scan with the phone camera. We will consider Bluetooth scanner support later."
+            },
+            {
+              "q": "When will it go live?",
+              "a": "We are not giving a date; it will come after AgotaSoft ERP V1."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Still counting stock on paper?",
+          "text": "Join the waiting list; we will reach out for the first trials.",
+          "button": "Join the waiting list",
+          "url": "/contact-us?urun=mobil-barkod#demo"
+        }
+      ]
+    },
+    "web_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Live · service",
+          "title": "A fast, searchable corporate site with an admin panel",
+          "subtitle": "We build a website designed for your company, with content you can update yourself. This site runs on the same setup.",
+          "cta_primary": "Request a quote",
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
+          "cta_secondary": "Sample project",
+          "cta_secondary_url": "/portfolio/simad-brode"
+        },
+        {
+          "type": "features",
+          "eyebrow": "What is included",
+          "title": "What a corporate site should have",
+          "items": [
+            {
+              "icon": "fas fa-pen-ruler",
+              "title": "Custom design",
+              "text": "Not a ready-made theme; designed around your brand and content."
+            },
+            {
+              "icon": "fas fa-sliders",
+              "title": "Admin panel",
+              "text": "Update pages, products, team and FAQ content without writing code."
+            },
+            {
+              "icon": "fas fa-language",
+              "title": "Multilingual setup",
+              "text": "Each language at its own address; agotasoft.com is live in five languages."
+            },
+            {
+              "icon": "fas fa-magnifying-glass",
+              "title": "Search engine basics",
+              "text": "Sitemap, language tags, structured data and fast pages."
+            },
+            {
+              "icon": "fas fa-envelope-open-text",
+              "title": "Contact form",
+              "text": "With email notifications and abuse limits."
+            },
+            {
+              "icon": "fas fa-server",
+              "title": "Launch support",
+              "text": "Help with domain, hosting and Cloudflare settings."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Process",
+          "title": "Live in three steps",
+          "soft": true,
+          "items": [
+            {
+              "title": "Discovery",
+              "text": "Together we work out your goal, pages and content."
+            },
+            {
+              "title": "Design",
+              "text": "We present the home page and inner page designs for your approval."
+            },
+            {
+              "title": "Development and launch",
+              "text": "We build the site, add the content and put it live; we show you how to use the panel."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "Example",
+          "title": "How agotasoft.com is built",
+          "text": "Pages are generated in advance and published as static files; content comes from an admin panel running on PHP and MySQL.",
+          "bullets": [
+            "Static pages: load fast, small attack surface",
+            "Content from the panel, published in one click",
+            "Five languages, each at its own address"
+          ],
+          "link": "/portfolio/simad-brode",
+          "link_label": "See the Şimad Brode project"
+        },
+        {
+          "type": "faq",
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "q": "How much does it cost?",
+              "a": "It depends on the scope. Tell us what you need and we will prepare a quote. We are not taking online payments right now."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "It depends on the number of pages and whether the content is ready. We give a timeline with the quote."
+            },
+            {
+              "q": "Can I update the site myself later?",
+              "a": "Yes. You can change text, images, team, FAQ and other content from the admin panel."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Want to renew your site?",
+          "text": "Tell us about your current site and your goal, and we will prepare a quote.",
+          "button": "Request a quote",
+          "url": "/contact-us?urun=kurumsal-website#demo"
+        }
+      ]
     }
   },
   "seo": {
@@ -2475,8 +4069,8 @@
   "partners_heading": "Our Technology Partners & Sponsors",
   "testimonials_heading": "What Our Customers Say About AgotaSoft",
   "footer": {
-    "about": "The AI-native ERP platform that grows with your business. We support the digital transformation of manufacturing and trading companies.",
-    "about_alt": "AgotaSoft is the modern ERP platform that accelerates business growth. We unify your finance, inventory, and operations in a single system.",
+    "about": "AgotaSoft builds an AI-native ERP for Turkish SMEs. The ERP is in pilot; V1 ships in March 2027.",
+    "about_alt": "In AgotaSoft ERP, agents prepare and you approve. Our side products are modules of the same ERP.",
     "col1_title": "Company",
     "col1_links": [
       {

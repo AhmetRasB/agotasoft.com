@@ -1,26 +1,17 @@
 import Footer from "@/components/home/home-one/footer";
 import Header from "@/components/home/home-one/header/multi-page";
-
 import { buildAlternates } from "@/lib/i18n/config";
+
 export const metadata = {
-	title: "AgotaSoft ERP tizimi | AgotaSoft",
-	description: "Ombor, moliya, ishlab chiqarishni rejalashtirish, xarid va inson resurslari jarayonlarini yagona integratsiyalashgan tizim bilan boshqaring. Samaradorlikni oshiring, xarajatlarni kamaytiring va o'sishni tezlashtiring.",
+	title: "AgotaSoft ERP | AI-native ERP: agentlar tayyorlaydi, siz tasdiqlaysiz",
+	description: "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda; takrorlanadigan ishlarni agentlar tayyorlaydi. V1 qamrovi, ekranlar va yo'l xaritasi. Pilot · V1 2027-yil mart.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/erp", "uz"),
-	openGraph: {
-		title: "AgotaSoft ERP: ishlab chiqarishdan moliyagacha barcha jarayonlar bitta platformada",
-		description: "Ombor, moliya, ishlab chiqarishni rejalashtirish, xarid va inson resurslari jarayonlarini yagona integratsiyalashgan tizim bilan boshqaring. Samaradorlikni oshiring, xarajatlarni kamaytiring va o'sishni tezlashtiring.",
-		type: "website",
-		url: "https://agotasoft.com/uz/erp",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft ERP tizimi | AgotaSoft",
-		description: "Ombor, moliya, ishlab chiqarishni rejalashtirish, xarid va inson resurslari jarayonlarini yagona integratsiyalashgan tizim bilan boshqaring. Samaradorlikni oshiring, xarajatlarni kamaytiring va o'sishni tezlashtiring.",
-	},
+	openGraph: { title: "AgotaSoft ERP | AI-native ERP: agentlar tayyorlaydi, siz tasdiqlaysiz", description: "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda; takrorlanadigan ishlarni agentlar tayyorlaydi. V1 qamrovi, ekranlar va yo'l xaritasi. Pilot · V1 2027-yil mart.", type: "website", url: "https://agotasoft.com/uz/erp" },
+	twitter: { card: "summary_large_image", title: "AgotaSoft ERP | AI-native ERP: agentlar tayyorlaydi, siz tasdiqlaysiz", description: "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda; takrorlanadigan ishlarni agentlar tayyorlaydi. V1 qamrovi, ekranlar va yo'l xaritasi. Pilot · V1 2027-yil mart." },
 };
 
-function ERPLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function ERPLayout({ children }) {
 	);
 }
 
-export default ERPLayout;
+export default PageLayout;

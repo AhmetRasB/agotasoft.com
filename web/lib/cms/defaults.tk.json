@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. Ähli hukuklar goralan.",
-    "header_cta": "Demo sorap",
+    "header_cta": "Habarlaşmak",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Başla",
     "social_twitter": "",
@@ -664,31 +664,31 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Tekstil öndürişi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Ýörite programma taslamasy · Hasaplaşyk, ammar we ştrih-kod satuwy",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil öndüriş meýilnamalaşdyrmasyny, ammar dolandyryşyny we satyn alma proseslerini AgotaSoft ERP arkaly bir platformada dolandyrýar. Integrasiýa jari hasap yzarlamasyny we maliýe hasabatyny hem öz içine alar ýaly giňeldildi."
+      "overview": "Ronex Tekstil üçin hasaplaşyklary, ammary we ştrih-kod bilen satuwy dolandyrýan ýörite programma döretdik we goldaýarys. Bu AgotaSoft ERP däl."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Tekstil keşde önümçiligi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Ýörite programma taslamasy · Katalog we teklip sorag sahypasy",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode üpjün ediji dolandyryşyny, sargyt yzarlamasyny we öndüriş hasabatyny AgotaSoft ERP bilen sanlylaşdyrdy. Tekstil keşde önümçiliginde başyndan ahyryna çenli proses görünişine ýetildi."
+      "overview": "Şimad Brode üçin nusgalar katalogy we teklip soraýyş görnüşli web sahypa döretdik. Bu AgotaSoft ERP däl."
     },
     {
       "title": "Özsim İplik",
@@ -699,7 +699,7 @@
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-söwda infrastrukturasy we integrasiýasy",
+      "services": "Ýörite programma taslamasy",
       "date": "Dowam edýän taslama",
       "website": "https://ozsimiplik.com",
       "overview": "Özsim İplik üçin fiziki dükandan e-söwda özgertmesini alyp barýarys: e-söwda infrastrukturasyny gurnamak, mahabat hasaplaryny (Google/Meta) dolandyrmak we onlaýn töleg integrasiýasy bilen dükan internet arkaly satuw edip biler ýaly boldy."
@@ -708,54 +708,84 @@
   "blog": [],
   "faq": [
     {
-      "question": "AgotaSoft ERP-niň gurnalyşy näçe wagt alýar?",
-      "answer": "Kompaniýaňyzyň ululygyna we modul sanyna bagly bolup, gurnama adatça 2-4 hepdäniň dowamynda tamamlanýar. Bu döwre maglumat geçirimi, ulanyjy okuwy we integrasiýa synaglary hem girýär.",
-      "column": "1"
+      "question": "AgotaSoft ERP-ni häzir ulanyp bilerinmi?",
+      "answer": "Entek ýok. AgotaSoft ERP pilot tapgyrynda; V1 2027-nji ýylyň martynda çykar. Irki elýeterlilik üçin aragatnaşyk formy arkaly ýazyň.",
+      "column": "1",
+      "title": "AgotaSoft ERP-ni häzir ulanyp bilerinmi?",
+      "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
+      "id": "agotasoft-erp-yi-bugun-kullanabilir-miyim"
     },
     {
-      "question": "Häzirki ulgamymyzdaky maglumatlary AgotaSoft-a geçirip bilerismi?",
-      "answer": "Hawa. Excel, häzirki ERP/buhgalteriýa programmalary we beýleki çeşmelerden jari hasap, ammar, hasap-faktura we müşderi maglumatlaryňyzy howpsuz geçirýäris. Geçiriş prosesi bilermenler toparymyz tarapyndan alnyp barylýar.",
-      "column": "1"
+      "question": "\"AI esasly ERP\" näme diýmek?",
+      "answer": "Bank gabat getirmesi, gelen e-resminamalar, töleg ýygnamak boýunça ýatlatmalar we aý ahyry ýaly gaýtalanýan işleri agentler taýýarlaýar; siz tassyklaýarsyňyz. Tassyklamasyz bir setir hem ýazylmaýar.",
+      "column": "1",
+      "title": "\"AI esasly ERP\" näme diýmek?",
+      "slug": "ai-native-erp-ne-demek",
+      "id": "ai-native-erp-ne-demek"
     },
     {
-      "question": "Maglumatlarymyz näderejede howpsuz?",
-      "answer": "Maglumatlar SSL şifrlemesi arkaly iberilýär. Maglumatlaryň nädip işlenýändigi we saklanýandygy Gizlinlik syýasatymyzda düşündirilýär.",
-      "column": "1"
+      "question": "Maglumatlarym nähili goralýar?",
+      "answer": "Her kompaniýanyň maglumatlary aýry saklanýar, elýeterlilik rol hukuklary bilen çäklendirilýär. Jikme-jiklikler we entek etmedik işlerimiz Howpsuzlyk we KVKK sahypasynda.",
+      "column": "1",
+      "title": "Maglumatlarym nähili goralýar?",
+      "slug": "verilerim-nasil-korunuyor",
+      "id": "verilerim-nasil-korunuyor"
     },
     {
-      "question": "AI goldawyny öçürip bilerismi?",
-      "answer": "Hawa. AgotaSoft çözgütleri hem AI goldawy bilen, hem klassiki režimde işleýär. AI maslahatlary, awtomatlaşdyrmalar we akylly hasabat düýbünden isleg boýunça — islseniz ulgamy doly el bilen ulanyp bilersiňiz.",
-      "column": "1"
+      "question": "Haýsy önümleriňiz häzir elýeterli?",
+      "answer": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) we Planlayalim. CRM, LMS we Mobil ştrih-kod ulgamy ýakynda.",
+      "column": "1",
+      "title": "Haýsy önümleriňiz häzir elýeterli?",
+      "slug": "hangi-urunleriniz-bugun-yayinda",
+      "id": "hangi-urunleriniz-bugun-yayinda"
     },
     {
-      "question": "Haýsy töleg usullaryny goldaýarsyňyz?",
-      "answer": "Aýlyk ýa-da ýyllyk abunalyk boýunça bank kartasy we bank geçirimi bilen töleg kabul edýäris. Korporatiw paketlerde hasap-faktura esasynda töleg mümkinçiligi hem bar.",
-      "column": "2"
+      "question": "Häzirki programmamdan geçip bilerinmi?",
+      "answer": "AgotaSoft ERP-de açylyş galyndylaryny we ýapylmadyk ýazgylary geçirmek V1-iň maksatlarynyň hatarynda. Ulanýan programmaňyzy formda görkeziň.",
+      "column": "1",
+      "title": "Häzirki programmamdan geçip bilerinmi?",
+      "slug": "mevcut-programimdan-gecebilir-miyim",
+      "id": "mevcut-programimdan-gecebilir-miyim"
     },
     {
-      "question": "Näçe ulanyjy bilen başlap bileris?",
-      "answer": "1 ulanyjydan başlap, biznesiňiz ösdükçe ulanyjy sanyny islendik wagt artdyryp bilersiňiz. Paket jikme-jiklikleri üçin bahalar sahypamyza serediň.",
-      "column": "2"
-    },
-    {
-      "question": "Türkiýäniň e-hasap-faktura (GİB) integrasiýasy barmy?",
-      "answer": "AgotaSoft buhgalteriýasynda hasap-fakturalar ulgamyň içinde çykarylýar we her birine resminama görnüşi (e-hasap-faktura, e-arhiw ýa-da kagyz) bellenip bilner. Hasap-fakturalary GİB-e gönüden-göni iberýän integrator birikmesi häzirlikçe ýok.",
-      "column": "2"
-    },
-    {
-      "question": "Goldaw hyzmaty nähili işleýär?",
-      "answer": "Ähli müşderilerimize e-poçta we telefon arkaly goldaw berýäris. Gurnamadan soň toparyňyza mugt okuw berýäris.",
-      "column": "2"
+      "question": "Töleg alýarsyňyzmy?",
+      "answer": "Ýok, häzir töleg almaýarys. Bahasy açyk önümlerde bahany görüp bilersiňiz; satyn almagyň ýerine biz bilen habarlaşyň.",
+      "column": "2",
+      "title": "Töleg alýarsyňyzmy?",
+      "slug": "odeme-aliyor-musunuz",
+      "id": "odeme-aliyor-musunuz"
     },
     {
       "question": "Mugt demo ýa-da synag döwri barmy?",
-      "answer": "Hawa, ähli önümlerimiz üçin mugt demo sorap bilersiňiz we kart maglumatyny girizmezden ulgamy synap görüp bilersiňiz. Synag döwri önüme baglylykda 14-30 gün aralygynda üýtgeýär.",
-      "column": "2"
+      "answer": "Elýeterli önümlerimiziň köpüsinde mugt demo ýa-da synag döwri bar; möhleti önüme görä üýtgeýär. AgotaSoft ERP pilot tapgyrynda: irki elýeterlilik üçin biz bilen habarlaşyň.",
+      "column": "2",
+      "title": "Mugt demo ýa-da synag döwri barmy?",
+      "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
+      "id": "ucretsiz-demo-veya-deneme-suresi-var-mi"
     },
     {
-      "question": "Mobil enjamlardan peýdalanyp bilerismi?",
-      "answer": "Hawa, ähli AgotaSoft önümleri brauzer arkaly mobil enjamlarda oňat işleýär; ERP we CRM üçin aýratyn mobil goşundylar hem bar.",
-      "column": "2"
+      "question": "e-Fatura we GİB bilen integrasiýa barmy?",
+      "answer": "Ön Muhasebe-de her hasap-faktura resminama görnüşi (e-Fatura, e-Arşiw ýa-da kagyz) bellenýär; GİB-e (Türkiýäniň Girdejiler dolandyryşy) göni iberýän integrator baglanyşygy ýok. AgotaSoft ERP V1-de resminamalar GİB portalyna el bilen ýüklenýär we yzarlanýar; integrator baglanyşygy indiki wersiýada.",
+      "column": "2",
+      "title": "e-Fatura we GİB bilen integrasiýa barmy?",
+      "slug": "e-fatura-ve-gib-entegrasyonu-var-mi",
+      "id": "e-fatura-ve-gib-entegrasyonu-var-mi"
+    },
+    {
+      "question": "Telefondan ulanyp bilerinmi?",
+      "answer": "Ön Muhasebe-niň iOS programmasy we web paneli bar. AgotaSoft ERP-de tassyklamalar üçin mobil ekran V1 dizaýnynda göz öňünde tutulýar.",
+      "column": "2",
+      "title": "Telefondan ulanyp bilerinmi?",
+      "slug": "telefondan-kullanabilir-miyim",
+      "id": "telefondan-kullanabilir-miyim"
+    },
+    {
+      "question": "Goldaw nähili işleýär?",
+      "answer": "info@agotasoft.com we telefon arkaly habarlaşyp bilersiňiz; soraglaryňyza esaslandyryjylar jogap berýär. Belli bir jogap möhletini kepillendirmeýäris.",
+      "column": "2",
+      "title": "Goldaw nähili işleýär?",
+      "slug": "destek-nasil-isliyor",
+      "id": "destek-nasil-isliyor"
     }
   ],
   "careers": [],
@@ -847,11 +877,11 @@
     "contact": {
       "title": "Habarlaşmak",
       "hero_title": "Biz bilen habarlaşyň",
-      "hero_subtitle": "AgotaSoft programma çözgütleri barada jikme-jik maglumat almak, demo sorap ýa-da taslamalaryňyzy maslahatlaşmak üçin biz bilen habarlaşyň.",
-      "form_title": "Demo sorag formasy",
-      "form_intro": "Aşakdaky formy dolduryp, mugt demo sorap ýa-da bilermenler toparymyz bilen duşuşyk belläp bilersiňiz.",
-      "quick_title": "Çalt habarlaşma mümkinçilikleri",
-      "quick_subtitle": "Size laýyk gelýän habarlaşma usulyny saýlaň",
+      "hero_subtitle": "Önümlerimiz, irki elýeterlilik ýa-da taslama barada ýazyň.",
+      "form_title": "Habarlaşma formy",
+      "form_intro": "Formy dolduryň, gysga wagtda size jogap bereris. Häzir töleg kabul etmeýäris; bahalar we irki elýeterlilik barada hem şu ýerden sorap bilersiňiz.",
+      "quick_title": "Beýleki ýollar",
+      "quick_subtitle": "Formuň ýerine göni habarlaşmak isleseňiz.",
       "chat_title": "Janly goldaw",
       "chat_text": "Onlaýn çat arkaly dessine kömek alyň",
       "chat_button": "Çaty başla",
@@ -923,7 +953,7 @@
       "hero_subtitle": "Ammar, maliýe, öndüriş meýilnamalaşdyrmasy, satyn alma we adam resurslary proseslerini ýeke-täk integrirlenen ulgam bilen dolandyryň. Netijeligi ýokarlandyryň, çykdajylary azaldyň we ösüşi çaltlandyryň.",
       "cta_primary": "Demo sorap",
       "cta_secondary": "Aýratynlyklary görüň",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP modullary we aýratynlyklary",
       "modules_subtitle": "Biznesiňiziň ähli proseslerini öz içine alýan giň gerimli ERP çözgüdi",
       "modules": [
@@ -1015,7 +1045,7 @@
       ],
       "showcase_title": "ERP ulgamy bilen gazanjak peýdalaryňyz",
       "showcase_text": "AgotaSoft ERP bilen biznesiňiziň ähli proseslerini optimizirläň we bäsdeşlikde öňe geçiň.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "ERP ulgamyňyzy şu gün gurnamaga başlaň",
       "cta_text": "30 günlük mugt synag döwri bilen AgotaSoft ERP güýjüni açyň. Gurnama we okuw goldawy girýär.",
@@ -1482,16 +1512,18 @@
     },
     "team": {
       "title": "Toparymyz",
-      "hero_title": "Üstünligimiziň arkasyndaky topar",
-      "hero_subtitle": "Bilermenler toparymyz bilen kompaniýalaryň sanly özgertmesine ýol açýarys.",
+      "hero_title": "AgotaSoft-y döredýän topar",
+      "hero_subtitle": "Biz iki esaslandyryjydan ybarat kiçi topar. Önümleri özümiz taslaýarys, ýazýarys we goldaýarys.",
       "slug": "team",
       "id": "team"
     },
     "portfolio": {
       "title": "Taslamalarymyz",
-      "hero_title": "Taslamalarymyz we tamamlanan işlerimiz",
+      "hero_title": "Müşderilerimiz üçin eden taslamalarymyz",
       "slug": "portfolio",
-      "id": "portfolio"
+      "id": "portfolio",
+      "hero_subtitle": "Bular sargyt boýunça programma taslamalary, AgotaSoft ERP gurnalmasy däl.",
+      "more_label": "Taslamany görmek"
     },
     "blog": {
       "title": "Blog",
@@ -2093,6 +2125,1568 @@
       "cta_secondary_link_url": "https://qrmenu.agotasoft.com/",
       "slug": "adisyon-qr",
       "id": "adisyon-qr"
+    },
+    "home_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "Siziň tassyklamaňyz bolmasa bir setir hem ýazmaýan ERP.",
+        "subtitle": "AgotaSoft ERP-de agentler bank, e-resminama, töleg ýygnamak we aý ahyry işlerini taýýarlaýar. Siz tassyklaýarsyňyz; hasap kitabyna täsirini ýazmazdan öň görýärsiňiz.",
+        "cta_primary": "Irki elýeterlilik üçin habarlaşyň",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "Agentleri görüň",
+        "cta_secondary_url": "#ajanlar",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP umumy syn ekrany: kassa, algylar, bergiler we garaşýan işler",
+        "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat",
+        "queue": {
+          "title": "Tassyklama nobaty",
+          "count": "3 teklip",
+          "approve": "Tassykla",
+          "items": [
+            {
+              "agent": "Bank",
+              "text": "14 töleg 14 hasap-faktura bilen gabat geldi"
+            },
+            {
+              "agent": "e-Resminama",
+              "text": "Kuzey Ambalaj · satyn alyş hasap-fakturasynyň ýazgysy"
+            },
+            {
+              "agent": "Töleg ýygnamak",
+              "text": "Deniz Yapı üçin 2-nji ýatlatma"
+            }
+          ]
+        },
+        "ledger": {
+          "title": "Hasap kitabyna täsiri",
+          "subtitle": "Teklip edilen ýazgy · tassyklanandan soň ýazylýar",
+          "account": "Hasap",
+          "debit": "Debet",
+          "credit": "Kredit",
+          "lines": [
+            {
+              "code": "153.01",
+              "name": "Täjirçilik harytlary",
+              "debit": "72.000,00",
+              "credit": ""
+            },
+            {
+              "code": "191.01",
+              "name": "Hasaba alynýan GBS",
+              "debit": "14.400,00",
+              "credit": ""
+            },
+            {
+              "code": "320",
+              "name": "Üpjün edijiler · Kuzey Ambalaj",
+              "debit": "",
+              "credit": "86.400,00"
+            }
+          ],
+          "total": "Ýazgy deňagramly"
+        },
+        "ask": {
+          "title": "Sora",
+          "question": "Bu aý iň gijä galyp kim töledi?",
+          "answer": "Deniz Yapı: ortaça 23 gün gijikme, açyk galyndy ₺48.200. Çeşme: kontragentiň hasap göçürmesi, 1–30 noýabr."
+        }
+      },
+      "how": {
+        "eyebrow": "Nähili işleýär",
+        "title": "Agent taýýarlaýar, karary siz berýärsiňiz",
+        "steps": [
+          {
+            "title": "Agent taýýarlaýar",
+            "text": "Bank hereketi, gelen hasap-faktura ýa-da töleg möhleti gelende degişli agent işi öz üstüne alýar we teklibi taýýarlaýar."
+          },
+          {
+            "title": "Siz tassyklaýarsyňyz",
+            "text": "Teklip sebäbi bilen tassyklama nobatyna düşýär. Ony üýtgedýärsiňiz, tassyklaýarsyňyz ýa-da ret edýärsiňiz."
+          },
+          {
+            "title": "Täsiri görünýär",
+            "text": "Ýazmazdan öň hasap kitabyna täsirini görýärsiňiz. Her tassyklama audit žurnalyna ýazylýar; gerek bolsa ters ýazgy bilen yzyna alynýar."
+          }
+        ]
+      },
+      "agents": {
+        "eyebrow": "Agentler",
+        "title": "Birinji tapgyryň agentleri",
+        "subtitle": "Her agent bir işi öz üstüne alýar: maglumaty ýygnaýar, teklibi taýýarlaýar we sebäbini ýazýar. Karary siz berýärsiňiz.",
+        "badge": "Işlenip düzülýär",
+        "trigger_label": "Haçan işleýär",
+        "prepares_label": "Näme taýýarlaýar",
+        "approval_label": "Tassyklama",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agenti",
+            "text": "Bank hereketlerini hasap-fakturalar we kontragentler bilen gabat getirýär.",
+            "trigger": "Bank göçürmesi import edilende",
+            "prepares": "Gabat getirme teklibi, çykdajy we komissiýa ýazgysynyň taslamasy",
+            "approval": "Siz tassyklanyňyzdan soň ýazylýar; düzgüne laýyk hereketler toplumlaýyn tassyklama gelýär"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Gelen e-resminama agenti",
+            "text": "Gelen e-Fatura (elektron hasap-faktura) we çekleri okaýar, ýazgyny taýýarlaýar.",
+            "trigger": "Gelen gutusyna e-Fatura, e-arhiw hasap-faktura ýa-da çek düşende",
+            "prepares": "Hasap kodly žurnal ýazgysynyň teklibi, haryt kartasy bilen gabat getirme, gaýtalanma duýduryşy",
+            "approval": "Teklip edilen ýazgyny görüp, \"Tassykla we ýaz\" diýýärsiňiz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Ýapyş we maslahatçy agenti",
+            "text": "Aý ahyryny maliýe maslahatçyňyz (SMMM) üçin taýýar edýär.",
+            "trigger": "Döwrüň ahyry ýakynlaşanda ýa-da maslahatçy bellik galdyranda",
+            "prepares": "Ýapyş barlag sanawy, KDV (GBS) hasaplaşygynyň deslapky görnüşi, ýetmeýän resminamalaryň sanawy",
+            "approval": "Döwri diňe ygtyýarly adam ýapýar"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Töleg ýygnamak agenti",
+            "text": "Möhleti gelen algylary ýatladýar, töleg wadasyny yzarlaýar.",
+            "trigger": "Töleg möhleti gelende we müşderi jogap berende",
+            "prepares": "Basgançakly ýatlatma haty, töleg wadasynyň ýazgysy, satuw wekili üçin baryp görmek tabşyrygy",
+            "approval": "Her hat siziň tassyklamaňyz bilen iberilýär"
+          }
+        ],
+        "next": {
+          "badge": "Indiki tapgyr",
+          "title": "Şertli sargyt agenti",
+          "text": "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar."
+        },
+        "principle_title": "Ýörelge",
+        "principle": "Agentler tassyklamasyz hasap kitabyna ýazmaýar. Her teklip öz sebäbi we hasap kitabyna täsiri bilen gelýär. Her amal kimiň tassyklandygy bilen audit žurnalyna düşýär; gerek bolsa ters ýazgy bilen yzyna alynýar."
+      },
+      "tour": {
+        "eyebrow": "Önüm bilen tanyşlyk",
+        "title": "V1 dizaýnyndan ekranlar",
+        "subtitle": "Ofisde klawiatura bilen, meýdanda telefon bilen. Aşakdaky suratlar V1 dizaýnyndan alyndy we mysal maglumatlary öz içine alýar.",
+        "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Gelen gutusy",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Gelen gutusy ekrany: gelen e-Fatura üçin teklip edilen žurnal ýazgysy we onuň sebäbi",
+            "text": "Gelen resminama üçin teklip edilen ýazgy, onuň sebäbi we meňzeş öňki ýazgylar bir ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank ekrany: bank hereketleri we gabat getirme teklipleri",
+            "text": "Hereketler çepde, gabat getirme teklipleri sagda. Düzgüne laýyklar toplumlaýyn tassyklama gelýär."
+          },
+          {
+            "key": "sor",
+            "label": "Sora",
+            "image": "/images/ai/sor.png",
+            "alt": "Sora ekrany: adaty dilde berlen sorag we tablisa görnüşli jogap",
+            "text": "Maglumatlaryňyza adaty dilde sorag beriň; jogap hasaplamanyň çeşmesi bilen gelýär."
+          },
+          {
+            "key": "aysonu",
+            "label": "Aý ahyry",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Aý ahyrynyň ýapyş ekrany: barlag sanawy we ýagdaýlar",
+            "text": "Ýapyş sanawy näme tamamlanandygyny we nämäniň garaşýandygyny görkezýär."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil tassyklama",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefonda tassyklama nobaty",
+            "text": "Eýesi tassyklamalary telefondan berýär; her kartda hasap kitabyna täsiri ýazylýar.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modullar",
+        "title": "Bir ERP, zerurlyga görä açylýan modullar",
+        "subtitle": "Goşmaça önümlerimiz aýry programmalar däl, şol bir ERP-niň ygtyýarnamaly modullary. Bir maglumat, bir hukuk ulgamy, şol bir agent binýady.",
+        "core_title": "ERP özeni",
+        "core_badge": "V1-de",
+        "core": [
+          "Satuw hasap-fakturasy we klawiatura bilen hasap-faktura ýazmak",
+          "Kontragentler, töleg ýygnamak we tölegler",
+          "Harytlar, ätiýaçlyk, ammar we inwentarizasiýa",
+          "Satyn alyş hasap-fakturalary we haryt kabul etmek",
+          "Bank we kassa gabat getirmesi",
+          "Žurnal, aýlanma-saldo wedomosty we GBS hasaplaşygy",
+          "Hasabatlar we Sora",
+          "Maslahatçy üçin eksport",
+          "Ştrih-kodly meýdan ekranlary"
+        ],
+        "roadmap_badge": "Ýol kartasy",
+        "groups": [
+          {
+            "name": "Satuw we meýdan",
+            "items": [
+              {
+                "name": "Meýdan satuwy",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Teklipler",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Sargytlar",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Diler portaly",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Ätiýaçlyk we logistika",
+            "items": [
+              {
+                "name": "Ammar",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Iberiş",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Satyn alyş",
+            "items": [
+              {
+                "name": "Satyn alyş",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Islegler",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Üpjün edijiler",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Özüne düşýän gymmat",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Maliýe",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Töleg ýygnamak",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Çekler we weksiller",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Öndüriş",
+            "items": [
+              {
+                "name": "Öndüriş",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Ussahana",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Maslahatçy we tassyklama",
+            "items": [
+              {
+                "name": "Maslahatçy",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Tassyklama",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Aýlyk hasaplamasy",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Ýol kartasyndaky modullar işlenip düzülýär; senesini bermeýäris. Ileri tutulýan ugurlar pilot kärhanalaryň zerurlygyna görä kesgitlenýär."
+      },
+      "trust": {
+        "cards": [
+          {
+            "eyebrow": "Maliýe maslahatçylary üçin",
+            "title": "Müşderiňiziň aýy size taýýar gelsin",
+            "text": "Ýapyş sanawy, deslapky barlag we eksport. Maslahatçynyň bellikleri müşderiniň ekranynda görünýär.",
+            "link_label": "Maslahatçy sahypasy",
+            "link": "/musavir"
+          },
+          {
+            "eyebrow": "Howpsuzlyk we KVKK",
+            "title": "Näme edendigimizi we nämäni entek etmändigimizi ýazýarys",
+            "text": "Tassyklama ýörelgesi, audit žurnaly, rol hukuklary we kompaniýalaryň arasynda maglumat izolýasiýasy.",
+            "link_label": "Howpsuzlyk sahypasy",
+            "link": "/guvenlik"
+          }
+        ]
+      },
+      "ready": {
+        "eyebrow": "Häzir ulanyp bolýar",
+        "title": "Işleýän önümlerimiz",
+        "subtitle": "ERP pilody dowam edýän wagtynda bu önümleri derrew ulanyp bilersiňiz.",
+        "beta": "Beta",
+        "items": [
+          {
+            "name": "AgotaSoft Ön Muhasebe",
+            "tagline": "Hasap-faktura, kontragentler we ştrih-kod bilen satuw",
+            "href": "/pre-accounting"
+          },
+          {
+            "name": "Kârlılık.NET",
+            "tagline": "Marketpleýs satyjylary üçin hakyky arassa girdeji",
+            "href": "/karlilik"
+          },
+          {
+            "name": "QR Menü",
+            "tagline": "Stoldan sargyt we stol hasaby",
+            "href": "/adisyon-qr"
+          },
+          {
+            "name": "Cepte Ne Var",
+            "tagline": "WhatsApp arkaly çykdajy we býudjet kömekçisi",
+            "href": "https://ceptenevar.com",
+            "external": true
+          },
+          {
+            "name": "Görevim Ne",
+            "tagline": "Habarlaşyk programmasyndan tabşyryk dolandyryşy",
+            "href": "https://gorevimne.com",
+            "external": true,
+            "beta": true
+          }
+        ]
+      },
+      "cta": {
+        "title": "Pilot kärhanalaryň biri boluň.",
+        "text": "V1-i az sanly kärhana bilen bilelikde işe girizýäris. Töleg alynmaýar; formy dolduryň, size jaň ederis.",
+        "button": "Biz bilen habarlaşyň",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "erp_ai": {
+      "title": "AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "AI esasly ERP: agentler taýýarlaýar, siz tassyklaýarsyňyz.",
+        "subtitle": "Satuw, ätiýaçlyk, satyn alyş, bank we buhgalteriýa bir ulgamda. Gaýtalanýan işleri agentler taýýarlaýar; siziň tassyklamaňyz bolmasa hasap kitabyna hiç zat ýazylmaýar.",
+        "cta_primary": "Irki elýeterlilik üçin habarlaşyň",
+        "cta_primary_url": "/contact-us?urun=erp#demo",
+        "cta_secondary": "V1-iň çägi",
+        "cta_secondary_url": "#kapsam",
+        "image": "/images/ai/genel-bakis.png",
+        "image_alt": "AgotaSoft ERP umumy syn ekrany",
+        "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat"
+      },
+      "scope": {
+        "eyebrow": "V1-iň çägi",
+        "title": "V1-de näme bar",
+        "subtitle": "V1 — 2027-nji ýylyň martynda pilot kärhanalar bilen işe girizilýän özen. Aşakdaky her bölüm üçin ekran dizaýny we serwer tarapynyň işlenip düzülmegi dowam edýär.",
+        "items": [
+          {
+            "icon": "fas fa-file-invoice",
+            "title": "Satuw we hasap-faktura",
+            "text": "Klawiatura bilen çalt hasap-faktura ýazmak, satuwyň yzyna gaýtarylmagy, e-Fatura ýagdaýy."
+          },
+          {
+            "icon": "fas fa-address-book",
+            "title": "Kontragentler we töleg ýygnamak",
+            "text": "Kontragent kartasy, hasap göçürmesi, bergileriň möhlet seljermesi, töleg ýygnamak we tölegler."
+          },
+          {
+            "icon": "fas fa-boxes-stacked",
+            "title": "Ätiýaçlyk we ammar",
+            "text": "Harytlar, görnüşler, ammarlar arasynda geçirim, inwentarizasiýa, haryt kabul etmek we iberiş."
+          },
+          {
+            "icon": "fas fa-cart-shopping",
+            "title": "Satyn alyş",
+            "text": "Satyn alyş hasap-fakturasy, gijä galyp gelen hasap-fakturanyň dogry döwre ýazylmagy."
+          },
+          {
+            "icon": "fas fa-building-columns",
+            "title": "Bank we kassa",
+            "text": "Göçürmäni import etmek, gabat getirme düzgünleri, komissiýa ýazgysy."
+          },
+          {
+            "icon": "fas fa-book",
+            "title": "Buhgalteriýa",
+            "text": "Žurnal, aýlanma-saldo wedomosty, GBS hasaplaşyk ýazgysy, döwri gulplamak."
+          },
+          {
+            "icon": "fas fa-chart-simple",
+            "title": "Hasabatlar we Sora",
+            "text": "Taýýar hasabatlar we maglumatlaryňyza adaty dilde sorag."
+          },
+          {
+            "icon": "fas fa-mobile-screen",
+            "title": "Meýdan ekranlary",
+            "text": "Telefonda ştrih-kod bilen haryt kabul etmek, iberiş we inwentarizasiýa."
+          }
+        ],
+        "edoc_note": "e-Fatura: V1-de resminamalar GİB (Türkiýäniň Girdejiler dolandyryşy) portalyna el bilen ýüklenýär we ERP-de \"portala ýüklendi\" diýip yzarlanýar. Integrator bilen baglanyşyk indiki wersiýada bolar."
+      },
+      "agents": {
+        "eyebrow": "Agentler",
+        "title": "Birinji tapgyryň agentleri",
+        "subtitle": "Her agent bir işi öz üstüne alýar: maglumaty ýygnaýar, teklibi taýýarlaýar we sebäbini ýazýar. Karary siz berýärsiňiz.",
+        "badge": "Işlenip düzülýär",
+        "trigger_label": "Haçan işleýär",
+        "prepares_label": "Näme taýýarlaýar",
+        "approval_label": "Tassyklama",
+        "items": [
+          {
+            "key": "banka",
+            "icon": "fas fa-building-columns",
+            "title": "Bank agenti",
+            "text": "Bank hereketlerini hasap-fakturalar we kontragentler bilen gabat getirýär.",
+            "trigger": "Bank göçürmesi import edilende",
+            "prepares": "Gabat getirme teklibi, çykdajy we komissiýa ýazgysynyň taslamasy",
+            "approval": "Siz tassyklanyňyzdan soň ýazylýar; düzgüne laýyk hereketler toplumlaýyn tassyklama gelýär"
+          },
+          {
+            "key": "ebelge",
+            "icon": "fas fa-file-invoice",
+            "title": "Gelen e-resminama agenti",
+            "text": "Gelen e-Fatura (elektron hasap-faktura) we çekleri okaýar, ýazgyny taýýarlaýar.",
+            "trigger": "Gelen gutusyna e-Fatura, e-arhiw hasap-faktura ýa-da çek düşende",
+            "prepares": "Hasap kodly žurnal ýazgysynyň teklibi, haryt kartasy bilen gabat getirme, gaýtalanma duýduryşy",
+            "approval": "Teklip edilen ýazgyny görüp, \"Tassykla we ýaz\" diýýärsiňiz"
+          },
+          {
+            "key": "kapanis",
+            "icon": "fas fa-calendar-check",
+            "title": "Ýapyş we maslahatçy agenti",
+            "text": "Aý ahyryny maliýe maslahatçyňyz (SMMM) üçin taýýar edýär.",
+            "trigger": "Döwrüň ahyry ýakynlaşanda ýa-da maslahatçy bellik galdyranda",
+            "prepares": "Ýapyş barlag sanawy, KDV (GBS) hasaplaşygynyň deslapky görnüşi, ýetmeýän resminamalaryň sanawy",
+            "approval": "Döwri diňe ygtyýarly adam ýapýar"
+          },
+          {
+            "key": "tahsilat",
+            "icon": "fas fa-hand-holding-dollar",
+            "title": "Töleg ýygnamak agenti",
+            "text": "Möhleti gelen algylary ýatladýar, töleg wadasyny yzarlaýar.",
+            "trigger": "Töleg möhleti gelende we müşderi jogap berende",
+            "prepares": "Basgançakly ýatlatma haty, töleg wadasynyň ýazgysy, satuw wekili üçin baryp görmek tabşyrygy",
+            "approval": "Her hat siziň tassyklamaňyz bilen iberilýär"
+          }
+        ],
+        "next": {
+          "badge": "Indiki tapgyr",
+          "title": "Şertli sargyt agenti",
+          "text": "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar."
+        },
+        "principle_title": "Ýörelge",
+        "principle": "Agentler tassyklamasyz hasap kitabyna ýazmaýar. Her teklip öz sebäbi we hasap kitabyna täsiri bilen gelýär. Her amal kimiň tassyklandygy bilen audit žurnalyna düşýär; gerek bolsa ters ýazgy bilen yzyna alynýar."
+      },
+      "tour": {
+        "eyebrow": "Önüm bilen tanyşlyk",
+        "title": "V1 dizaýnyndan ekranlar",
+        "subtitle": "Ofisde klawiatura bilen, meýdanda telefon bilen. Aşakdaky suratlar V1 dizaýnyndan alyndy we mysal maglumatlary öz içine alýar.",
+        "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat",
+        "tabs": [
+          {
+            "key": "gelen",
+            "label": "Gelen gutusy",
+            "image": "/images/ai/gelen-kutusu.png",
+            "alt": "Gelen gutusy ekrany: gelen e-Fatura üçin teklip edilen žurnal ýazgysy we onuň sebäbi",
+            "text": "Gelen resminama üçin teklip edilen ýazgy, onuň sebäbi we meňzeş öňki ýazgylar bir ekranda."
+          },
+          {
+            "key": "banka",
+            "label": "Bank",
+            "image": "/images/ai/banka.png",
+            "alt": "Bank ekrany: bank hereketleri we gabat getirme teklipleri",
+            "text": "Hereketler çepde, gabat getirme teklipleri sagda. Düzgüne laýyklar toplumlaýyn tassyklama gelýär."
+          },
+          {
+            "key": "sor",
+            "label": "Sora",
+            "image": "/images/ai/sor.png",
+            "alt": "Sora ekrany: adaty dilde berlen sorag we tablisa görnüşli jogap",
+            "text": "Maglumatlaryňyza adaty dilde sorag beriň; jogap hasaplamanyň çeşmesi bilen gelýär."
+          },
+          {
+            "key": "aysonu",
+            "label": "Aý ahyry",
+            "image": "/images/ai/ay-sonu.png",
+            "alt": "Aý ahyrynyň ýapyş ekrany: barlag sanawy we ýagdaýlar",
+            "text": "Ýapyş sanawy näme tamamlanandygyny we nämäniň garaşýandygyny görkezýär."
+          },
+          {
+            "key": "mobil",
+            "label": "Mobil tassyklama",
+            "image": "/images/ai/onaylar-mobil.png",
+            "alt": "Telefonda tassyklama nobaty",
+            "text": "Eýesi tassyklamalary telefondan berýär; her kartda hasap kitabyna täsiri ýazylýar.",
+            "mobile": true
+          }
+        ]
+      },
+      "modules": {
+        "eyebrow": "Modullar",
+        "title": "Bir ERP, zerurlyga görä açylýan modullar",
+        "subtitle": "Goşmaça önümlerimiz aýry programmalar däl, şol bir ERP-niň ygtyýarnamaly modullary. Bir maglumat, bir hukuk ulgamy, şol bir agent binýady.",
+        "core_title": "ERP özeni",
+        "core_badge": "V1-de",
+        "core": [
+          "Satuw hasap-fakturasy we klawiatura bilen hasap-faktura ýazmak",
+          "Kontragentler, töleg ýygnamak we tölegler",
+          "Harytlar, ätiýaçlyk, ammar we inwentarizasiýa",
+          "Satyn alyş hasap-fakturalary we haryt kabul etmek",
+          "Bank we kassa gabat getirmesi",
+          "Žurnal, aýlanma-saldo wedomosty we GBS hasaplaşygy",
+          "Hasabatlar we Sora",
+          "Maslahatçy üçin eksport",
+          "Ştrih-kodly meýdan ekranlary"
+        ],
+        "roadmap_badge": "Ýol kartasy",
+        "groups": [
+          {
+            "name": "Satuw we meýdan",
+            "items": [
+              {
+                "name": "Meýdan satuwy",
+                "slug": "agota-plasiyer"
+              },
+              {
+                "name": "Teklipler",
+                "slug": "agota-teklif"
+              },
+              {
+                "name": "Sargytlar",
+                "slug": "agota-siparis"
+              },
+              {
+                "name": "Diler portaly",
+                "slug": "agota-bayi"
+              }
+            ]
+          },
+          {
+            "name": "Ätiýaçlyk we logistika",
+            "items": [
+              {
+                "name": "Ammar",
+                "slug": "agota-depo"
+              },
+              {
+                "name": "Iberiş",
+                "slug": "agota-sevk"
+              },
+              {
+                "name": "StokSenk",
+                "slug": "agota-stoksenk"
+              }
+            ]
+          },
+          {
+            "name": "Satyn alyş",
+            "items": [
+              {
+                "name": "Satyn alyş",
+                "slug": "agota-satinal"
+              },
+              {
+                "name": "Islegler",
+                "slug": "agota-talep"
+              },
+              {
+                "name": "Üpjün edijiler",
+                "slug": "agota-tedarikci"
+              },
+              {
+                "name": "Özüne düşýän gymmat",
+                "slug": "agota-maliyet"
+              }
+            ]
+          },
+          {
+            "name": "Maliýe",
+            "items": [
+              {
+                "name": "Bank",
+                "slug": "agota-banka"
+              },
+              {
+                "name": "Töleg ýygnamak",
+                "slug": "agota-tahsilat"
+              },
+              {
+                "name": "Çekler we weksiller",
+                "slug": "agota-cek"
+              }
+            ]
+          },
+          {
+            "name": "Öndüriş",
+            "items": [
+              {
+                "name": "Öndüriş",
+                "slug": "agota-uretim"
+              },
+              {
+                "name": "Ussahana",
+                "slug": "agota-atolye"
+              }
+            ]
+          },
+          {
+            "name": "Maslahatçy we tassyklama",
+            "items": [
+              {
+                "name": "Maslahatçy",
+                "slug": "agota-musavir"
+              },
+              {
+                "name": "Tassyklama",
+                "slug": "agota-onay"
+              },
+              {
+                "name": "Aýlyk hasaplamasy",
+                "slug": "agota-bordro"
+              }
+            ]
+          }
+        ],
+        "note": "Ýol kartasyndaky modullar işlenip düzülýär; senesini bermeýäris. Ileri tutulýan ugurlar pilot kärhanalaryň zerurlygyna görä kesgitlenýär."
+      },
+      "roadmap": {
+        "eyebrow": "Ýol kartasy",
+        "title": "Häzir nirede",
+        "steps": [
+          {
+            "when": "Häzir",
+            "title": "Özen we ekranlar",
+            "text": "Serwer tarapy we V1 ekranlary işlenip düzülýär; agent binýady taslandy."
+          },
+          {
+            "when": "Pilot",
+            "title": "Pilot kärhanalar",
+            "text": "Az sanly kärhana bilen hakyky maglumatlarda synag."
+          },
+          {
+            "when": "Mart 2027",
+            "title": "V1",
+            "text": "ERP özeni we birinji tapgyryň agentleri bilen işe girizmek."
+          },
+          {
+            "when": "Soňra",
+            "title": "Modullar",
+            "text": "Meýdan satuwy, Ammar, Iberiş, Satyn alyş we beýleki modullar, pilotlaryň zerurlygyna görä yzygiderli."
+          }
+        ]
+      },
+      "faq_title": "Köp berilýän soraglar",
+      "faq": [
+        {
+          "q": "ERP-ni häzir ulanyp bolýarmy?",
+          "a": "Entek ýok. AgotaSoft ERP pilot tapgyrynda; V1 2027-nji ýylyň martynda çykar. Irki elýeterlilik üçin biz bilen habarlaşyp bilersiňiz."
+        },
+        {
+          "q": "Bahasy näçe?",
+          "a": "Baha pilotdan soň yglan ediler. Häzirki wagtda töleg almaýarys."
+        },
+        {
+          "q": "AI meniň ýerime ýazgy ýazarmy?",
+          "a": "Ýok. Agentler teklip taýýarlaýar; hasap kitabyna ýazmak üçin hemişe ygtyýarly adamyň tassyklamasy gerek."
+        },
+        {
+          "q": "Maglumatlarym nirede saklanýar we olary kim görýär?",
+          "a": "Her kompaniýanyň maglumatlary beýlekilerden aýry saklanýar, elýeterlilik rol hukuklary bilen çäklendirilýär. Jikme-jiklikler Howpsuzlyk sahypasynda."
+        },
+        {
+          "q": "Häzirki programmamdan geçip bilerinmi?",
+          "a": "Açylyş galyndylaryny we ýapylmadyk ýazgylary geçirmek V1-iň maksatlarynyň hatarynda. Ulanýan programmaňyzy formda görkeziň."
+        }
+      ],
+      "cta": {
+        "title": "Pilot kärhanalaryň biri boluň.",
+        "text": "V1-i az sanly kärhana bilen bilelikde işe girizýäris. Töleg alynmaýar; formy dolduryň, size jaň ederis.",
+        "button": "Biz bilen habarlaşyň",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "musavir": {
+      "title": "Maliýe maslahatçylary (SMMM) üçin AgotaSoft ERP",
+      "hero": {
+        "badge": "Pilot · V1 Mart 2027",
+        "title": "Müşderiňiziň aýy size taýýar gelsin.",
+        "subtitle": "Ýapyş agenti aý ahyrynyň işlerini sanawa düzýär, deslapky barlag ýalňyşlary döwür ýapylmazdan öň görkezýär, ýetmeýän resminamalary müşderä ýatladýar. Siz belligiňizi galdyrýarsyňyz, müşderi ony öz ekranynda görýär.",
+        "cta_primary": "Maslahatçy pilodyna goşulyň",
+        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "image": "/images/ai/musavir.png",
+        "image_alt": "Maslahatçy ekrany: müşderiniň döwür ýagdaýy, deslapky barlag we bellikler",
+        "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat"
+      },
+      "features_eyebrow": "Näme bar",
+      "features_title": "Döwrüň ahyryndaky işi bölek-bölek däl, bütinleýin guraň.",
+      "features": [
+        {
+          "icon": "fas fa-list-check",
+          "title": "Ýapyş sanawy",
+          "text": "Deňleşdirme, bank gabat getirmesi, walýuta kursy boýunça gaýtadan bahalandyrma we KDV barlagynyň ýagdaýy bir sanawda.",
+          "status": "V1-de"
+        },
+        {
+          "icon": "fas fa-magnifying-glass",
+          "title": "Deslapky barlag",
+          "text": "Kontragentsiz ýazgy, ýetmeýän resminama goşundysy, deňagramsyz ýazgy ýaly ýalňyşlar döwür ýapylmazdan öň sanawa çykarylýar.",
+          "status": "V1-de"
+        },
+        {
+          "icon": "fas fa-comment-dots",
+          "title": "Maslahatçynyň bellikleri",
+          "text": "Ýazga ýa-da döwre bellik galdyrýarsyňyz; müşderi ony öz ekranynda görýär we jogap berýär.",
+          "status": "V1-de"
+        },
+        {
+          "icon": "fas fa-file-export",
+          "title": "Eksport",
+          "text": "Žurnal umumy formatda faýl görnüşinde eksport edilýär; deňagramsyz ýazgy bar bolsa faýl döredilmeýär.",
+          "status": "V1-de"
+        },
+        {
+          "icon": "fas fa-paper-plane",
+          "title": "Ýetmeýän resminamalar barada ýatlatma",
+          "text": "Ýapyş agenti ýetmeýän resminamalary sanawa düzýär we müşderä ýatlatmany siziň tassyklamaňyz bilen iberýär.",
+          "status": "Işlenip düzülýär"
+        },
+        {
+          "icon": "fas fa-right-left",
+          "title": "Luca, Logo, Mikro formatlary",
+          "text": "Maksat programmaňyza göni eksport. Hakyky import faýlynyň mysalyna garaşýarys.",
+          "status": "Ýakynda"
+        },
+        {
+          "icon": "fas fa-table-cells",
+          "title": "Köp müşderili panel",
+          "text": "Ähli müşderileriň döwür ýagdaýy, deslapky barlag ýalňyşlary we açyk bellikleri bir ekranda.",
+          "status": "Ýol kartasy"
+        },
+        {
+          "icon": "fas fa-lock",
+          "title": "Deklarasiýa gulpy",
+          "text": "Maslahatçynyň gulplan döwri onuň tassyklamasy we sebäbi bolmasa açylyp bilinmeýär.",
+          "status": "Ýol kartasy"
+        }
+      ],
+      "access": {
+        "title": "Maslahatçynyň maglumatlaryny kim görýär",
+        "text": "Deslapky barlag netijelerini we maslahatçynyň belliklerini diňe kärhananyň eýesi, dolandyryjy, buhgalter we maslahatçy rollary görýär. Satuw we satyn alyş ulanyjylary üçin olar ýapyk."
+      },
+      "sample": {
+        "title": "Mysal faýlyňyz bilen bize kömek ediň",
+        "text": "Luca, Logo ýa-da Mikro programmasyna import edýän hakyky faýlyňyzyň mysaly eksport formatyny dogry gurmaga mümkinçilik berýär. Şahsy maglumatsyz mysal ýeterlik.",
+        "button": "Biz bilen habarlaşyň",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      },
+      "cta": {
+        "title": "Maslahatçy pilodyna goşulyň.",
+        "text": "Müşderileriňiziň biri bilen V1-i bilelikde synap görüň. Töleg alynmaýar.",
+        "button": "Biz bilen habarlaşyň",
+        "url": "/contact-us?urun=agota-musavir#demo"
+      }
+    },
+    "guvenlik": {
+      "title": "Howpsuzlyk we KVKK",
+      "hero": {
+        "badge": "Howpsuzlyk",
+        "title": "Ynam sözde däl, dizaýnda.",
+        "subtitle": "AgotaSoft ERP-de nämäniň nähili goralýandygyny we nämäni entek etmändigimizi açyk ýazýarys."
+      },
+      "principles_title": "Nähili taslandy",
+      "principles": [
+        {
+          "icon": "fas fa-user-check",
+          "title": "Tassyklamasyz ýazmaýar",
+          "text": "AI teklipleri ygtyýarly adamyň tassyklamasy bolmasa hasap kitabyna ýazylmaýar. Awtomatik hereketler adatça öçürilen."
+        },
+        {
+          "icon": "fas fa-link",
+          "title": "Üýtgedilmeýän audit žurnaly",
+          "text": "Her amal kimiň we haçan edendigi bilen ýazylýar. Ýazgylar zynjyrlaýyn hesh bilen goralýar; soňra üýtgedilse, bu ýüze çykýar."
+        },
+        {
+          "icon": "fas fa-book",
+          "title": "Tassyklanan ýazgy üýtgemeýär",
+          "text": "Tassyklanan žurnal ýazgysy üýtgedilmeýär we pozulmaýar; düzediş ters ýazgy bilen edilýär. Ýapyk döwür sebäpsiz açylmaýar."
+        },
+        {
+          "icon": "fas fa-user-shield",
+          "title": "Rol hukuklary",
+          "text": "Her ulanyjy diňe öz roluna rugsat berlen ekranlary we amallary görýär. Duýgur hukuklar aýratyn berilmese, ulanyja degişli edilmeýär."
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "title": "Kompaniýalaryň arasynda izolýasiýa",
+          "text": "Her guramanyň maglumatlary aýry shemada we setir derejesindäki howpsuzlyk bilen saklanýar. Izolýasiýa synaglary her üýtgeşmede awtomatik işleýär."
+        },
+        {
+          "icon": "fas fa-eye-slash",
+          "title": "AI-a iberilýän maglumatlar",
+          "text": "Şahsy maglumatlar modele iberilmezden öň maskalanýar. Model üpjünçisi we serhetara geçirim boýunça hukuk seljermesi tamamlanýança AI aýratynlyklary açylmaýar."
+        }
+      ],
+      "kvkk": {
+        "title": "KVKK (Türkiýäniň şahsy maglumatlary goramak baradaky kanuny)",
+        "text": "Maglumat dolandyryjysy, maglumatlary işlemegiň maksatlary we siziň hukuklaryňyz Gizlinlik syýasatynda beýan edilýär. ERP üçin aýratyn maglumat beriş haty pilot başlamazdan öň çap ediler.",
+        "link_label": "Gizlinlik syýasaty",
+        "link": "/privacy-policy"
+      },
+      "todo": {
+        "title": "Entek etmedik işlerimiz",
+        "items": [
+          "Garaşsyz aralaşma synagy V1-den öň geçiriler.",
+          "Ätiýaçlyk nusga almak we dikeltmek boýunça türgenleşik işe girizilmezden öň tamamlanar.",
+          "Bizde hiç hili howpsuzlyk sertifikaty ýok; bolmadyk sertifikaty bardyr öýdüp aýtmaýarys."
+        ]
+      },
+      "cta": {
+        "title": "Soragyňyz barmy?",
+        "text": "Howpsuzlyk we maglumatlary işlemek baradaky soraglaryňyzy ýazyň, jogap bereris.",
+        "button": "Biz bilen habarlaşyň",
+        "url": "/contact-us?urun=erp#demo"
+      }
+    },
+    "about_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Stambul · iki esaslandyryjy",
+          "title": "Gaýtalanýan işi agentlere, karary adama goýýan ERP döredýäris",
+          "subtitle": "AgotaSoft Türkiýäniň kiçi we orta kärhanalary üçin AI esasly ERP işläp düzýän iki adamlyk topar. Goşmaça önümlerimizi şol bir ERP-niň modullary hökmünde taslaýarys; olaryň käbiri eýýäm elýeterli.",
+          "cta_primary": "Biz bilen habarlaşyň",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Topar bilen tanyşyň",
+          "cta_secondary_url": "/team"
+        },
+        {
+          "type": "facts",
+          "eyebrow": "Gysgaça",
+          "title": "AgotaSoft barada bilmeli zatlar",
+          "rows": [
+            {
+              "label": "Ýerleşýän ýeri",
+              "value": "Stambul, Üsküdar"
+            },
+            {
+              "label": "Topar",
+              "value": "Iki adam: esaslandyryjy we esaslandyryjy hyzmatdaş"
+            },
+            {
+              "label": "Esasy önüm",
+              "value": "AgotaSoft ERP · pilot tapgyrynda, V1 Mart 2027"
+            },
+            {
+              "label": "Elýeterli önümler",
+              "value": "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim"
+            },
+            {
+              "label": "Ýakynda",
+              "value": "CRM, LMS, Mobil ştrih-kod ulgamy we ERP modullary"
+            },
+            {
+              "label": "Salgylanmalar",
+              "value": "Üç sany ýörite programma taslamasy (AgotaSoft ERP däl)"
+            },
+            {
+              "label": "Töleg",
+              "value": "Häzir töleg almaýarys"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "eyebrow": "Nähili işleýäris",
+          "title": "Dört düzgün",
+          "soft": true,
+          "items": [
+            {
+              "icon": "fas fa-user-check",
+              "title": "Ilki tassyklama",
+              "text": "Agentler taýýarlaýar, ygtyýarly adam tassyklaýar. Tassyklamasyz bir setir hem ýazylmaýar."
+            },
+            {
+              "icon": "fas fa-scale-balanced",
+              "title": "Bar zady ýazýarys",
+              "text": "Saýtda diňe işleýän zady beýan edýäris. Işlenip düzülýänler pilot, ýakynda ýa-da ýol kartasy belgisi bilen görkezilýär."
+            },
+            {
+              "icon": "fas fa-comments",
+              "title": "Göni aragatnaşyk",
+              "text": "Arada satuw topary ýok; soraglaryňyza esaslandyryjylar jogap berýär."
+            },
+            {
+              "icon": "fas fa-cubes",
+              "title": "Bir özen",
+              "text": "Dargynyk programmalaryň ýerine bir ERP we onuň modullary: umumy maglumat, umumy hukuklar, bir giriş."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Gatnaşýan startap maksatnamalarymyz",
+          "text": "Bu maksatnamalara gatnaşmak önümlerimiziň tassyklanandygyny ýa-da hyzmatdaşlygyň baglaşylandygyny aňlatmaýar.",
+          "items": [
+            "Claude for Startups (Anthropic)",
+            "ElevenLabs",
+            "Cloudflare for Startups",
+            "AWS (ýakynda)"
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Dowamy",
+          "title": "Has ýakyndan serediň",
+          "items": [
+            {
+              "eyebrow": "Önüm",
+              "title": "AgotaSoft ERP",
+              "text": "V1-iň çägi, agentler, ekranlar we ýol kartasy.",
+              "url": "/erp",
+              "link_label": "ERP sahypasy"
+            },
+            {
+              "eyebrow": "Ynam",
+              "title": "Howpsuzlyk we KVKK",
+              "text": "Maglumatlaryň nähili goralýandygy we entek etmedik işlerimiz.",
+              "url": "/guvenlik",
+              "link_label": "Howpsuzlyk sahypasy"
+            },
+            {
+              "eyebrow": "Işler",
+              "title": "Salgylanmalar",
+              "text": "Işläp düzen ýörite programma taslamalarymyz.",
+              "url": "/portfolio",
+              "link_label": "Salgylanmalar"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Soragyňyz barmy?",
+          "text": "Önüm, irki elýeterlilik ýa-da ýörite taslama barada ýazyň; esaslandyryjylar jogap berer.",
+          "button": "Biz bilen habarlaşyň",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "service_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "ERP özeni + modullar + taýýar önümler",
+          "title": "Bir özen, zerurlyga görä giňeýän önümler",
+          "subtitle": "AgotaSoft ERP özendir; modullar onuň üstünde gurulýar. Mundan başga-da, häzir ulanyp boljak taýýar önümlerimiz we ýörite programma hyzmatymyz bar.",
+          "cta_primary": "Zerurlygyňyzy ýazyň",
+          "cta_primary_url": "/contact-us",
+          "cta_secondary": "Doly katalog",
+          "cta_secondary_url": "/solutions"
+        },
+        {
+          "type": "links",
+          "eyebrow": "Dört ugur",
+          "title": "Näme hödürleýäris",
+          "items": [
+            {
+              "eyebrow": "Özen",
+              "tag": "Pilot",
+              "title": "AgotaSoft ERP",
+              "text": "Satuw, ätiýaçlyk, satyn alyş, bank we buhgalteriýa bir ulgamda; gaýtalanýan işleri agentler taýýarlaýar.",
+              "url": "/erp",
+              "link_label": "ERP bilen tanyşyň"
+            },
+            {
+              "eyebrow": "Modullar",
+              "tag": "Ýakynda",
+              "title": "ERP modullary",
+              "text": "Bank, töleg ýygnamak, teklipler, ammar, aýlyk hasaplamasy we beýlekiler: şol bir maglumat bilen işleýän goşmaça modullar.",
+              "url": "/solutions",
+              "link_label": "Katalogda görüň"
+            },
+            {
+              "eyebrow": "Taýýar önümler",
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "Häzir ulanyp bolýanlar",
+              "text": "Ön Muhasebe, Kârlılık.NET, QR Menü we beýlekiler; bahasy açyk, demo ýa-da synag döwri bilen.",
+              "url": "/pricing",
+              "link_label": "Bahalara serediň"
+            },
+            {
+              "eyebrow": "Hyzmat",
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "Ýörite programma we korporatiw web sahypa",
+              "text": "Kompaniýaňyz üçin ýörite programma ýa-da dolandyryş panelli korporatiw saýt.",
+              "url": "/kurumsal-website",
+              "link_label": "Korporatiw web sahypa"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Elýeterli",
+          "title": "Häzir ulanyp boljak önümler",
+          "soft": true,
+          "items": [
+            {
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "AgotaSoft Ön Muhasebe",
+              "text": "Köp walýuta, ştrih-kod bilen satuw; iOS programmasy we web paneli.",
+              "url": "/pre-accounting",
+              "link_label": "Önüm bilen tanyşyň"
+            },
+            {
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "Kârlılık.NET",
+              "text": "Marketpleýs satyjylary üçin komissiýa, eltip bermek we mahabat çykdajylary aýrylan arassa girdeji.",
+              "url": "/karlilik",
+              "link_label": "Önüm bilen tanyşyň"
+            },
+            {
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "AgotaSoft QR Menü",
+              "text": "QR menýu, stoldan sargyt, aşhana ekrany we stol hasaby.",
+              "url": "/adisyon-qr",
+              "link_label": "Önüm bilen tanyşyň"
+            },
+            {
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "Cepte Ne Var",
+              "text": "WhatsApp arkaly çykdajy we býudjet kömekçisi.",
+              "url": "https://ceptenevar.com",
+              "link_label": "ceptenevar.com"
+            },
+            {
+              "tag": "Beta",
+              "title": "Görevim Ne",
+              "text": "Habarlaşyk programmasyndan tabşyryk dolandyryşy.",
+              "url": "https://gorevimne.com",
+              "link_label": "gorevimne.com"
+            },
+            {
+              "tag": "Elýeterli",
+              "done": true,
+              "title": "Planlayalim",
+              "text": "Senenama, onlaýn ýazylyş we müşderi depderi bir programmada.",
+              "url": "https://planlayalim.com",
+              "link_label": "planlayalim.com"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "eyebrow": "Ýakynda",
+          "title": "Taýýarlanýanlar",
+          "items": [
+            {
+              "tag": "Ýakynda",
+              "title": "AgotaSoft CRM",
+              "text": "Müşderiler, mümkinçilikler we satuw akymy; ERP-däki kontragent kartasy bilen şol bir maglumatda.",
+              "url": "/crm",
+              "link_label": "Meýilnama serediň"
+            },
+            {
+              "tag": "Ýakynda",
+              "title": "AgotaSoft LMS",
+              "text": "Korporatiw okuw, synaglar we ösüşi yzarlamak.",
+              "url": "/lms",
+              "link_label": "Meýilnama serediň"
+            },
+            {
+              "tag": "Ýakynda",
+              "title": "Mobil ştrih-kod ulgamy",
+              "text": "Telefon bilen inwentarizasiýa; tapawut ERP-de tassyklama düşýär.",
+              "url": "/mobil-barkod",
+              "link_label": "Meýilnama serediň"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Başlangyç",
+          "title": "Nähili başlaýarys",
+          "items": [
+            {
+              "title": "Ýazyň",
+              "text": "Zerurlygyňyzy we ulanýan programmaňyzy aragatnaşyk formy arkaly iberiň."
+            },
+            {
+              "title": "Gürrüňdeş bolalyň",
+              "text": "Esaslandyryjylar bilen gysga gürrüňde haýsy önümiň size laýykdygyny bilelikde kesgitläris."
+            },
+            {
+              "title": "Başlalyň",
+              "text": "Elýeterli önümleriň köpüsinde demo ýa-da synag döwri bar; ERP üçin sizi pilot nobatyna goşarys."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Haýsysynyň size laýykdygyny bilmeýärsiňizmi?",
+          "text": "Gysgaça ýazyň, dogry önümi bilelikde saýlalyň. Häzir töleg almaýarys.",
+          "button": "Biz bilen habarlaşyň",
+          "url": "/contact-us"
+        }
+      ]
+    },
+    "crm_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Ýakynda · senesi entek belli däl",
+          "title": "Müşderi bilen baglanyşykly ähli zat ERP-däki kontragent kartasynyň ýanynda",
+          "subtitle": "AgotaSoft CRM müşderileri, mümkinçilikleri we satuw akymyny ERP bilen şol bir maglumatda saklamak üçin taslanýar. Entek elýeterli däl; ilkinji ulanyjylar üçin garaşylýanlaryň sanawy açyk.",
+          "cta_primary": "Garaşylýanlaryň sanawyna ýazylyň",
+          "cta_primary_url": "/contact-us?urun=crm#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Meýilleşdirilýän çäk",
+          "title": "Ilkinji wersiýa üçin pikirlerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Müşderi we kontakt kartalary",
+              "text": "ERP-däki kontragent kartasy bilen umumy ýazgy; şol bir müşderi iki gezek açylmaýar."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Mümkinçilikler we satuw akymy",
+              "text": "Teklipleri tapgyrlar boýunça yzarlamak, garaşylýan mukdar we sene."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Teklipden sargyda",
+              "text": "Tassyklanan teklip ERP-de sargyda öwrülýär; maglumat göçürilmeýär."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Hereketler we tabşyryklar",
+              "text": "Jaňlar, duşuşyklar we ýatlatmalar müşderi kartasynda."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Galyndy görünýär",
+              "text": "Satuw wekili müşderiniň açyk galyndysyny we töleg möhletini görýär."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Satuw hasabatlary",
+              "text": "Akymyň gymmaty, ýeňiş derejesi we satuw wekilleri boýunça jemleme."
+            }
+          ],
+          "note": "Çäk pilot ulanyjylar bilen bilelikde takyklanar. Bu ýerde ýazylanlar wada däl, meýilnama."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Näme üçin ERP bilen bilelikde",
+          "title": "Aýry CRM-de ýitýän üç zat",
+          "text": "Aýry CRM-de şol bir müşderi iki gezek açylýar, galyndy görünmeýär, teklip sargyda öwrülende maglumat göçürilýär. AgotaSoft CRM ERP-däki kontragent, teklip we töleg ýygnamak maglumatlaryny göni ulanar ýaly taslanýar.",
+          "bullets": [
+            "Bir müşderi ýazgysy",
+            "Satuw wekili açyk galyndyny görýär",
+            "Tassyklanan teklip ERP-de sargyda öwrülýär"
+          ],
+          "aside_title": "Ýagdaýy",
+          "aside": [
+            {
+              "label": "Ýagdaýy",
+              "value": "Ýakynda"
+            },
+            {
+              "label": "Senesi",
+              "value": "Entek belli däl"
+            },
+            {
+              "label": "Baglanyşykly önüm",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Bahasy",
+              "value": "Yglan edilmedi; häzir töleg almaýarys"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Köp berilýän soraglar",
+          "items": [
+            {
+              "q": "Haçan elýeterli bolar?",
+              "a": "Sene bermeýäris. Ilki AgotaSoft ERP V1 (Mart 2027) çykar. Garaşylýanlaryň sanawyndakylara ilki biz habar bereris."
+            },
+            {
+              "q": "CRM-i ERP-siz ulanyp bilermikäm?",
+              "a": "Entek karar bermedik. Taslama ERP bilen umumy maglumata esaslanýar; aýry ulanmagy pilot pikirlerine görä seljereris."
+            },
+            {
+              "q": "Häzirki müşderi sanawymy geçirip bilermikäm?",
+              "a": "Excel ýa-da CSV arkaly müşderileri we kontaktlary import etmek meýilleşdirilýär. Jikme-jiklikler çykjak wagtyna ýakyn takyklanar."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Ilkinji ulanyjylaryň biri boluň",
+          "text": "Garaşylýanlaryň sanawyna ýazylyň; meýilnama takyklandygyça size habar bereris.",
+          "button": "Garaşylýanlaryň sanawyna ýazylyň",
+          "url": "/contact-us?urun=crm#demo"
+        }
+      ]
+    },
+    "lms_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Ýakynda · senesi entek belli däl",
+          "title": "Korporatiw okuwy bir ýerden meýilleşdiriň we ölçäň",
+          "subtitle": "AgotaSoft LMS sapaklary, synaglary we ösüşi yzarlamagy bir ýerde jemlemek üçin taslanýar. Entek elýeterli däl; garaşylýanlaryň sanawy açyk.",
+          "cta_primary": "Garaşylýanlaryň sanawyna ýazylyň",
+          "cta_primary_url": "/contact-us?urun=lms#demo",
+          "cta_secondary": "Beýleki önümler",
+          "cta_secondary_url": "/service"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Meýilleşdirilýän çäk",
+          "title": "Ilkinji wersiýa üçin pikirlerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Sapaklar we mazmun",
+              "text": "Wideo, resminamalar we sapak tertibi; mazmunyň yzygiderliligini özüňiz kesgitleýärsiňiz."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Onlaýn synag",
+              "text": "Soraglar binýady, wagt çägi we awtomatik bahalandyrma."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Okuw meýilnamasy",
+              "text": "Rola ýa-da bölüme görä hökmany okuwlary bellemek."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Öňegidiş hasabatlary",
+              "text": "Kim haýsy okuwy tamamlady, kimde näme galdy."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Sertifikat",
+              "text": "Okuwy tamamlana awtomatik resminama."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Telefondan elýeterlilik",
+              "text": "Aýry programma gerek däl, telefonda brauzer arkaly işleýär."
+            }
+          ],
+          "note": "Çäk pilot ulanyjylar bilen bilelikde takyklanar. Bu ýerde ýazylanlar wada däl, meýilnama."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Kimler üçin",
+          "title": "Okuwy Excel-de we e-poçtada yzarlaýan toparlar üçin",
+          "text": "Hökmany okuwlary, täze işgärleri uýgunlaşdyrmagy we içki synaglary dargynyk faýllar bilen alyp barýan kärhanalar üçin bir ýer taýýarlaýarys.",
+          "bullets": [
+            "Adam resurslary we okuw jogapkärleri",
+            "Şahamçalarda ýa-da meýdanda işleýän toparlar",
+            "Täze işgärleri uýgunlaşdyrmak"
+          ],
+          "aside_title": "Ýagdaýy",
+          "aside": [
+            {
+              "label": "Ýagdaýy",
+              "value": "Ýakynda"
+            },
+            {
+              "label": "Senesi",
+              "value": "Entek belli däl"
+            },
+            {
+              "label": "Bahasy",
+              "value": "Yglan edilmedi; häzir töleg almaýarys"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Köp berilýän soraglar",
+          "items": [
+            {
+              "q": "Haçan elýeterli bolar?",
+              "a": "Sene bermeýäris. Garaşylýanlaryň sanawyndakylara ilki biz habar bereris."
+            },
+            {
+              "q": "AgotaSoft ERP bilen baglanyşygy bolarmy?",
+              "a": "Işgärleriň sanawyny ERP-den almagy göz öňünde tutýarys; LMS-iň aýratyn hem ulanylyp bilinmegini isleýäris."
+            },
+            {
+              "q": "Häzirki okuw mazmunymy ýükläp bilermikäm?",
+              "a": "Wideo we resminama ýüklemek meýilleşdirilýär. SCORM goldawy barada entek karar berilmedi."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Ilkinji ulanyjylaryň biri boluň",
+          "text": "Garaşylýanlaryň sanawyna ýazylyň; meýilnama takyklandygyça size habar bereris.",
+          "button": "Garaşylýanlaryň sanawyna ýazylyň",
+          "url": "/contact-us?urun=lms#demo"
+        }
+      ]
+    },
+    "barkod_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Ýakynda · ERP moduly",
+          "title": "Telefon bilen inwentarizasiýa, ERP-däki ätiýaçlyk bilen şol bir maglumatda",
+          "subtitle": "Mobil ştrih-kod ulgamy ammarda we dükanda inwentarizasiýany, girdeji-çykdajy hereketlerini we geçirimi telefonyň kamerasy bilen etmek üçin taslanýar. AgotaSoft ERP-niň ätiýaçlyk maglumatlary bilen işlär.",
+          "cta_primary": "Garaşylýanlaryň sanawyna ýazylyň",
+          "cta_primary_url": "/contact-us?urun=mobil-barkod#demo",
+          "cta_secondary": "AgotaSoft ERP",
+          "cta_secondary_url": "/erp"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Meýilleşdirilýän çäk",
+          "title": "Ilkinji wersiýa üçin pikirlerimiz",
+          "numbered": true,
+          "items": [
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Kamera bilen okamak",
+              "text": "Aýry okaýjy enjamsyz, telefonyň kamerasy bilen ştrih-kod we QR okamak."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Inwentarizasiýa",
+              "text": "Inwentarizasiýa resminamasy, tekjeler boýunça sanamak we tapawutlaryň sanawy."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Kabul etmek, iberiş, geçirim",
+              "text": "Haryt kabul etmek, iberiş we ammarlaryň arasynda geçirim."
+            },
+            {
+              "status": "Meýilleşdirilýär",
+              "title": "Haryt barada maglumat",
+              "text": "Okalan harydyň galyndysy, bahasy we tekjedäki ýeri."
+            }
+          ],
+          "note": "Çäk pilot ulanyjylar bilen bilelikde takyklanar. Bu ýerde ýazylanlar wada däl, meýilnama."
+        },
+        {
+          "type": "split",
+          "eyebrow": "Tassyklama ýörelgesi",
+          "title": "Inwentarizasiýa tapawudy ätiýaçlygy öz-özünden üýtgetmeýär",
+          "text": "Inwentarizasiýanyň netijesi düzediş teklibi hökmünde ERP-de tassyklama nobatyna düşýär. Ygtyýarly adam tapawudy görüp tassyklandan soň ätiýaçlyk ýazgysy döreýär; her amal kimiň tassyklandygy bilen ýazylýar.",
+          "bullets": [
+            "Tapawutlaryň sanawy ilki barlanýar",
+            "Tassyklanandan soň düzediş resminamasy döreýär",
+            "Gerek bolsa ters ýazgy bilen yzyna alynýar"
+          ],
+          "aside_title": "Ýagdaýy",
+          "aside": [
+            {
+              "label": "Ýagdaýy",
+              "value": "Ýakynda"
+            },
+            {
+              "label": "Senesi",
+              "value": "Entek belli däl"
+            },
+            {
+              "label": "Baglanyşykly önüm",
+              "value": "AgotaSoft ERP (pilot)"
+            },
+            {
+              "label": "Bahasy",
+              "value": "Yglan edilmedi; häzir töleg almaýarys"
+            }
+          ],
+          "soft": true
+        },
+        {
+          "type": "faq",
+          "title": "Köp berilýän soraglar",
+          "items": [
+            {
+              "q": "Aýry ştrih-kod okaýjy gerek bolarmy?",
+              "a": "Meýilnama telefonyň kamerasy bilen okamak. Bluetooth okaýjy goldawyny soňra seljereris."
+            },
+            {
+              "q": "Haçan elýeterli bolar?",
+              "a": "Sene bermeýäris; AgotaSoft ERP V1-den soň geler."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Inwentarizasiýany henizem kagyz bilen geçirýärsiňizmi?",
+          "text": "Garaşylýanlaryň sanawyna ýazylyň; ilkinji synaglar üçin siz bilen habarlaşarys.",
+          "button": "Garaşylýanlaryň sanawyna ýazylyň",
+          "url": "/contact-us?urun=mobil-barkod#demo"
+        }
+      ]
+    },
+    "web_ai": {
+      "blocks": [
+        {
+          "type": "hero",
+          "badge": "Elýeterli · hyzmat",
+          "title": "Dolandyryş panelli, çalt we gözleg ulgamlarynda tapylýan korporatiw saýt",
+          "subtitle": "Kompaniýaňyz üçin ýörite taslanan, mazmunyny özüňiz täzeläp bilýän web sahypasyny gurýarys. Bu saýt hem şol gurluş bilen işleýär.",
+          "cta_primary": "Teklip soraň",
+          "cta_primary_url": "/contact-us?urun=kurumsal-website#demo",
+          "cta_secondary": "Mysal taslama",
+          "cta_secondary_url": "/portfolio/simad-brode"
+        },
+        {
+          "type": "features",
+          "eyebrow": "Näme girýär",
+          "title": "Korporatiw saýtda bolmaly zatlar",
+          "items": [
+            {
+              "icon": "fas fa-pen-ruler",
+              "title": "Size ýörite dizaýn",
+              "text": "Taýýar şablon däl; brendiňize we mazmunyňyza görä taslanýar."
+            },
+            {
+              "icon": "fas fa-sliders",
+              "title": "Dolandyryş paneli",
+              "text": "Sahypalary, önümleri, topary we soraglary kod bilmezden täzeleýärsiňiz."
+            },
+            {
+              "icon": "fas fa-language",
+              "title": "Köp dilli gurluş",
+              "text": "Her dil öz salgysynda; agotasoft.com bäş dilde elýeterli."
+            },
+            {
+              "icon": "fas fa-magnifying-glass",
+              "title": "Gözleg ulgamlary üçin esaslar",
+              "text": "Saýt kartasy, dil belgileri, gurluşly maglumatlar we çalt açylýan sahypalar."
+            },
+            {
+              "icon": "fas fa-envelope-open-text",
+              "title": "Aragatnaşyk formy",
+              "text": "E-poçta habarnamasy we hyýanatçylykly ulanyşa garşy çäk bilen."
+            },
+            {
+              "icon": "fas fa-server",
+              "title": "Işe girizmekde goldaw",
+              "text": "Domen, hosting we Cloudflare sazlamalarynda kömek."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Iş tertibi",
+          "title": "Üç ädimde işe girizmek",
+          "soft": true,
+          "items": [
+            {
+              "title": "Öwrenmek",
+              "text": "Maksadyňyzy, sahypalary we mazmuny bilelikde kesgitleýäris."
+            },
+            {
+              "title": "Dizaýn",
+              "text": "Baş sahypanyň we içki sahypalaryň dizaýnyny tassyklamaňyza hödürleýäris."
+            },
+            {
+              "title": "Işläp düzmek we işe girizmek",
+              "text": "Saýty gurýarys, mazmuny ýerleşdirýäris we işe girizýäris; paneli nähili ulanmalydygyny görkezýäris."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "Mysal",
+          "title": "agotasoft.com nähili gurlan",
+          "text": "Sahypalar öňünden döredilip, statik görnüşde ýerleşdirilýär; mazmun PHP we MySQL bilen işleýän dolandyryş panelinden gelýär.",
+          "bullets": [
+            "Statik sahypalar: çalt açylýar, hüjüm üçin gowşak ýerleri az",
+            "Mazmun panelden, çap etmek bir basyşda",
+            "Bäş dil, her dil öz salgysynda"
+          ],
+          "link": "/portfolio/simad-brode",
+          "link_label": "Şimad Brode taslamasyna serediň"
+        },
+        {
+          "type": "faq",
+          "title": "Köp berilýän soraglar",
+          "items": [
+            {
+              "q": "Bahasy näçe?",
+              "a": "Işiň göwrümine bagly. Zerurlygyňyzy ýazyň, teklip taýýarlarys. Häzir onlaýn töleg almaýarys."
+            },
+            {
+              "q": "Näçe wagt alýar?",
+              "a": "Sahypalaryň sanyna we mazmunyň taýýardygyna bagly. Teklip bilen bilelikde iş tertibiniň möhletlerini bereris."
+            },
+            {
+              "q": "Saýty soňra özüm täzeläp bilermikäm?",
+              "a": "Hawa. Tekst, suratlar, topar, soraglar ýaly mazmuny dolandyryş panelinden üýtgedip bilersiňiz."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Saýtyňyzy täzelemek isleýärsiňizmi?",
+          "text": "Häzirki saýtyňyzy we maksadyňyzy ýazyň, teklip taýýarlarys.",
+          "button": "Teklip soraň",
+          "url": "/contact-us?urun=kurumsal-website#demo"
+        }
+      ]
     }
   },
   "seo": {
@@ -2475,8 +4069,8 @@
   "partners_heading": "Tehnologiýa hyzmatdaşlarymyz we hemaýatkärlerimiz",
   "testimonials_heading": "Müşderilerimiziň AgotaSoft hakyndaky pikirleri",
   "footer": {
-    "about": "Işiňizi ösdürýän emeli intellekt esasly ERP platformasy. Önümçilik we söwda kompaniýalarynyň sanly özgertmesine goldaw berýäris.",
-    "about_alt": "AgotaSoft — işewürligiň ösüşini çaltlandyrýan döwrebap ERP platformasy. Maliýe, ammar we amallaryňyzy bir ulgamda birleşdirýäris.",
+    "about": "AgotaSoft Türkiýedäki kiçi we orta kärhanalar üçin AI esasly ERP döredýär. ERP pilot tapgyrynda; V1 2027-nji ýylyň mart aýynda çykar.",
+    "about_alt": "AgotaSoft ERP-de agentler taýýarlaýar, siz tassyklaýarsyňyz. Aýratyn önümlerimiz şol bir ERP-iň modullarydyr.",
     "col1_title": "Kompaniýa",
     "col1_links": [
       {

@@ -10,31 +10,86 @@
 			1600
 		]
 	},
-	"/images/about/Benefits.png": {
-		"w": 2517,
-		"h": 1069,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1600
-		]
-	},
-	"/images/about/DashboardTR.png": {
-		"w": 2531,
-		"h": 1283,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1600
-		]
-	},
 	"/images/agotasoft-logo.png": {
 		"w": 1706,
 		"h": 975,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/ay-sonu.png": {
+		"w": 2880,
+		"h": 1720,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/banka.png": {
+		"w": 2880,
+		"h": 1720,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/gelen-kutusu.png": {
+		"w": 2880,
+		"h": 1720,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/genel-bakis.png": {
+		"w": 2880,
+		"h": 1720,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/musavir.png": {
+		"w": 2880,
+		"h": 2048,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1600
+		]
+	},
+	"/images/ai/onaylar-mobil.png": {
+		"w": 1170,
+		"h": 2439,
+		"widths": [
+			160,
+			480,
+			720,
+			960,
+			1170
+		]
+	},
+	"/images/ai/sor.png": {
+		"w": 2880,
+		"h": 1720,
 		"widths": [
 			160,
 			480,
@@ -54,39 +109,6 @@
 	"/images/og-default.png": {
 		"w": 1200,
 		"h": 630,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
-	"/images/portfolio/ozsim-iplik.png": {
-		"w": 1200,
-		"h": 800,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
-	"/images/portfolio/ronex-tekstil.png": {
-		"w": 1200,
-		"h": 800,
-		"widths": [
-			160,
-			480,
-			720,
-			960,
-			1200
-		]
-	},
-	"/images/portfolio/simad-brode.png": {
-		"w": 1200,
-		"h": 800,
 		"widths": [
 			160,
 			480,

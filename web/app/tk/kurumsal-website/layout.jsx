@@ -3,24 +3,15 @@ import Header from "@/components/home/home-one/header/multi-page";
 import { buildAlternates } from "@/lib/i18n/config";
 
 export const metadata = {
-	title: "AgotaSoft Korporatiw web sahypa | AgotaSoft",
-	description: "Professional korporatiw web sahypa dizaýny we ösdürilmesi. Uýgunlaşykly, SEO-a laýyk, dolandyryş paneli bilen çözgütler.",
+	title: "Korporatiw web sahypa | Dolandyryş panelli, köp dilli korporatiw saýt",
+	description: "Size ýörite dizaýn, dolandyryş paneli, köp dilli gurluş we gözleg ulgamlary üçin esaslar bilen korporatiw web sahypa. Teklip üçin ýazyň.",
 	author: "AgotaSoft",
 	alternates: buildAlternates("/kurumsal-website", "tk"),
-	openGraph: {
-		title: "AgotaSoft Korporatiw web sahypa",
-		description: "Professional korporatiw web sahypa dizaýny we ösdürilmesi. Uýgunlaşykly, SEO-a laýyk, dolandyryş paneli bilen çözgütler.",
-		type: "website",
-		url: "https://agotasoft.com/tk/kurumsal-website",
-	},
-	twitter: {
-		card: "summary_large_image",
-		title: "AgotaSoft Korporatiw web sahypa",
-		description: "Professional korporatiw web sahypa dizaýny we ösdürilmesi. Uýgunlaşykly, SEO-a laýyk, dolandyryş paneli bilen çözgütler.",
-	},
+	openGraph: { title: "Korporatiw web sahypa | Dolandyryş panelli, köp dilli korporatiw saýt", description: "Size ýörite dizaýn, dolandyryş paneli, köp dilli gurluş we gözleg ulgamlary üçin esaslar bilen korporatiw web sahypa. Teklip üçin ýazyň.", type: "website", url: "https://agotasoft.com/tk/kurumsal-website" },
+	twitter: { card: "summary_large_image", title: "Korporatiw web sahypa | Dolandyryş panelli, köp dilli korporatiw saýt", description: "Size ýörite dizaýn, dolandyryş paneli, köp dilli gurluş we gözleg ulgamlary üçin esaslar bilen korporatiw web sahypa. Teklip üçin ýazyň." },
 };
 
-function CorporateWebsiteLayout({ children }) {
+function PageLayout({ children }) {
 	return (
 		<>
 			<Header />
@@ -30,4 +21,4 @@ function CorporateWebsiteLayout({ children }) {
 	);
 }
 
-export default CorporateWebsiteLayout;
+export default PageLayout;
