@@ -26,7 +26,6 @@ export const pages = {
 				title: "AgotaSoft barada bilmeli zatlar",
 				rows: [
 					{ label: "Ýerleşýän ýeri", value: "Stambul, Üsküdar" },
-					{ label: "Topar", value: "Iki adam: esaslandyryjy we esaslandyryjy hyzmatdaş" },
 					{ label: "Esasy önüm", value: "AgotaSoft ERP · pilot tapgyrynda, V1 Mart 2027" },
 					{ label: "Elýeterli önümler", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Ýakynda", value: "CRM, LMS, Mobil ştrih-kod ulgamy we ERP modullary" },

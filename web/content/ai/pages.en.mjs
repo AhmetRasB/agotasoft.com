@@ -26,7 +26,6 @@ export const pages = {
 				title: "What to know about AgotaSoft",
 				rows: [
 					{ label: "Location", value: "Üsküdar, Istanbul" },
-					{ label: "Team", value: "Two people: founder and co-founder" },
 					{ label: "Main product", value: "AgotaSoft ERP · in pilot, V1 March 2027" },
 					{ label: "Live products", value: "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Coming soon", value: "CRM, LMS, Mobile Barcode and ERP modules" },

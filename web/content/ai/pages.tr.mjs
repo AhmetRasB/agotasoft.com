@@ -26,7 +26,6 @@ export const pages = {
 				title: "AgotaSoft hakkında bilmeniz gerekenler",
 				rows: [
 					{ label: "Konum", value: "İstanbul, Üsküdar" },
-					{ label: "Ekip", value: "İki kişi: kurucu ve ortak kurucu" },
 					{ label: "Ana ürün", value: "AgotaSoft ERP · pilot aşamasında, V1 Mart 2027" },
 					{ label: "Yayındaki ürünler", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Yakında", value: "CRM, LMS, Mobil Barkod ve ERP modülleri" },

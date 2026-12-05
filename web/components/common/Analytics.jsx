@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useLocale } from "@/hooks/useLocale";
 import {
-	GTM_ID,
+	TRACKING_ENABLED,
 	captureAttribution,
 	getConsent,
-	loadGtm,
+	loadTracking,
 	pushEvent,
 	setConsentDefault,
 	setConsentMode,
@@ -82,13 +82,13 @@ export default function Analytics() {
 	const [open, setOpen] = useState(false);
 
 	useEffect(() => {
-		if (!GTM_ID) return undefined;
+		if (!TRACKING_ENABLED) return undefined;
 		setConsentDefault();
 		captureAttribution();
 		const stored = getConsent();
 		if (stored?.granted) {
 			setConsentMode(true);
-			loadGtm();
+			loadTracking();
 		} else if (!stored) {
 			setOpen(true);
 		}
@@ -98,7 +98,7 @@ export default function Analytics() {
 	}, []);
 
 	useEffect(() => {
-		if (!GTM_ID) return;
+		if (!TRACKING_ENABLED) return;
 		const item = viewItemFor(pathname);
 		if (item) pushEvent("view_item", { ecommerce: { items: [item] } });
 	}, [pathname]);
@@ -109,14 +109,14 @@ export default function Analytics() {
 		setConsentMode(granted);
 		setOpen(false);
 		if (granted) {
-			loadGtm();
+			loadTracking();
 		} else if (wasGranted) {
 			// tags already running in this page: reload so they are gone, not just paused
 			window.location.reload();
 		}
 	}
 
-	if (!GTM_ID || !open) return null;
+	if (!TRACKING_ENABLED || !open) return null;
 
 	return (
 		<div className="agf-consent" role="dialog" aria-label={copy.label}>
@@ -140,7 +140,7 @@ export default function Analytics() {
 export function ConsentLink() {
 	const locale = useLocale();
 	const copy = COPY[locale] || COPY.tr;
-	if (!GTM_ID) return null;
+	if (!TRACKING_ENABLED) return null;
 	return (
 		<button type="button" className="agf-linkbtn" onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}>
 			{copy.label}

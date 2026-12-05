@@ -26,7 +26,6 @@ export const pages = {
 				title: "AgotaSoft haqida bilishingiz kerak bo'lganlar",
 				rows: [
 					{ label: "Manzil", value: "Istanbul, Usküdar" },
-					{ label: "Jamoa", value: "Ikki kishi: asoschi va hammuassis" },
 					{ label: "Asosiy mahsulot", value: "AgotaSoft ERP · pilot bosqichida, V1 2027-yil mart" },
 					{ label: "Ishga tushirilgan mahsulotlar", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta), Planlayalim" },
 					{ label: "Tez orada", value: "CRM, LMS, Mobil Barkod va ERP modullari" },

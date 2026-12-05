@@ -26,7 +26,6 @@ export const pages = {
 				title: "Что нужно знать об AgotaSoft",
 				rows: [
 					{ label: "Где мы", value: "Стамбул, Ускюдар" },
-					{ label: "Команда", value: "Два человека: основатель и сооснователь" },
 					{ label: "Основной продукт", value: "AgotaSoft ERP · на этапе пилота, V1 в марте 2027" },
 					{ label: "Доступные продукты", value: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (бета), Planlayalim" },
 					{ label: "Скоро", value: "CRM, LMS, Мобильный штрихкод и модули ERP" },
