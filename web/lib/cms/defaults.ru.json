@@ -664,31 +664,31 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Текстильное производство · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Индивидуальный программный проект · Расчёты, склад и продажи по штрихкоду",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Индивидуальный программный проект",
       "date": "Текущий проект",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil управляет планированием производства, складским учётом и закупками на единой платформе AgotaSoft ERP. Интеграция расширена до учёта контрагентов и финансовой отчётности."
+      "overview": "Для Ronex Tekstil мы разработали и поддерживаем отдельное приложение для учёта расчётов с контрагентами, склада и продаж по штрихкоду. Это не AgotaSoft ERP."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Текстильная вышивка · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Индивидуальный программный проект · Сайт с каталогом и запросом предложения",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Индивидуальный программный проект",
       "date": "Текущий проект",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode перевела в цифровой формат управление поставщиками, отслеживание заказов и производственную отчётность с помощью AgotaSoft ERP, получив полную видимость процессов в производстве текстильной вышивки."
+      "overview": "Для Şimad Brode мы сделали сайт с каталогом образцов и формой запроса коммерческого предложения. Это не AgotaSoft ERP."
     },
     {
       "title": "Özsim İplik",
@@ -699,7 +699,7 @@
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "Настройка и интеграция e-commerce",
+      "services": "Индивидуальный программный проект",
       "date": "Текущий проект",
       "website": "https://ozsimiplik.com",
       "overview": "Мы сопровождаем цифровую трансформацию Özsim İplik из офлайн-магазина в интернет-магазин: настройка инфраструктуры электронной коммерции, ведение рекламных кабинетов (Google/Meta) и интеграция онлайн-оплаты — теперь магазин может продавать через интернет."
@@ -923,7 +923,7 @@
       "hero_subtitle": "Управляйте складом, финансами, планированием производства, закупками и кадрами в единой интегрированной системе. Повышайте эффективность, снижайте затраты и ускоряйте рост.",
       "cta_primary": "Запросить демо",
       "cta_secondary": "Смотреть возможности",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "Модули и возможности ERP",
       "modules_subtitle": "Комплексное ERP-решение, охватывающее все процессы вашего бизнеса",
       "modules": [
@@ -1015,7 +1015,7 @@
       ],
       "showcase_title": "Преимущества, которые вы получите с ERP-системой",
       "showcase_text": "Оптимизируйте все процессы бизнеса и опережайте конкурентов с AgotaSoft ERP.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "Начните внедрение ERP-системы уже сегодня",
       "cta_text": "Откройте для себя возможности AgotaSoft ERP с 30-дневным бесплатным пробным периодом. Внедрение и обучение включены.",

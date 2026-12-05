@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { LOCALES, LOCALE_LABELS, DEFAULT_LOCALE } from "@/lib/i18n/config";
+import { LOCALES, LOCALE_LABELS, DEFAULT_LOCALE, localesForPath } from "@/lib/i18n/config";
 import { useLocale } from "@/hooks/useLocale";
 
 const FLAG = {
@@ -26,6 +26,10 @@ function pathWithLocale(pathname, targetLocale) {
 	const currentSeg = segments[1];
 	const rest = LOCALES.includes(currentSeg) ? segments.slice(2) : segments.slice(1);
 	const restPath = rest.join("/");
+	// A page that does not exist in the target language: go to that language's home page.
+	if (!localesForPath(`/${restPath}`).includes(targetLocale)) {
+		return targetLocale === DEFAULT_LOCALE ? "/" : `/${targetLocale}`;
+	}
 	if (targetLocale === DEFAULT_LOCALE) {
 		return `/${restPath}`.replace(/\/+$/, "") || "/";
 	}

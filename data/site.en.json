@@ -7,7 +7,7 @@
     "phone": "+90 (552) 517 57 81",
     "address": "İstanbul, Üsküdar",
     "copyright": "© {year} AgotaSoft. All rights reserved.",
-    "header_cta": "Request a Demo",
+    "header_cta": "Contact us",
     "header_cta_url": "/contact-us",
     "header_cta_secondary": "Get started",
     "social_twitter": "",
@@ -664,42 +664,42 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "Textile Manufacturing · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Custom software project · Accounts, stock and barcode sales",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil manages production planning, inventory/warehouse management and procurement in one platform with AgotaSoft ERP. The integration has since expanded to cover current-account tracking and financial reporting."
+      "overview": "We built and run a custom application for Ronex Tekstil that handles customer accounts, stock and barcode sales. This project is not AgotaSoft ERP."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "Textile Embroidery · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Custom software project · Swatch catalogue and quote request site",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode digitized supplier management, order tracking and production reporting with AgotaSoft ERP, gaining end-to-end process visibility in textile embroidery manufacturing."
+      "overview": "We built a website for Şimad Brode that presents its swatch catalogue and collects quote requests. This project is not AgotaSoft ERP."
     },
     {
       "title": "Özsim İplik",
-      "category_label": "Textile Accessories & Haberdashery · E-Commerce Transformation",
+      "category_label": "Custom software project · E-commerce transformation",
       "mix_class": "eticaret",
       "image": "/images/portfolio/ozsim-iplik.png",
       "url": "/single-portfolio",
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-Commerce Setup & Integration",
+      "services": "Custom software project",
       "date": "Ongoing project",
       "website": "https://ozsimiplik.com",
       "overview": "We manage Özsim İplik's digital transformation from a physical store to e-commerce: setting up the e-commerce infrastructure, managing ad accounts (Google/Meta) and integrating online payments so the store can sell over the internet."
@@ -749,7 +749,7 @@
     },
     {
       "question": "Is there a free demo or trial period?",
-      "answer": "Yes, you can request a free demo for any of our products and try the system without entering card details. Trial length ranges from 14-30 days depending on the product.",
+      "answer": "Most of our live products offer a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access. We are not taking payments right now.",
       "column": "2"
     },
     {
@@ -848,8 +848,8 @@
       "title": "Contact",
       "hero_title": "Get in Touch With Us",
       "hero_subtitle": "Contact us for detailed information about AgotaSoft software solutions, to request a demo, or to discuss your projects.",
-      "form_title": "Demo Request Form",
-      "form_intro": "Fill out the form below to request a free demo or schedule a call with our expert team.",
+      "form_title": "Contact form",
+      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here.",
       "quick_title": "Quick Contact Options",
       "quick_subtitle": "Choose the contact method that suits you best",
       "chat_title": "Live Support",
@@ -923,7 +923,7 @@
       "hero_subtitle": "Manage inventory, finance, production planning, procurement and HR with one integrated system. Increase efficiency, cut costs and accelerate growth.",
       "cta_primary": "Request a Demo",
       "cta_secondary": "See Features",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP Modules & Features",
       "modules_subtitle": "A comprehensive ERP solution covering every process in your business",
       "modules": [
@@ -1015,7 +1015,7 @@
       ],
       "showcase_title": "Benefits You'll Gain With the ERP System",
       "showcase_text": "Optimize every process in your business and get ahead of the competition with AgotaSoft ERP.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "Start Setting Up Your ERP System Today",
       "cta_text": "Discover the power of AgotaSoft ERP with a 30-day free trial. Setup and training support included.",
@@ -2475,8 +2475,8 @@
   "partners_heading": "Our Technology Partners & Sponsors",
   "testimonials_heading": "What Our Customers Say About AgotaSoft",
   "footer": {
-    "about": "The AI-native ERP platform that grows with your business. We support the digital transformation of manufacturing and trading companies.",
-    "about_alt": "AgotaSoft is the modern ERP platform that accelerates business growth. We unify your finance, inventory, and operations in a single system.",
+    "about": "AgotaSoft builds an AI-native ERP for Turkish SMEs. The ERP is in pilot; V1 ships in March 2027.",
+    "about_alt": "In AgotaSoft ERP, agents prepare and you approve. Our side products are modules of the same ERP.",
     "col1_title": "Company",
     "col1_links": [
       {

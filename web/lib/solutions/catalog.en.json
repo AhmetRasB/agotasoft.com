@@ -27,7 +27,9 @@
 		"solutions": "Solutions",
 		"contact_message": "I would like information and a demo of {product}.",
 		"meta_catalog_title": "Solutions | AgotaSoft",
-		"meta_catalog_description": "Finance, marketplace, sales, production, HR, customer communication and industry solutions: the AgotaSoft product catalog."
+		"meta_catalog_description": "Finance, marketplace, sales, production, HR, customer communication and industry solutions: the AgotaSoft product catalog.",
+		"pilot": "Pilot",
+		"module": "ERP module"
 	},
 	"categories": [
 		{
@@ -35,13 +37,13 @@
 			"group": "core",
 			"icon": "fas fa-cubes",
 			"name": "Core Platform",
-			"description": "The ERP, CRM and training infrastructure that every Agota application runs on.",
+			"description": "The AI-native AgotaSoft ERP and its modules, plus CRM and LMS.",
 			"products": [
 				{
 					"slug": "erp",
 					"name": "AgotaSoft ERP",
 					"icon": "fas fa-diagram-project",
-					"status": "live",
+					"status": "pilot",
 					"href": "/erp",
 					"tagline": "Inventory, sales, purchasing and finance in one system"
 				},
@@ -49,7 +51,7 @@
 					"slug": "crm",
 					"name": "AgotaSoft CRM",
 					"icon": "fas fa-address-book",
-					"status": "live",
+					"status": "soon",
 					"href": "/crm",
 					"tagline": "Manage customers, opportunities and your sales pipeline"
 				},
@@ -57,7 +59,7 @@
 					"slug": "lms",
 					"name": "AgotaSoft LMS",
 					"icon": "fas fa-graduation-cap",
-					"status": "live",
+					"status": "soon",
 					"href": "/lms",
 					"tagline": "Corporate training, exams and development platform"
 				}
@@ -83,21 +85,24 @@
 					"name": "AgotaFatura",
 					"icon": "fas fa-file-invoice",
 					"status": "soon",
-					"tagline": "Reads invoices and receipts, then records them for you"
+					"tagline": "Reads invoices and receipts, then records them for you",
+					"module": true
 				},
 				{
 					"slug": "agota-banka",
 					"name": "AgotaBanka",
 					"icon": "fas fa-building-columns",
 					"status": "soon",
-					"tagline": "Matches bank transactions to invoices"
+					"tagline": "Matches bank transactions to invoices",
+					"module": true
 				},
 				{
 					"slug": "agota-tahsilat",
 					"name": "AgotaTahsilat",
 					"icon": "fas fa-hand-holding-dollar",
 					"status": "soon",
-					"tagline": "Chases receivables when due, tracks payment promises"
+					"tagline": "Chases receivables when due, tracks payment promises",
+					"module": true
 				},
 				{
 					"slug": "agota-mutabakat",
@@ -118,7 +123,8 @@
 					"name": "AgotaCek",
 					"icon": "fas fa-money-check",
 					"status": "soon",
-					"tagline": "Cheque and promissory note portfolio, maturity calendar"
+					"tagline": "Cheque and promissory note portfolio, maturity calendar",
+					"module": true
 				},
 				{
 					"slug": "agota-masraf",
@@ -178,7 +184,8 @@
 					"name": "AgotaStokSenk",
 					"icon": "fas fa-arrows-rotate",
 					"status": "soon",
-					"tagline": "One stock across every sales channel"
+					"tagline": "One stock across every sales channel",
+					"module": true
 				},
 				{
 					"slug": "agota-yorum",
@@ -220,7 +227,8 @@
 					"name": "AgotaKatalog",
 					"icon": "fas fa-table-list",
 					"status": "soon",
-					"tagline": "From supplier price list to product card"
+					"tagline": "From supplier price list to product card",
+					"module": true
 				}
 			]
 		},
@@ -236,14 +244,16 @@
 					"name": "AgotaTeklif",
 					"icon": "fas fa-file-invoice-dollar",
 					"status": "soon",
-					"tagline": "A quote PDF from a WhatsApp message"
+					"tagline": "A quote PDF from a WhatsApp message",
+					"module": true
 				},
 				{
 					"slug": "agota-siparis",
 					"name": "AgotaSiparis",
 					"icon": "fas fa-cart-shopping",
 					"status": "soon",
-					"tagline": "Structures orders arriving from every channel"
+					"tagline": "Structures orders arriving from every channel",
+					"module": true
 				},
 				{
 					"slug": "agota-musteri",
@@ -257,14 +267,16 @@
 					"name": "AgotaBayi",
 					"icon": "fas fa-network-wired",
 					"status": "soon",
-					"tagline": "A self-service portal for your dealers"
+					"tagline": "A self-service portal for your dealers",
+					"module": true
 				},
 				{
 					"slug": "agota-plasiyer",
 					"name": "AgotaPlasiyer",
 					"icon": "fas fa-route",
 					"status": "soon",
-					"tagline": "A voice assistant for field sales reps"
+					"tagline": "A voice assistant for field sales reps",
+					"module": true
 				}
 			]
 		},
@@ -280,14 +292,16 @@
 					"name": "AgotaSatinal",
 					"icon": "fas fa-cart-arrow-down",
 					"status": "soon",
-					"tagline": "Gathers quotes when stock runs low, drafts the order"
+					"tagline": "Gathers quotes when stock runs low, drafts the order",
+					"module": true
 				},
 				{
 					"slug": "agota-tedarikci",
 					"name": "AgotaTedarikci",
 					"icon": "fas fa-star-half-stroke",
 					"status": "soon",
-					"tagline": "Supplier performance scoring"
+					"tagline": "Supplier performance scoring",
+					"module": true
 				},
 				{
 					"slug": "agota-ihale",
@@ -301,7 +315,8 @@
 					"name": "AgotaMaliyet",
 					"icon": "fas fa-sack-dollar",
 					"status": "soon",
-					"tagline": "Updates costs when input prices change"
+					"tagline": "Updates costs when input prices change",
+					"module": true
 				}
 			]
 		},
@@ -316,7 +331,7 @@
 					"slug": "mobil-barkod",
 					"name": "Mobile Barcode System",
 					"icon": "fas fa-barcode",
-					"status": "live",
+					"status": "soon",
 					"href": "/mobil-barkod",
 					"tagline": "Stock counting and inventory tracking by phone"
 				},
@@ -325,21 +340,24 @@
 					"name": "AgotaDepo",
 					"icon": "fas fa-boxes-stacked",
 					"status": "soon",
-					"tagline": "Camera counts, recognizes products without barcodes"
+					"tagline": "Camera counts, recognizes products without barcodes",
+					"module": true
 				},
 				{
 					"slug": "agota-talep",
 					"name": "AgotaTalep",
 					"icon": "fas fa-chart-column",
 					"status": "soon",
-					"tagline": "How much of which product should you buy?"
+					"tagline": "How much of which product should you buy?",
+					"module": true
 				},
 				{
 					"slug": "agota-sevk",
 					"name": "AgotaSevk",
 					"icon": "fas fa-truck",
 					"status": "soon",
-					"tagline": "Routes, delivery notes and photo proof of delivery"
+					"tagline": "Routes, delivery notes and photo proof of delivery",
+					"module": true
 				}
 			]
 		},
@@ -355,7 +373,8 @@
 					"name": "AgotaUretim",
 					"icon": "fas fa-gears",
 					"status": "soon",
-					"tagline": "Work orders and production plans from sales orders"
+					"tagline": "Work orders and production plans from sales orders",
+					"module": true
 				},
 				{
 					"slug": "agota-fason",
@@ -392,7 +411,8 @@
 					"name": "AgotaBordro",
 					"icon": "fas fa-money-bill-wave",
 					"status": "soon",
-					"tagline": "Draft payroll from timesheets"
+					"tagline": "Draft payroll from timesheets",
+					"module": true
 				},
 				{
 					"slug": "agota-aday",
@@ -482,7 +502,8 @@
 					"name": "AgotaStudyo",
 					"icon": "fas fa-camera",
 					"status": "soon",
-					"tagline": "A content calendar from your product photos"
+					"tagline": "A content calendar from your product photos",
+					"module": true
 				},
 				{
 					"slug": "agota-site",
@@ -540,7 +561,8 @@
 					"name": "AgotaOnay",
 					"icon": "fas fa-stamp",
 					"status": "soon",
-					"tagline": "Approval flows for expenses, leave and discounts"
+					"tagline": "Approval flows for expenses, leave and discounts",
+					"module": true
 				},
 				{
 					"slug": "agota-dilekce",
@@ -563,7 +585,8 @@
 					"name": "AgotaSor",
 					"icon": "fas fa-magnifying-glass-chart",
 					"status": "soon",
-					"tagline": "Ask your data questions in plain language"
+					"tagline": "Ask your data questions in plain language",
+					"module": true
 				},
 				{
 					"slug": "agota-panel",
@@ -683,7 +706,8 @@
 					"sector": "Construction",
 					"icon": "fas fa-helmet-safety",
 					"status": "soon",
-					"tagline": "Progress payments, quantity take-offs and timesheets"
+					"tagline": "Progress payments, quantity take-offs and timesheets",
+					"module": true
 				},
 				{
 					"slug": "agota-tarla",
@@ -707,7 +731,8 @@
 					"sector": "Accounting Firms",
 					"icon": "fas fa-briefcase",
 					"status": "soon",
-					"tagline": "Document collection from clients, tax filing calendar"
+					"tagline": "Document collection from clients, tax filing calendar",
+					"module": true
 				},
 				{
 					"slug": "agota-atolye",
@@ -715,7 +740,8 @@
 					"sector": "Apparel Manufacturing",
 					"icon": "fas fa-shirt",
 					"status": "soon",
-					"tagline": "Styles, samples, cutting plans and subcontractor tracking"
+					"tagline": "Styles, samples, cutting plans and subcontractor tracking",
+					"module": true
 				},
 				{
 					"slug": "agota-filo",

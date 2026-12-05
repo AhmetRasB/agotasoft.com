@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "@/hooks/useLocale";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { getCatalog, groupedCategories, productCount, productHref } from "@/lib/solutions";
+import { getCatalog, groupedCategories, productCount, productHref, statusLabel } from "@/lib/solutions";
 
 export default function MegaMenu({ title }) {
 	const locale = useLocale();
@@ -102,7 +102,7 @@ export default function MegaMenu({ title }) {
 										{tiles ? <span className="agf-mega-prod-sector">{product.sector}</span> : null}
 										<span className="agf-mega-prod-name">
 											{product.name}
-											{product.status === "soon" ? <span className="agf-soon">{ui.soon}</span> : null}
+											{statusLabel(product, ui) ? <span className="agf-soon">{statusLabel(product, ui)}</span> : null}
 										</span>
 										{tiles ? null : <span className="agf-mega-prod-tag">{product.tagline}</span>}
 									</span>

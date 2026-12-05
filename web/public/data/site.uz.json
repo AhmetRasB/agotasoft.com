@@ -664,31 +664,31 @@
   "portfolio": [
     {
       "title": "Ronex Tekstil",
-      "category_label": "To'qimachilik ishlab chiqarish · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Maxsus dasturiy loyiha · Hisob-kitob, ombor va shtrix-kodli savdo",
+      "mix_class": "ozel",
       "image": "/images/portfolio/ronex-tekstil.png",
       "url": "/single-portfolio",
       "slug": "ronex-tekstil",
       "id": "ronex-tekstil",
       "client": "Ronex Tekstil",
-      "services": "AgotaSoft ERP",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://ronextekstil.com",
-      "overview": "Ronex Tekstil ishlab chiqarishni rejalashtirish, ombor boshqaruvi va xarid jarayonlarini AgotaSoft ERP orqali bitta platformada boshqaradi. Integratsiya joriy hisob kuzatuvi va moliyaviy hisobotni ham qamrab olishi uchun kengaytirildi."
+      "overview": "Ronex Tekstil uchun kontragent hisob-kitoblari, ombor va shtrix-kod orqali sotuvni yurituvchi maxsus ilova ishlab chiqdik va qo'llab-quvvatlaymiz. Bu AgotaSoft ERP emas."
     },
     {
       "title": "Şimad Brode",
-      "category_label": "To'qimachilik kashtachiligi · AgotaSoft ERP",
-      "mix_class": "erp",
+      "category_label": "Maxsus dasturiy loyiha · Katalog va taklif so'rovi sayti",
+      "mix_class": "ozel",
       "image": "/images/portfolio/simad-brode.png",
       "url": "/single-portfolio",
       "slug": "simad-brode",
       "id": "simad-brode",
       "client": "Şimad Brode",
-      "services": "AgotaSoft ERP",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://simadbrode.com",
-      "overview": "Şimad Brode ta'minotchilar boshqaruvi, buyurtmalarni kuzatish va ishlab chiqarish hisobotini AgotaSoft ERP bilan raqamlashtirdi. To'qimachilik kashtachiligi ishlab chiqarishida boshidan oxirigacha jarayon ko'rinishiga erishildi."
+      "overview": "Şimad Brode uchun namunalar katalogi va tijorat taklifi so'rovi shakli bo'lgan veb-sayt yaratdik. Bu AgotaSoft ERP emas."
     },
     {
       "title": "Özsim İplik",
@@ -699,7 +699,7 @@
       "slug": "ozsim-iplik",
       "id": "ozsim-iplik",
       "client": "Özsim İplik",
-      "services": "E-tijorat infratuzilmasi va integratsiyasi",
+      "services": "Maxsus dasturiy loyiha",
       "date": "Davom etayotgan loyiha",
       "website": "https://ozsimiplik.com",
       "overview": "Özsim İplik uchun fizik do'kondan e-tijoratga o'tish raqamli transformatsiyasini boshqaramiz: e-tijorat infratuzilmasini o'rnatish, reklama hisoblarini (Google/Meta) boshqarish va onlayn to'lov integratsiyasi orqali do'kon internet orqali sotuv qila oladigan bo'ldi."
@@ -923,7 +923,7 @@
       "hero_subtitle": "Ombor, moliya, ishlab chiqarishni rejalashtirish, xarid va inson resurslari jarayonlarini yagona integratsiyalashgan tizim bilan boshqaring. Samaradorlikni oshiring, xarajatlarni kamaytiring va o'sishni tezlashtiring.",
       "cta_primary": "Demo so'rash",
       "cta_secondary": "Imkoniyatlarni ko'rish",
-      "hero_image": "/images/about/DashboardTR.png",
+      "hero_image": "/images/ai/genel-bakis.png",
       "modules_title": "ERP modullari va imkoniyatlari",
       "modules_subtitle": "Biznesingizning barcha jarayonlarini qamrab oluvchi keng qamrovli ERP yechimi",
       "modules": [
@@ -1015,7 +1015,7 @@
       ],
       "showcase_title": "ERP tizimi bilan qo'lga kiritadigan foydalar",
       "showcase_text": "AgotaSoft ERP bilan biznesingizning barcha jarayonlarini optimallashtiring va raqobatda oldinga chiqing.",
-      "showcase_image": "/images/about/Benefits.png",
+      "showcase_image": "/images/ai/gelen-kutusu.png",
       "stats": [],
       "cta_title": "ERP tizimingizni bugun o'rnatishni boshlang",
       "cta_text": "30 kunlik bepul sinov muddati bilan AgotaSoft ERP kuchini his qiling. O'rnatish va o'qitish yordami kiritilgan.",

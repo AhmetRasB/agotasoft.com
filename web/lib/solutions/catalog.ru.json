@@ -27,7 +27,9 @@
 		"solutions": "Решения",
 		"contact_message": "Прошу предоставить информацию о решении «{product}» и провести демо.",
 		"meta_catalog_title": "Решения | AgotaSoft",
-		"meta_catalog_description": "Финансы, маркетплейсы, продажи, производство, HR, общение с клиентами и отраслевые решения: каталог продуктов AgotaSoft."
+		"meta_catalog_description": "Финансы, маркетплейсы, продажи, производство, HR, общение с клиентами и отраслевые решения: каталог продуктов AgotaSoft.",
+		"pilot": "Пилот",
+		"module": "Модуль ERP"
 	},
 	"categories": [
 		{
@@ -41,7 +43,7 @@
 					"slug": "erp",
 					"name": "AgotaSoft ERP",
 					"icon": "fas fa-diagram-project",
-					"status": "live",
+					"status": "pilot",
 					"href": "/erp",
 					"tagline": "Склад, продажи, закупки и финансы в одной системе"
 				},
@@ -49,7 +51,7 @@
 					"slug": "crm",
 					"name": "AgotaSoft CRM",
 					"icon": "fas fa-address-book",
-					"status": "live",
+					"status": "soon",
 					"href": "/crm",
 					"tagline": "Управление клиентами, сделками и воронкой продаж"
 				},
@@ -57,7 +59,7 @@
 					"slug": "lms",
 					"name": "AgotaSoft LMS",
 					"icon": "fas fa-graduation-cap",
-					"status": "live",
+					"status": "soon",
 					"href": "/lms",
 					"tagline": "Корпоративное обучение, тестирование и развитие"
 				}
@@ -83,21 +85,24 @@
 					"name": "AgotaFatura",
 					"icon": "fas fa-file-invoice",
 					"status": "soon",
-					"tagline": "Читает счета и чеки и сам заносит их в учёт"
+					"tagline": "Читает счета и чеки и сам заносит их в учёт",
+					"module": true
 				},
 				{
 					"slug": "agota-banka",
 					"name": "AgotaBanka",
 					"icon": "fas fa-building-columns",
 					"status": "soon",
-					"tagline": "Сопоставляет банковские операции со счетами"
+					"tagline": "Сопоставляет банковские операции со счетами",
+					"module": true
 				},
 				{
 					"slug": "agota-tahsilat",
 					"name": "AgotaTahsilat",
 					"icon": "fas fa-hand-holding-dollar",
 					"status": "soon",
-					"tagline": "Напоминает о сроках оплаты, следит за обещаниями"
+					"tagline": "Напоминает о сроках оплаты, следит за обещаниями",
+					"module": true
 				},
 				{
 					"slug": "agota-mutabakat",
@@ -118,7 +123,8 @@
 					"name": "AgotaCek",
 					"icon": "fas fa-money-check",
 					"status": "soon",
-					"tagline": "Портфель чеков и векселей, календарь сроков"
+					"tagline": "Портфель чеков и векселей, календарь сроков",
+					"module": true
 				},
 				{
 					"slug": "agota-masraf",
@@ -178,7 +184,8 @@
 					"name": "AgotaStokSenk",
 					"icon": "fas fa-arrows-rotate",
 					"status": "soon",
-					"tagline": "Единые остатки во всех каналах продаж"
+					"tagline": "Единые остатки во всех каналах продаж",
+					"module": true
 				},
 				{
 					"slug": "agota-yorum",
@@ -220,7 +227,8 @@
 					"name": "AgotaKatalog",
 					"icon": "fas fa-table-list",
 					"status": "soon",
-					"tagline": "От прайс-листа поставщика к карточке товара"
+					"tagline": "От прайс-листа поставщика к карточке товара",
+					"module": true
 				}
 			]
 		},
@@ -236,14 +244,16 @@
 					"name": "AgotaTeklif",
 					"icon": "fas fa-file-invoice-dollar",
 					"status": "soon",
-					"tagline": "Коммерческое предложение в PDF из сообщения в WhatsApp"
+					"tagline": "Коммерческое предложение в PDF из сообщения в WhatsApp",
+					"module": true
 				},
 				{
 					"slug": "agota-siparis",
 					"name": "AgotaSiparis",
 					"icon": "fas fa-cart-shopping",
 					"status": "soon",
-					"tagline": "Структурирует заказы из любых каналов"
+					"tagline": "Структурирует заказы из любых каналов",
+					"module": true
 				},
 				{
 					"slug": "agota-musteri",
@@ -257,14 +267,16 @@
 					"name": "AgotaBayi",
 					"icon": "fas fa-network-wired",
 					"status": "soon",
-					"tagline": "Портал самообслуживания для ваших дилеров"
+					"tagline": "Портал самообслуживания для ваших дилеров",
+					"module": true
 				},
 				{
 					"slug": "agota-plasiyer",
 					"name": "AgotaPlasiyer",
 					"icon": "fas fa-route",
 					"status": "soon",
-					"tagline": "Голосовой ассистент для торговых представителей"
+					"tagline": "Голосовой ассистент для торговых представителей",
+					"module": true
 				}
 			]
 		},
@@ -280,14 +292,16 @@
 					"name": "AgotaSatinal",
 					"icon": "fas fa-cart-arrow-down",
 					"status": "soon",
-					"tagline": "При низком остатке собирает цены и готовит заказ"
+					"tagline": "При низком остатке собирает цены и готовит заказ",
+					"module": true
 				},
 				{
 					"slug": "agota-tedarikci",
 					"name": "AgotaTedarikci",
 					"icon": "fas fa-star-half-stroke",
 					"status": "soon",
-					"tagline": "Рейтинг эффективности поставщиков"
+					"tagline": "Рейтинг эффективности поставщиков",
+					"module": true
 				},
 				{
 					"slug": "agota-ihale",
@@ -301,7 +315,8 @@
 					"name": "AgotaMaliyet",
 					"icon": "fas fa-sack-dollar",
 					"status": "soon",
-					"tagline": "Обновляет себестоимость при изменении цен на ресурсы"
+					"tagline": "Обновляет себестоимость при изменении цен на ресурсы",
+					"module": true
 				}
 			]
 		},
@@ -316,7 +331,7 @@
 					"slug": "mobil-barkod",
 					"name": "Мобильная система штрихкодов",
 					"icon": "fas fa-barcode",
-					"status": "live",
+					"status": "soon",
 					"href": "/mobil-barkod",
 					"tagline": "Инвентаризация и учёт запасов с телефона"
 				},
@@ -325,21 +340,24 @@
 					"name": "AgotaDepo",
 					"icon": "fas fa-boxes-stacked",
 					"status": "soon",
-					"tagline": "Пересчёт камерой, распознавание товаров без штрихкода"
+					"tagline": "Пересчёт камерой, распознавание товаров без штрихкода",
+					"module": true
 				},
 				{
 					"slug": "agota-talep",
 					"name": "AgotaTalep",
 					"icon": "fas fa-chart-column",
 					"status": "soon",
-					"tagline": "Что и в каком количестве закупать?"
+					"tagline": "Что и в каком количестве закупать?",
+					"module": true
 				},
 				{
 					"slug": "agota-sevk",
 					"name": "AgotaSevk",
 					"icon": "fas fa-truck",
 					"status": "soon",
-					"tagline": "Маршруты, накладные и доставка с фотоподтверждением"
+					"tagline": "Маршруты, накладные и доставка с фотоподтверждением",
+					"module": true
 				}
 			]
 		},
@@ -355,7 +373,8 @@
 					"name": "AgotaUretim",
 					"icon": "fas fa-gears",
 					"status": "soon",
-					"tagline": "От заказа к производственному заданию и плану"
+					"tagline": "От заказа к производственному заданию и плану",
+					"module": true
 				},
 				{
 					"slug": "agota-fason",
@@ -392,7 +411,8 @@
 					"name": "AgotaBordro",
 					"icon": "fas fa-money-bill-wave",
 					"status": "soon",
-					"tagline": "Черновик расчёта зарплаты по табелю"
+					"tagline": "Черновик расчёта зарплаты по табелю",
+					"module": true
 				},
 				{
 					"slug": "agota-aday",
@@ -482,7 +502,8 @@
 					"name": "AgotaStudyo",
 					"icon": "fas fa-camera",
 					"status": "soon",
-					"tagline": "Контент-план из фотографий товаров"
+					"tagline": "Контент-план из фотографий товаров",
+					"module": true
 				},
 				{
 					"slug": "agota-site",
@@ -540,7 +561,8 @@
 					"name": "AgotaOnay",
 					"icon": "fas fa-stamp",
 					"status": "soon",
-					"tagline": "Согласование расходов, отпусков и скидок"
+					"tagline": "Согласование расходов, отпусков и скидок",
+					"module": true
 				},
 				{
 					"slug": "agota-dilekce",
@@ -563,7 +585,8 @@
 					"name": "AgotaSor",
 					"icon": "fas fa-magnifying-glass-chart",
 					"status": "soon",
-					"tagline": "Вопросы к вашим данным на естественном языке"
+					"tagline": "Вопросы к вашим данным на естественном языке",
+					"module": true
 				},
 				{
 					"slug": "agota-panel",
@@ -683,7 +706,8 @@
 					"sector": "Строительство",
 					"icon": "fas fa-helmet-safety",
 					"status": "soon",
-					"tagline": "Акты выполненных работ, объёмы и табель"
+					"tagline": "Акты выполненных работ, объёмы и табель",
+					"module": true
 				},
 				{
 					"slug": "agota-tarla",
@@ -707,7 +731,8 @@
 					"sector": "Бухгалтерские бюро",
 					"icon": "fas fa-briefcase",
 					"status": "soon",
-					"tagline": "Сбор документов у клиентов, календарь деклараций"
+					"tagline": "Сбор документов у клиентов, календарь деклараций",
+					"module": true
 				},
 				{
 					"slug": "agota-atolye",
@@ -715,7 +740,8 @@
 					"sector": "Швейное производство",
 					"icon": "fas fa-shirt",
 					"status": "soon",
-					"tagline": "Модели, образцы, план раскроя и контроль субподряда"
+					"tagline": "Модели, образцы, план раскроя и контроль субподряда",
+					"module": true
 				},
 				{
 					"slug": "agota-filo",

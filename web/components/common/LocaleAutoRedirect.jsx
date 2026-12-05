@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { LOCALES, DEFAULT_LOCALE, localePrefix } from "@/lib/i18n/config";
+import { LOCALES, DEFAULT_LOCALE, localePrefix, localesForPath } from "@/lib/i18n/config";
 import { detectBrowserLocale } from "@/lib/i18n/detectLocale";
 
 const STORAGE_KEY = "agf-locale-decided";
@@ -38,6 +38,7 @@ export default function LocaleAutoRedirect() {
 			const detected = detectBrowserLocale();
 			window.localStorage.setItem(STORAGE_KEY, "1");
 			if (!detected || detected === DEFAULT_LOCALE) return;
+			if (!localesForPath(pathname).includes(detected)) return;
 
 			const prefix = localePrefix(detected);
 			const target = pathname === "/" ? prefix : `${prefix}${pathname}`;

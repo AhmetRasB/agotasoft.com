@@ -1,6 +1,6 @@
 import Breadcrumb from "@/components/common/Breadcrumb";
 import CmsText from "@/components/cms/CmsText";
-import ErpContent from "@/components/product-pages/ErpContent";
+import ErpContent from "@/components/product-pages/ErpLegacyContent";
 
 function ERPPage() {
 	return (

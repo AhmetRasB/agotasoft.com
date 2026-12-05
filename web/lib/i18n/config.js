@@ -20,6 +20,17 @@ export const LOCALE_HREFLANG = {
 
 export const SITE_URL = "https://agotasoft.com";
 
+// Pages that exist only in some languages (default-locale path → locales). Other pages exist in all.
+export const PARTIAL_LOCALE_PATHS = {
+	"/musavir": ["tr", "en"],
+	"/guvenlik": ["tr", "en"],
+};
+
+export function localesForPath(path) {
+	const clean = `/${String(path || "/").split("/").filter(Boolean)[0] || ""}`;
+	return PARTIAL_LOCALE_PATHS[clean] || LOCALES;
+}
+
 export function localePrefix(locale) {
 	return locale && locale !== DEFAULT_LOCALE ? `/${locale}` : "";
 }
@@ -44,7 +55,8 @@ export function withLocale(path, prefix) {
 // such as the legal pages, so no hreflang points at a 404).
 export function buildAlternates(path, locale = DEFAULT_LOCALE, opts = {}) {
 	const languages = {};
-	for (const code of opts.onlyLocale ? [opts.onlyLocale] : LOCALES) {
+	const codes = opts.onlyLocale ? [opts.onlyLocale] : opts.onlyLocales || LOCALES;
+	for (const code of codes) {
 		const prefix = localePrefix(code);
 		const url = path === "/" ? `${SITE_URL}${prefix}/` : `${SITE_URL}${prefix}${path}`;
 		languages[LOCALE_HREFLANG[code]] = url;

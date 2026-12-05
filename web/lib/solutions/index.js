@@ -46,6 +46,13 @@ export function groupedCategories(catalog) {
 	})).filter((entry) => entry.categories.length);
 }
 
+// Honest status label for a catalog product: "Pilot", "Yakında" or "ERP modülü · Yakında"; null when live.
+export function statusLabel(product, ui) {
+	if (product.status === "pilot") return ui.pilot || "Pilot";
+	if (product.status !== "soon") return null;
+	return product.module && ui.module ? `${ui.module} · ${ui.soon}` : ui.soon;
+}
+
 export function fill(template, values) {
 	return String(template || "").replace(/\{(\w+)\}/g, (match, key) => (key in values ? values[key] : match));
 }
