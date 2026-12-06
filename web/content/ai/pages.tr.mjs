@@ -59,7 +59,7 @@ export const pages = {
 					{ eyebrow: "Güven", title: "Güvenlik ve KVKK", text: "Verinin nasıl korunduğu ve henüz yapmadıklarımız.", url: "/guvenlik", link_label: "Güvenlik sayfası" },
 				],
 			},
-			{ type: "cta", title: "Bir sorunuz mu var?", text: "Ürün, erken erişim ya da özel proje için yazın; kurucular yanıtlar.", button: "İletişime geçin", url: "/contact-us" },
+			{ type: "cta", title: "Bir sorunuz mu var?", text: "Ürün, ERP pilotu ya da özel proje için yazın; kurucular yanıtlar.", button: "İletişime geçin", url: "/contact-us" },
 		],
 	},
 
@@ -328,13 +328,13 @@ export const pages = {
 
 // Replaces the CMS FAQ collection (published from the DB in TR; static JSON in the other languages).
 export const faq = [
-	{ column: "1", question: "AgotaSoft ERP'yi bugün kullanabilir miyim?", answer: "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişim formundan yazın." },
+	{ column: "1", question: "AgotaSoft ERP'yi bugün kullanabilir miyim?", answer: "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Pilota başvurmak için iletişim formunu doldurun." },
 	{ column: "1", question: "\"AI-native ERP\" ne demek?", answer: "Banka eşleştirme, gelen e-belge, tahsilat hatırlatma ve ay sonu gibi tekrarlayan işleri ajanlar hazırlar; siz onaylarsınız. Onaysız tek satır kayıt yazılmaz." },
 	{ column: "1", question: "Verilerim nasıl korunuyor?", answer: "Her şirketin verisi ayrı tutulur, erişim rol izinleriyle sınırlanır. Ayrıntılar ve henüz yapmadıklarımız Güvenlik ve KVKK sayfasında." },
 	{ column: "1", question: "Hangi ürünleriniz bugün yayında?", answer: "Ön Muhasebe, Kârlılık.NET, QR Menü, Cepte Ne Var, Görevim Ne (beta) ve Planlayalim. CRM, LMS ve Mobil Barkod yakında." },
 	{ column: "1", question: "Mevcut programımdan geçebilir miyim?", answer: "AgotaSoft ERP'de açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Kullandığınız programı formda belirtin." },
 	{ column: "2", question: "Ödeme alıyor musunuz?", answer: "Hayır, şu an ödeme almıyoruz. Fiyatı açık ürünlerde fiyatı görebilirsiniz; satın almak yerine bizimle iletişime geçin." },
-	{ column: "2", question: "Ücretsiz demo veya deneme süresi var mı?", answer: "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin." },
+	{ column: "2", question: "Ücretsiz demo veya deneme süresi var mı?", answer: "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: pilota başvurmak için formu doldurun." },
 	{ column: "2", question: "E-Fatura ve GİB entegrasyonu var mı?", answer: "Ön Muhasebe'de her faturaya belge türü (e-Fatura, e-Arşiv ya da kağıt) atanır; GİB'e doğrudan gönderen entegratör bağlantısı yok. AgotaSoft ERP V1'de belgeler GİB portalına elle yüklenir ve izlenir; entegratör bağlantısı sonraki sürümde." },
 	{ column: "2", question: "Telefondan kullanabilir miyim?", answer: "Ön Muhasebe'nin iOS uygulaması ve web paneli var. AgotaSoft ERP'de onaylar için mobil ekran V1 tasarımında yer alıyor." },
 	{ column: "2", question: "Destek nasıl işliyor?", answer: "info@agotasoft.com ve telefonla ulaşabilirsiniz; sorularınızı kurucular yanıtlar. Belirli bir yanıt süresi taahhüt etmiyoruz." },

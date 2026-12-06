@@ -2,11 +2,11 @@ import Link from "next/link";
 import BreadCrumb from "@/components/common/Breadcrumb";
 import SolutionCard from "@/components/solutions/SolutionCard";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { fill, getCatalog, productCount } from "@/lib/solutions";
+import { fill, getVisibleCatalog, productCount } from "@/lib/solutions";
 
 export default function SolutionsCatalog({ locale }) {
 	const prefix = localePrefix(locale);
-	const catalog = getCatalog(locale);
+	const catalog = getVisibleCatalog(locale);
 	const { ui } = catalog;
 
 	return (

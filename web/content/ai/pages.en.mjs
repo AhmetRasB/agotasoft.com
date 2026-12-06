@@ -59,7 +59,7 @@ export const pages = {
 					{ eyebrow: "Trust", title: "Security and KVKK", text: "How data is protected, and what we have not done yet.", url: "/guvenlik", link_label: "Security page" },
 				],
 			},
-			{ type: "cta", title: "Have a question?", text: "Write to us about a product, early access or a custom project; the founders will reply.", button: "Contact us", url: "/contact-us" },
+			{ type: "cta", title: "Have a question?", text: "Write to us about a product, the ERP pilot or a custom project; the founders will reply.", button: "Contact us", url: "/contact-us" },
 		],
 	},
 
@@ -328,13 +328,13 @@ export const pages = {
 
 // Replaces the CMS FAQ collection (published from the DB in TR; static JSON in the other languages).
 export const faq = [
-	{ column: "1", question: "Can I use AgotaSoft ERP today?", answer: "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. For early access, write to us through the contact form." },
+	{ column: "1", question: "Can I use AgotaSoft ERP today?", answer: "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. To apply for the pilot, fill in the contact form." },
 	{ column: "1", question: "What does \"AI-native ERP\" mean?", answer: "Agents prepare repetitive work such as bank matching, incoming e-documents, collection reminders and month-end; you approve. Not a single line is posted without approval." },
 	{ column: "1", question: "How is my data protected?", answer: "Each company's data is kept separate, and access is limited by role permissions. Details, and what we have not done yet, are on the Security and KVKK page." },
 	{ column: "1", question: "Which of your products are live today?", answer: "Pre-Accounting, Kârlılık.NET, QR Menu, Cepte Ne Var, Görevim Ne (beta) and Planlayalim. CRM, LMS and Mobile Barcode are coming soon." },
 	{ column: "1", question: "Can I switch from my current software?", answer: "Importing opening balances and open items into AgotaSoft ERP is among the V1 goals. Mention the software you use in the form." },
 	{ column: "2", question: "Do you take payments?", answer: "No, we are not taking payments right now. You can see the price of products with public pricing; instead of buying, contact us." },
-	{ column: "2", question: "Is there a free demo or trial?", answer: "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access." },
+	{ column: "2", question: "Is there a free demo or trial?", answer: "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: fill in the form to apply." },
 	{ column: "2", question: "Do you have e-invoice and GİB integration?", answer: "In Pre-Accounting, each invoice is assigned a document type (e-invoice, e-archive or paper); there is no integrator connection that sends directly to GİB. In AgotaSoft ERP V1, documents are uploaded to the GİB portal manually and tracked; an integrator connection comes in a later version." },
 	{ column: "2", question: "Can I use it on my phone?", answer: "Pre-Accounting has an iOS app and a web panel. In AgotaSoft ERP, a mobile screen for approvals is part of the V1 design." },
 	{ column: "2", question: "How does support work?", answer: "You can reach us at info@agotasoft.com and by phone; the founders answer your questions. We do not commit to a specific response time." },

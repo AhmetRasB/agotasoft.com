@@ -699,7 +699,7 @@
   "faq": [
     {
       "question": "Can I use AgotaSoft ERP today?",
-      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. For early access, write to us through the contact form.",
+      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. To apply for the pilot, fill in the contact form.",
       "column": "1",
       "title": "Can I use AgotaSoft ERP today?",
       "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
@@ -747,7 +747,7 @@
     },
     {
       "question": "Is there a free demo or trial?",
-      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access.",
+      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: fill in the form to apply.",
       "column": "2",
       "title": "Is there a free demo or trial?",
       "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
@@ -867,9 +867,9 @@
     "contact": {
       "title": "Contact",
       "hero_title": "Get in Touch With Us",
-      "hero_subtitle": "Write to us about our products, early access or a project.",
+      "hero_subtitle": "Write to us about our products, the ERP pilot or a project.",
       "form_title": "Contact form",
-      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here.",
+      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and the pilot here.",
       "quick_title": "Other ways",
       "quick_subtitle": "If you would rather reach us directly than use the form.",
       "chat_title": "Live Support",
@@ -2122,7 +2122,7 @@
         "badge": "Pilot · V1 March 2027",
         "title": "The ERP that never writes a line without your approval.",
         "subtitle": "In AgotaSoft ERP, agents prepare the bank, e-document, collections and month-end work. You approve, and you see the effect on the ledger before anything is posted.",
-        "cta_primary": "Contact us for early access",
+        "cta_primary": "Apply for the pilot",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "See the agents",
         "cta_secondary_url": "#ajanlar",
@@ -2202,9 +2202,9 @@
       },
       "agents": {
         "eyebrow": "Agents",
-        "title": "The four repetitive jobs in accounting and finance",
-        "subtitle": "Each agent owns one job: it gathers the data, drafts the proposal and writes down why. The decision stays with you.",
-        "badge": "In development",
+        "title": "Agents in V1",
+        "subtitle": "Each agent has one job. It drafts the entry with its reasoning; you are the one who approves it.",
+        "badge": "In V1",
         "trigger_label": "Runs when",
         "prepares_label": "Prepares",
         "approval_label": "Approval",
@@ -2231,7 +2231,7 @@
             "key": "kapanis",
             "icon": "fas fa-calendar-check",
             "title": "Close and advisor agent",
-            "text": "Gets month-end ready for your accountant.",
+            "text": "Prepares the month-end checklist and the file for your accountant.",
             "trigger": "The period end approaches or the accountant leaves a note",
             "prepares": "Close checklist, VAT offset preview, missing document list",
             "approval": "Only an authorised person closes the period"
@@ -2247,15 +2247,13 @@
           }
         ],
         "next": {
-          "badge": "Next wave",
+          "badge": "Later",
           "title": "Conditional order agent",
           "text": "Drafts a purchase order when stock falls below the threshold and your price condition is met."
-        },
-        "principle_title": "Principle",
-        "principle": "Agents never write to the ledger without approval. Every proposal comes with its reason and its effect on the ledger. Every action is logged with who approved it, and can be undone with a reversing entry."
+        }
       },
       "tour": {
-        "eyebrow": "Product tour",
+        "eyebrow": "Screens",
         "title": "Screens from the V1 design",
         "subtitle": "Keyboard-first at the desk, phone-first in the field. These images come from the V1 design and use sample data.",
         "caption": "Design preview · sample data",
@@ -2301,7 +2299,7 @@
       "modules": {
         "eyebrow": "Modules",
         "title": "A solid core today, modular growth tomorrow",
-        "subtitle": "Our side products are not separate programs but licensed modules of the same ERP. One dataset, one set of permissions, the same agent infrastructure.",
+        "subtitle": "Our side products are licensed modules of the same ERP; they use the same data and the same permissions.",
         "core_title": "ERP core",
         "core_badge": "In V1",
         "core": [
@@ -2429,6 +2427,13 @@
       "trust": {
         "cards": [
           {
+            "eyebrow": "V1 scope",
+            "title": "What is in, and what is not, in one table",
+            "text": "What ships in V1, what comes after it, and what the ERP will not do by design.",
+            "link_label": "Scope table",
+            "link": "/erp#kapsam"
+          },
+          {
             "eyebrow": "For accountants",
             "title": "Your client's month, ready for you",
             "text": "Close checklist, pre-checks and export. Accountant notes show up on the client's screen.",
@@ -2491,9 +2496,9 @@
       "title": "AgotaSoft ERP",
       "hero": {
         "badge": "Pilot · V1 March 2027",
-        "title": "AI-native ERP: agents prepare, you approve.",
-        "subtitle": "Sales, stock, purchasing, bank and accounting in one system. Agents prepare the repetitive work; nothing is written to the ledger without your approval.",
-        "cta_primary": "Contact us for early access",
+        "title": "Sales, stock, bank and accounting in one system.",
+        "subtitle": "Agents draft the entries for the work that repeats every month: bank transactions, incoming invoices, receivables that fall due. An entry reaches the books once you approve it.",
+        "cta_primary": "Apply for the pilot",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "V1 scope",
         "cta_secondary_url": "#kapsam",
@@ -2551,9 +2556,9 @@
       },
       "agents": {
         "eyebrow": "Agents",
-        "title": "The four repetitive jobs in accounting and finance",
-        "subtitle": "Each agent owns one job: it gathers the data, drafts the proposal and writes down why. The decision stays with you.",
-        "badge": "In development",
+        "title": "Agents in V1",
+        "subtitle": "Each agent has one job. It drafts the entry with its reasoning; you are the one who approves it.",
+        "badge": "In V1",
         "trigger_label": "Runs when",
         "prepares_label": "Prepares",
         "approval_label": "Approval",
@@ -2580,7 +2585,7 @@
             "key": "kapanis",
             "icon": "fas fa-calendar-check",
             "title": "Close and advisor agent",
-            "text": "Gets month-end ready for your accountant.",
+            "text": "Prepares the month-end checklist and the file for your accountant.",
             "trigger": "The period end approaches or the accountant leaves a note",
             "prepares": "Close checklist, VAT offset preview, missing document list",
             "approval": "Only an authorised person closes the period"
@@ -2596,15 +2601,13 @@
           }
         ],
         "next": {
-          "badge": "Next wave",
+          "badge": "Later",
           "title": "Conditional order agent",
           "text": "Drafts a purchase order when stock falls below the threshold and your price condition is met."
-        },
-        "principle_title": "Principle",
-        "principle": "Agents never write to the ledger without approval. Every proposal comes with its reason and its effect on the ledger. Every action is logged with who approved it, and can be undone with a reversing entry."
+        }
       },
       "tour": {
-        "eyebrow": "Product tour",
+        "eyebrow": "Screens",
         "title": "Screens from the V1 design",
         "subtitle": "Keyboard-first at the desk, phone-first in the field. These images come from the V1 design and use sample data.",
         "caption": "Design preview · sample data",
@@ -2650,7 +2653,7 @@
       "modules": {
         "eyebrow": "Modules",
         "title": "A solid core today, modular growth tomorrow",
-        "subtitle": "Our side products are not separate programs but licensed modules of the same ERP. One dataset, one set of permissions, the same agent infrastructure.",
+        "subtitle": "Our side products are licensed modules of the same ERP; they use the same data and the same permissions.",
         "core_title": "ERP core",
         "core_badge": "In V1",
         "core": [
@@ -2805,7 +2808,7 @@
       "faq": [
         {
           "q": "Can I use the ERP today?",
-          "a": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. Contact us for early access."
+          "a": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. Fill in the form to apply for the pilot."
         },
         {
           "q": "How much does it cost?",
@@ -2821,7 +2824,7 @@
         },
         {
           "q": "Can I move from my current software?",
-          "a": "Moving opening balances and open items is among the V1 goals. Tell us which software you use in the form."
+          "a": "Moving opening balances and open items is among the V1 goals. Pick the software you use in the form and we will plan the move around it."
         }
       ],
       "cta": {
@@ -2829,6 +2832,132 @@
         "text": "We are taking V1 live together with a small number of businesses. No payment is taken; fill in the form and we will call you.",
         "button": "Contact us",
         "url": "/contact-us?urun=erp#demo"
+      },
+      "scope_table": {
+        "eyebrow": "V1 scope",
+        "title": "What is in V1, and what is not",
+        "subtitle": "V1 goes live with pilot businesses in March 2027. Every label on this site follows this table.",
+        "cols": {
+          "area": "Area",
+          "item": "What",
+          "status": "Status"
+        },
+        "status": {
+          "v1": "In V1",
+          "later": "Later",
+          "no": "No"
+        },
+        "legend": "Later: after V1, ordered by what pilot businesses need; we do not give dates. No: will not be built, by design.",
+        "rows": [
+          {
+            "key": "sales",
+            "area": "Sales",
+            "item": "Sales invoices and returns, fast keyboard invoicing",
+            "status": "v1"
+          },
+          {
+            "key": "cari",
+            "area": "Accounts",
+            "item": "Customer and supplier accounts, statements, ageing, collections and payments",
+            "status": "v1"
+          },
+          {
+            "key": "stock",
+            "area": "Stock",
+            "item": "Products, variants, warehouse transfers, counts, goods receipt and dispatch",
+            "status": "v1"
+          },
+          {
+            "key": "purchase",
+            "area": "Purchasing",
+            "item": "Purchase invoices; late invoices booked to the right period",
+            "status": "v1"
+          },
+          {
+            "key": "bank_file",
+            "area": "Bank and cash",
+            "item": "Statement import from file, matching rules, commission entries",
+            "status": "v1"
+          },
+          {
+            "key": "ledger",
+            "area": "Accounting",
+            "item": "Journal, trial balance, VAT offset entry, period lock",
+            "status": "v1"
+          },
+          {
+            "key": "reports",
+            "area": "Reports",
+            "item": "Ready reports and Ask: plain-language questions, answers with their source",
+            "status": "v1"
+          },
+          {
+            "key": "field",
+            "area": "Field",
+            "item": "Goods receipt, dispatch and counts with a phone barcode scanner",
+            "status": "v1"
+          },
+          {
+            "key": "advisor",
+            "area": "Accountants",
+            "item": "Closing checklist, pre-checks, accountant notes, journal export in a general format",
+            "status": "v1"
+          },
+          {
+            "key": "agents",
+            "area": "Agents",
+            "item": "Bank, incoming e-document, closing and collection agents; they only prepare proposals",
+            "status": "v1"
+          },
+          {
+            "key": "edoc",
+            "area": "e-Invoice",
+            "item": "Integrator connection. In V1, documents are uploaded to the GİB portal by hand and tracked in the ERP",
+            "status": "later"
+          },
+          {
+            "key": "bank_api",
+            "area": "Bank",
+            "item": "Pulling transactions directly from the bank",
+            "status": "later"
+          },
+          {
+            "key": "export_formats",
+            "area": "Accountants",
+            "item": "Direct export in Luca, Logo and Mikro formats",
+            "status": "later"
+          },
+          {
+            "key": "advisor_multi",
+            "area": "Accountants",
+            "item": "Multi-client dashboard and filing lock",
+            "status": "later"
+          },
+          {
+            "key": "cheque",
+            "area": "Finance",
+            "item": "Cheque and promissory note portfolio, due-date calendar",
+            "status": "later"
+          },
+          {
+            "key": "modules",
+            "area": "Modules",
+            "item": "Field sales, Warehouse, Dispatch, Purchasing, Quotes, Orders, Dealers, Production, Payroll",
+            "status": "later"
+          },
+          {
+            "key": "auto",
+            "area": "Agents",
+            "item": "Writing to the books without approval. An authorised person approves every proposal",
+            "status": "no"
+          },
+          {
+            "key": "filing",
+            "area": "Tax returns",
+            "item": "Preparing and filing tax returns; this stays in your accountant's software",
+            "status": "no"
+          }
+        ]
       }
     },
     "musavir": {
@@ -2838,13 +2967,13 @@
         "title": "Your client's month, ready for you.",
         "subtitle": "The close agent lists the month-end work, pre-checks show errors before the period closes, and missing documents are chased with the client. You leave a note; your client sees it on their own screen.",
         "cta_primary": "Join the accountant pilot",
-        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "cta_primary_url": "/contact-us?urun=erp&rol=musavir#demo",
         "image": "/images/ai/musavir.png",
         "image_alt": "Accountant screen: client period status, pre-checks and notes",
         "caption": "Design preview · sample data"
       },
       "features_eyebrow": "What is included",
-      "features_title": "Organise month-end as a whole, not piece by piece.",
+      "features_title": "What you will have at month-end",
       "features": [
         {
           "icon": "fas fa-list-check",
@@ -2874,25 +3003,25 @@
           "icon": "fas fa-paper-plane",
           "title": "Missing document reminders",
           "text": "The close agent lists missing documents and sends reminders to the client with your approval.",
-          "status": "In development"
+          "status": "In V1"
         },
         {
           "icon": "fas fa-right-left",
           "title": "Luca, Logo, Mikro formats",
           "text": "Direct export to your target software. We are waiting for real import samples.",
-          "status": "Coming soon"
+          "status": "Later"
         },
         {
           "icon": "fas fa-table-cells",
           "title": "Multi-client board",
           "text": "Period status, pre-check errors and open notes for all your clients on one screen.",
-          "status": "Roadmap"
+          "status": "Later"
         },
         {
           "icon": "fas fa-lock",
           "title": "Filing lock",
           "text": "A period the accountant has locked cannot be reopened without their approval and a reason.",
-          "status": "Roadmap"
+          "status": "Later"
         }
       ],
       "access": {
@@ -2903,20 +3032,20 @@
         "title": "Help us with a sample file",
         "text": "A real file you import into Luca, Logo or Mikro lets us build the export format correctly. A sample without personal data is enough.",
         "button": "Contact us",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       },
       "cta": {
         "title": "Join the accountant pilot.",
         "text": "Try V1 with one of your clients. No payment is taken.",
         "button": "Contact us",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       }
     },
     "guvenlik": {
       "title": "Security and privacy",
       "hero": {
         "badge": "Security",
-        "title": "Trust by design, not by claim.",
+        "title": "What we have done, and what we have not.",
         "subtitle": "We state plainly how AgotaSoft ERP protects your data, and what we have not done yet."
       },
       "principles_title": "How it is designed",
@@ -3073,7 +3202,7 @@
         {
           "type": "cta",
           "title": "Have a question?",
-          "text": "Write to us about a product, early access or a custom project; the founders will reply.",
+          "text": "Write to us about a product, the ERP pilot or a custom project; the founders will reply.",
           "button": "Contact us",
           "url": "/contact-us"
         }

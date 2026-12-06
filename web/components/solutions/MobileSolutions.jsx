@@ -4,12 +4,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { useLocale } from "@/hooks/useLocale";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { getCatalog, productCount, productHref, statusLabel } from "@/lib/solutions";
+import { getVisibleCatalog, productCount, productHref, statusLabel } from "@/lib/solutions";
 
 export default function MobileSolutions({ title, onNavigate }) {
 	const locale = useLocale();
 	const prefix = localePrefix(locale);
-	const catalog = getCatalog(locale);
+	const catalog = getVisibleCatalog(locale);
 	const { ui } = catalog;
 	const [openId, setOpenId] = useState(null);
 

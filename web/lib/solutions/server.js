@@ -38,5 +38,7 @@ export function detailMetadata(locale, slug) {
 		description,
 		alternates: buildAlternates(`/solutions/${slug}`, locale),
 		openGraph: { title, description, type: "website" },
+		// In development: reachable by link, kept out of search results until it exists.
+		...(found.product.status === "soon" ? { robots: { index: false, follow: true } } : {}),
 	};
 }

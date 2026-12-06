@@ -2122,7 +2122,7 @@
         "badge": "Pilot · V1 Mart 2027",
         "title": "Siziň tassyklamaňyz bolmasa bir setir hem ýazmaýan ERP.",
         "subtitle": "AgotaSoft ERP-de agentler bank, e-resminama, töleg ýygnamak we aý ahyry işlerini taýýarlaýar. Siz tassyklaýarsyňyz; hasap kitabyna täsirini ýazmazdan öň görýärsiňiz.",
-        "cta_primary": "Irki elýeterlilik üçin habarlaşyň",
+        "cta_primary": "Synaga ýüz tutuň",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "Agentleri görüň",
         "cta_secondary_url": "#ajanlar",
@@ -2204,7 +2204,7 @@
         "eyebrow": "Agentler",
         "title": "Birinji tapgyryň agentleri",
         "subtitle": "Her agent bir işi öz üstüne alýar: maglumaty ýygnaýar, teklibi taýýarlaýar we sebäbini ýazýar. Karary siz berýärsiňiz.",
-        "badge": "Işlenip düzülýär",
+        "badge": "V1-de",
         "trigger_label": "Haçan işleýär",
         "prepares_label": "Näme taýýarlaýar",
         "approval_label": "Tassyklama",
@@ -2247,12 +2247,10 @@
           }
         ],
         "next": {
-          "badge": "Indiki tapgyr",
+          "badge": "Soň",
           "title": "Şertli sargyt agenti",
           "text": "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar."
-        },
-        "principle_title": "Ýörelge",
-        "principle": "Agentler tassyklamasyz hasap kitabyna ýazmaýar. Her teklip öz sebäbi we hasap kitabyna täsiri bilen gelýär. Her amal kimiň tassyklandygy bilen audit žurnalyna düşýär; gerek bolsa ters ýazgy bilen yzyna alynýar."
+        }
       },
       "tour": {
         "eyebrow": "Önüm bilen tanyşlyk",
@@ -2429,6 +2427,13 @@
       "trust": {
         "cards": [
           {
+            "eyebrow": "V1 gerimi",
+            "title": "Näme bar, näme ýok — bir tablisada",
+            "text": "V1-de näme bar, ondan soň näme geler we ERP bilkastlaýyn näme etmez.",
+            "link_label": "Gerim tablisasy",
+            "link": "/erp#kapsam"
+          },
+          {
             "eyebrow": "Maliýe maslahatçylary üçin",
             "title": "Müşderiňiziň aýy size taýýar gelsin",
             "text": "Ýapyş sanawy, deslapky barlag we eksport. Maslahatçynyň bellikleri müşderiniň ekranynda görünýär.",
@@ -2491,9 +2496,9 @@
       "title": "AgotaSoft ERP",
       "hero": {
         "badge": "Pilot · V1 Mart 2027",
-        "title": "AI esasly ERP: agentler taýýarlaýar, siz tassyklaýarsyňyz.",
+        "title": "Satuw, ammar, bank we buhgalteriýa bir ulgamda.",
         "subtitle": "Satuw, ätiýaçlyk, satyn alyş, bank we buhgalteriýa bir ulgamda. Gaýtalanýan işleri agentler taýýarlaýar; siziň tassyklamaňyz bolmasa hasap kitabyna hiç zat ýazylmaýar.",
-        "cta_primary": "Irki elýeterlilik üçin habarlaşyň",
+        "cta_primary": "Synaga ýüz tutuň",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "V1-iň çägi",
         "cta_secondary_url": "#kapsam",
@@ -2553,7 +2558,7 @@
         "eyebrow": "Agentler",
         "title": "Birinji tapgyryň agentleri",
         "subtitle": "Her agent bir işi öz üstüne alýar: maglumaty ýygnaýar, teklibi taýýarlaýar we sebäbini ýazýar. Karary siz berýärsiňiz.",
-        "badge": "Işlenip düzülýär",
+        "badge": "V1-de",
         "trigger_label": "Haçan işleýär",
         "prepares_label": "Näme taýýarlaýar",
         "approval_label": "Tassyklama",
@@ -2596,12 +2601,10 @@
           }
         ],
         "next": {
-          "badge": "Indiki tapgyr",
+          "badge": "Soň",
           "title": "Şertli sargyt agenti",
           "text": "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar."
-        },
-        "principle_title": "Ýörelge",
-        "principle": "Agentler tassyklamasyz hasap kitabyna ýazmaýar. Her teklip öz sebäbi we hasap kitabyna täsiri bilen gelýär. Her amal kimiň tassyklandygy bilen audit žurnalyna düşýär; gerek bolsa ters ýazgy bilen yzyna alynýar."
+        }
       },
       "tour": {
         "eyebrow": "Önüm bilen tanyşlyk",
@@ -2829,6 +2832,132 @@
         "text": "V1-i az sanly kärhana bilen bilelikde işe girizýäris. Töleg alynmaýar; formy dolduryň, size jaň ederis.",
         "button": "Biz bilen habarlaşyň",
         "url": "/contact-us?urun=erp#demo"
+      },
+      "scope_table": {
+        "eyebrow": "V1 gerimi",
+        "title": "V1-de näme bar, näme ýok",
+        "subtitle": "V1 2027-nji ýylyň martynda synag kärhanalary bilen işe girizilýär. Saýtdaky ähli bellikler şu tablisa laýyk.",
+        "cols": {
+          "area": "Ugur",
+          "item": "Näme",
+          "status": "Ýagdaý"
+        },
+        "status": {
+          "v1": "V1-de",
+          "later": "Soň",
+          "no": "Ýok"
+        },
+        "legend": "Soň: V1-den soň, synag kärhanalarynyň islegine görä; sene bermeýäris. Ýok: bilkastlaýyn edilmez.",
+        "rows": [
+          {
+            "key": "sales",
+            "area": "Satuw",
+            "item": "Satuw fakturasy we gaýtarmak, klawiatura bilen çalt faktura",
+            "status": "v1"
+          },
+          {
+            "key": "cari",
+            "area": "Hasaplaşyklar",
+            "item": "Kontragent kartoçkasy, göçürme, bergi möhleti, girdeji we tölegler",
+            "status": "v1"
+          },
+          {
+            "key": "stock",
+            "area": "Ammar",
+            "item": "Haryt, görnüş, ammarara geçirme, sanaw, kabul we iberiş",
+            "status": "v1"
+          },
+          {
+            "key": "purchase",
+            "area": "Satyn alyş",
+            "item": "Satyn alyş fakturasy; giç gelen faturanyň dogry döwre ýazylmagy",
+            "status": "v1"
+          },
+          {
+            "key": "bank_file",
+            "area": "Bank we kassa",
+            "item": "Göçürmäni faýldan import etmek, gabat getiriş düzgünleri, komissiýa ýazgysy",
+            "status": "v1"
+          },
+          {
+            "key": "ledger",
+            "area": "Buhgalteriýa",
+            "item": "Žurnal, aýlanma balansy, KDS hasaplaşygy, döwri ýapmak",
+            "status": "v1"
+          },
+          {
+            "key": "reports",
+            "area": "Hasabatlar",
+            "item": "Taýýar hasabatlar we «Sora»: ýönekeý dilde sorag, çeşmesi bilen jogap",
+            "status": "v1"
+          },
+          {
+            "key": "field",
+            "area": "Meýdan işi",
+            "item": "Telefonda ştrih-kod bilen kabul, iberiş we sanaw",
+            "status": "v1"
+          },
+          {
+            "key": "advisor",
+            "area": "Buhgalterler",
+            "item": "Ýapyş sanawy, deslapky barlag, buhgalter bellikleri, žurnaly umumy formatda eksport",
+            "status": "v1"
+          },
+          {
+            "key": "agents",
+            "area": "Agentler",
+            "item": "Bank, gelýän e-resminama, ýapyş we tölegi ýygnaýyş agentleri; diňe teklip taýýarlaýarlar",
+            "status": "v1"
+          },
+          {
+            "key": "edoc",
+            "area": "E-faktura",
+            "item": "Integrator baglanyşygy. V1-de resminamalar GİB portalyna el bilen ýüklenýär we ERP-de yzarlanýar",
+            "status": "later"
+          },
+          {
+            "key": "bank_api",
+            "area": "Bank",
+            "item": "Amallary bankdan göni almak",
+            "status": "later"
+          },
+          {
+            "key": "export_formats",
+            "area": "Buhgalterler",
+            "item": "Luca, Logo we Mikro formatlarynda göni eksport",
+            "status": "later"
+          },
+          {
+            "key": "advisor_multi",
+            "area": "Buhgalterler",
+            "item": "Ähli müşderiler paneli we beýannama gulpy",
+            "status": "later"
+          },
+          {
+            "key": "cheque",
+            "area": "Maliýe",
+            "item": "Çek we weksel portfeli, möhletler senenamasy",
+            "status": "later"
+          },
+          {
+            "key": "modules",
+            "area": "Modullar",
+            "item": "Satuw agenti, Ammar, Iberiş, Satyn alyş, Teklip, Sargyt, Diler, Önümçilik, Aýlyk",
+            "status": "later"
+          },
+          {
+            "key": "auto",
+            "area": "Agentler",
+            "item": "Tassyklamasyz hasaba ýazmak. Her teklibi ygtyýarly adam tassyklaýar",
+            "status": "no"
+          },
+          {
+            "key": "filing",
+            "area": "Beýannama",
+            "item": "Beýannamany taýýarlamak we tabşyrmak; bu buhgalteriňiziň programmasynda galýar",
+            "status": "no"
+          }
+        ]
       }
     },
     "musavir": {
@@ -2838,13 +2967,13 @@
         "title": "Müşderiňiziň aýy size taýýar gelsin.",
         "subtitle": "Ýapyş agenti aý ahyrynyň işlerini sanawa düzýär, deslapky barlag ýalňyşlary döwür ýapylmazdan öň görkezýär, ýetmeýän resminamalary müşderä ýatladýar. Siz belligiňizi galdyrýarsyňyz, müşderi ony öz ekranynda görýär.",
         "cta_primary": "Maslahatçy pilodyna goşulyň",
-        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "cta_primary_url": "/contact-us?urun=erp&rol=musavir#demo",
         "image": "/images/ai/musavir.png",
         "image_alt": "Maslahatçy ekrany: müşderiniň döwür ýagdaýy, deslapky barlag we bellikler",
         "caption": "Dizaýnyň deslapky görnüşi · mysal maglumat"
       },
       "features_eyebrow": "Näme bar",
-      "features_title": "Döwrüň ahyryndaky işi bölek-bölek däl, bütinleýin guraň.",
+      "features_title": "Aýyň ahyrynda elinizde boljaklar",
       "features": [
         {
           "icon": "fas fa-list-check",
@@ -2874,25 +3003,25 @@
           "icon": "fas fa-paper-plane",
           "title": "Ýetmeýän resminamalar barada ýatlatma",
           "text": "Ýapyş agenti ýetmeýän resminamalary sanawa düzýär we müşderä ýatlatmany siziň tassyklamaňyz bilen iberýär.",
-          "status": "Işlenip düzülýär"
+          "status": "V1-de"
         },
         {
           "icon": "fas fa-right-left",
           "title": "Luca, Logo, Mikro formatlary",
           "text": "Maksat programmaňyza göni eksport. Hakyky import faýlynyň mysalyna garaşýarys.",
-          "status": "Ýakynda"
+          "status": "Soň"
         },
         {
           "icon": "fas fa-table-cells",
           "title": "Köp müşderili panel",
           "text": "Ähli müşderileriň döwür ýagdaýy, deslapky barlag ýalňyşlary we açyk bellikleri bir ekranda.",
-          "status": "Ýol kartasy"
+          "status": "Soň"
         },
         {
           "icon": "fas fa-lock",
           "title": "Deklarasiýa gulpy",
           "text": "Maslahatçynyň gulplan döwri onuň tassyklamasy we sebäbi bolmasa açylyp bilinmeýär.",
-          "status": "Ýol kartasy"
+          "status": "Soň"
         }
       ],
       "access": {
@@ -2903,20 +3032,20 @@
         "title": "Mysal faýlyňyz bilen bize kömek ediň",
         "text": "Luca, Logo ýa-da Mikro programmasyna import edýän hakyky faýlyňyzyň mysaly eksport formatyny dogry gurmaga mümkinçilik berýär. Şahsy maglumatsyz mysal ýeterlik.",
         "button": "Biz bilen habarlaşyň",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       },
       "cta": {
         "title": "Maslahatçy pilodyna goşulyň.",
         "text": "Müşderileriňiziň biri bilen V1-i bilelikde synap görüň. Töleg alynmaýar.",
         "button": "Biz bilen habarlaşyň",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       }
     },
     "guvenlik": {
       "title": "Howpsuzlyk we KVKK",
       "hero": {
         "badge": "Howpsuzlyk",
-        "title": "Ynam sözde däl, dizaýnda.",
+        "title": "Näme etdik, näme entek edilmedi.",
         "subtitle": "AgotaSoft ERP-de nämäniň nähili goralýandygyny we nämäni entek etmändigimizi açyk ýazýarys."
       },
       "principles_title": "Nähili taslandy",

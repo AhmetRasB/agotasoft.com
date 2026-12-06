@@ -10,16 +10,13 @@ const PATHS = [
 	{ path: "/erp", changefreq: "weekly", priority: "0.9" },
 	{ path: "/musavir", changefreq: "monthly", priority: "0.8" },
 	{ path: "/guvenlik", changefreq: "monthly", priority: "0.7" },
-	{ path: "/crm", changefreq: "weekly", priority: "0.9" },
 	{ path: "/pre-accounting", changefreq: "weekly", priority: "0.9" },
-	{ path: "/lms", changefreq: "weekly", priority: "0.9" },
 	{ path: "/karlilik", changefreq: "weekly", priority: "0.9" },
 	{ path: "/adisyon-qr", changefreq: "weekly", priority: "0.9" },
-	{ path: "/mobil-barkod", changefreq: "monthly", priority: "0.7" },
 	{ path: "/kurumsal-website", changefreq: "monthly", priority: "0.7" },
 	{ path: "/pricing", changefreq: "monthly", priority: "0.7" },
 	{ path: "/faq", changefreq: "monthly", priority: "0.5" },
-	...detailSlugs().map((slug) => ({ path: `/solutions/${slug}`, changefreq: "monthly", priority: "0.6" })),
+	...detailSlugs({ listedOnly: true }).map((slug) => ({ path: `/solutions/${slug}`, changefreq: "monthly", priority: "0.6" })),
 ];
 
 function urlFor(path, locale) {

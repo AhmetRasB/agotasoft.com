@@ -70,11 +70,6 @@ export function AgentsSection({ slug = "home_ai" }) {
 						</p>
 					</div>
 				) : null}
-				{agents.principle ? (
-					<p className="ai-principle">
-						<strong>{agents.principle_title}:</strong> {agents.principle}
-					</p>
-				) : null}
 			</div>
 		</section>
 	);
@@ -190,7 +185,7 @@ export function TrustCards({ slug = "home_ai" }) {
 	if (!trust?.cards?.length) return null;
 	return (
 		<section className="agf-section ai-band ai-band--soft">
-			<div className="agf-container ai-two">
+			<div className={`agf-container ${trust.cards.length === 3 ? "ai-grid3" : "ai-two"}`}>
 				{trust.cards.map((card) => (
 					<a className="ai-card ai-trust" href={href(card.link)} key={card.title}>
 						<p className="ai-eyebrow">{card.eyebrow}</p>
@@ -321,6 +316,43 @@ export function ScopeGrid({ slug = "erp_ai" }) {
 	);
 }
 
+// One table for what is in V1, what comes later and what the ERP will not do.
+const SCOPE_TONE = { v1: "solid", later: "line", no: "soft" };
+export function ScopeTable({ slug = "erp_ai" }) {
+	const table = useAiPage(slug).scope_table;
+	if (!table) return null;
+	return (
+		<section className="agf-section ai-band" id="kapsam">
+			<div className="agf-container">
+				<SectionHead eyebrow={table.eyebrow} title={table.title} subtitle={table.subtitle} />
+				<div className="ai-scope-wrap">
+					<table className="ai-scope">
+						<thead>
+							<tr>
+								<th scope="col">{table.cols.area}</th>
+								<th scope="col">{table.cols.item}</th>
+								<th scope="col">{table.cols.status}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{table.rows.map((row) => (
+								<tr key={row.key} className={`is-${row.status}`}>
+									<th scope="row">{row.area}</th>
+									<td>{row.item}</td>
+									<td>
+										<Tag tone={SCOPE_TONE[row.status]}>{table.status[row.status]}</Tag>
+									</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+				<p className="ai-note">{table.legend}</p>
+			</div>
+		</section>
+	);
+}
+
 export function Roadmap({ slug = "erp_ai" }) {
 	const roadmap = useAiPage(slug).roadmap;
 	if (!roadmap) return null;
@@ -377,7 +409,7 @@ export function StatusFeatures({ slug = "musavir" }) {
 						<div className="ai-card ai-feature" key={item.title}>
 							<div className="ai-agent-top">
 								<span className="ai-step-num">{String(i + 1).padStart(2, "0")}</span>
-								<Tag tone={item.done || (item.done === undefined && i < 4) ? "solid" : "line"}>{item.status}</Tag>
+								<Tag tone={item.done || (item.done === undefined && item.status === features[0].status) ? "solid" : "line"}>{item.status}</Tag>
 							</div>
 							<h3>{item.title}</h3>
 							<p>{item.text}</p>

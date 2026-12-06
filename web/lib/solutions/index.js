@@ -15,6 +15,23 @@ export function getCatalog(locale) {
 	return CATALOGS[locale] || CATALOGS[DEFAULT_LOCALE];
 }
 
+// What the menu and /solutions list: only products that exist today (live) and the ERP pilot.
+// Products in development keep their detail pages but are not listed (no "Yakında" pile).
+const VISIBLE = {};
+export function getVisibleCatalog(locale) {
+	const key = CATALOGS[locale] ? locale : DEFAULT_LOCALE;
+	if (!VISIBLE[key]) {
+		const catalog = CATALOGS[key];
+		VISIBLE[key] = {
+			...catalog,
+			categories: catalog.categories
+				.map((category) => ({ ...category, products: category.products.filter((product) => product.status !== "soon") }))
+				.filter((category) => category.products.length),
+		};
+	}
+	return VISIBLE[key];
+}
+
 export function productCount(catalog) {
 	return catalog.categories.reduce((sum, category) => sum + category.products.length, 0);
 }
@@ -32,9 +49,20 @@ export function productHref(product, prefix) {
 	return withLocale(product.href || `/solutions/${product.slug}`, prefix);
 }
 
-export function detailSlugs() {
+// Own-page products still in development (/crm, /lms, /mobil-barkod): kept off menus and footers.
+const UNLISTED_PATHS = new Set(
+	catalogTr.categories.flatMap((category) =>
+		category.products.filter((product) => product.status === "soon" && product.href?.startsWith("/")).map((product) => product.href),
+	),
+);
+export function isUnlistedPath(url) {
+	const path = `/${String(url || "").replace(/^\/+|\/+$/g, "")}`;
+	return UNLISTED_PATHS.has(path);
+}
+
+export function detailSlugs({ listedOnly = false } = {}) {
 	return CATALOGS[DEFAULT_LOCALE].categories.flatMap((category) =>
-		category.products.filter((product) => !product.href).map((product) => product.slug),
+		category.products.filter((product) => !product.href && (!listedOnly || product.status !== "soon")).map((product) => product.slug),
 	);
 }
 
