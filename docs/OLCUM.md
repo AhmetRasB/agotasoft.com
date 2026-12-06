@@ -13,7 +13,20 @@ planlayalim.com, karlilik.net ve qrmenu.agotasoft.com kendi kodlarında aynı ku
 | §3 CAPI | `.env`'de `META_PIXEL_ID` + `META_CAPI_TOKEN` varsa lead, tarayıcıdaki aynı `event_id` ile Meta'ya sunucudan da gider (`admin/src/ServerEvents.php`). |
 | §5 KVKK | Çerez banner'ı (5 dil), Consent Mode v2 varsayılanı "denied"; GTM yalnızca "Kabul Et"ten sonra yüklenir. Altbilgideki "Çerez tercihleri" bağlantısı kararı geri açar. |
 
-`NEXT_PUBLIC_GTM_ID` boşken sitede hiçbir izleme ve banner yoktur (şu anki canlı durum).
+`NEXT_PUBLIC_GTM_ID` ve `NEXT_PUBLIC_POSTHOG_KEY` boşken sitede hiçbir izleme ve banner yoktur. Canlıda ikisi de dolu (aşağıya bakın).
+
+## Canlı kurulum (6 Aralık 2026)
+
+| Araç | Durum |
+|---|---|
+| GTM | `GTM-NJPZZRWM` ("Agota Software" hesabı, kapsayıcı "agotasoft.com"), sürüm 2 yayında: GA4 Google etiketi, `generate_lead` ve `view_item` olay etiketleri, `event_id` / `lead_product` dataLayer değişkenleri. |
+| GA4 | Mülk "Agota Software" (354022290), web akışı agotasoft.com, ölçüm kimliği `G-VRRX15WM7G`. Gelişmiş ölçüm SPA sayfa geçişlerini sayar. |
+| PostHog | EU bulut, "AgotaSoft" org, "Default project" (234566). Ücretsiz planda tek proje olduğu için CepteNeVar ile ortak; agotasoft.com olayları `site = agotasoft.com` özelliği ve `$host` ile ayrılır. Yalnızca çerez onayından sonra yüklenir. |
+| Search Console | `sc-domain:agotasoft.com` doğrulanmış; `https://agotasoft.com/sitemap.xml` gönderildi (Başarılı, 460 URL). Eski hatalı "site haritası" kayıtları (tek tek sayfa URL'leri, 2025) listede duruyor, zararsız. |
+| Bing Webmaster | Search Console'dan içe aktarıldı, site haritası gönderildi. |
+
+Kimlikler `web/.env.production` dosyasında (tarayıcıya giden herkese açık değerler, sır değil).
+Kalan: ilk demo talebinden sonra GA4 > Yönetici > Etkinlikler'de `generate_lead`'i önemli etkinlik olarak işaretleyin; Meta Pixel / Google Ads etiketleri reklam başlayınca GTM'e eklenir.
 
 ## Sizin yapacaklarınız
 
