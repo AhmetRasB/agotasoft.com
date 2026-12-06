@@ -2551,6 +2551,10 @@
     "terms_label": "Условия использования",
     "terms_url": "/terms-and-condition",
     "cookies_label": "Политика cookie",
-    "cookies_url": "/cookies-policy"
+    "cookies_url": "/cookies-policy",
+    "kvkk_label": "Уведомление KVKK",
+    "kvkk_url": "/kvkk",
+    "refund_label": "Возврат и отмена",
+    "refund_url": "/iade-ve-iptal"
   }
 }

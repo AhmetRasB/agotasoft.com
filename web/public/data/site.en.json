@@ -2551,6 +2551,10 @@
     "terms_label": "Terms of Service",
     "terms_url": "/terms-and-condition",
     "cookies_label": "Cookie Policy",
-    "cookies_url": "/cookies-policy"
+    "cookies_url": "/cookies-policy",
+    "kvkk_label": "KVKK Privacy Notice",
+    "kvkk_url": "/kvkk",
+    "refund_label": "Refunds & Cancellation",
+    "refund_url": "/iade-ve-iptal"
   }
 }
