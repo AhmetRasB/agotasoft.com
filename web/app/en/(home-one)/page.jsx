@@ -1,5 +1,5 @@
 import AiHero from "@/components/ai/AiHero";
-import { AgentsSection, AiCta, HowItWorks, ModulesSection, ProductTour, ReadyProducts, TrustCards } from "@/components/ai/Sections";
+import { AgentsSection, AiCta, HowItWorks, ProductTour, ReadyProducts, TrustCards } from "@/components/ai/Sections";
 
 function Home() {
 	return (
@@ -8,7 +8,6 @@ function Home() {
 			<HowItWorks />
 			<AgentsSection />
 			<ProductTour />
-			<ModulesSection />
 			<TrustCards />
 			<ReadyProducts />
 			<AiCta />

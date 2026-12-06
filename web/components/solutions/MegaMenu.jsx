@@ -5,12 +5,12 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "@/hooks/useLocale";
 import { localePrefix, withLocale } from "@/lib/i18n/config";
-import { getCatalog, groupedCategories, productCount, productHref, statusLabel } from "@/lib/solutions";
+import { getVisibleCatalog, groupedCategories, productCount, productHref, statusLabel } from "@/lib/solutions";
 
 export default function MegaMenu({ title }) {
 	const locale = useLocale();
 	const prefix = localePrefix(locale);
-	const catalog = getCatalog(locale);
+	const catalog = getVisibleCatalog(locale);
 	const { ui } = catalog;
 	const pathname = usePathname();
 	const [open, setOpen] = useState(false);

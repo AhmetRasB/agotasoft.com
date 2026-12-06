@@ -5,7 +5,7 @@ const agents = {
 	eyebrow: "Agentler",
 	title: "Birinji tapgyryň agentleri",
 	subtitle: "Her agent bir işi öz üstüne alýar: maglumaty ýygnaýar, teklibi taýýarlaýar we sebäbini ýazýar. Karary siz berýärsiňiz.",
-	badge: "Işlenip düzülýär",
+	badge: "V1-de",
 	trigger_label: "Haçan işleýär",
 	prepares_label: "Näme taýýarlaýar",
 	approval_label: "Tassyklama",
@@ -15,9 +15,7 @@ const agents = {
 		{ key: "kapanis", icon: "fas fa-calendar-check", title: "Ýapyş we maslahatçy agenti", text: "Aý ahyryny maliýe maslahatçyňyz (SMMM) üçin taýýar edýär.", trigger: "Döwrüň ahyry ýakynlaşanda ýa-da maslahatçy bellik galdyranda", prepares: "Ýapyş barlag sanawy, KDV (GBS) hasaplaşygynyň deslapky görnüşi, ýetmeýän resminamalaryň sanawy", approval: "Döwri diňe ygtyýarly adam ýapýar" },
 		{ key: "tahsilat", icon: "fas fa-hand-holding-dollar", title: "Töleg ýygnamak agenti", text: "Möhleti gelen algylary ýatladýar, töleg wadasyny yzarlaýar.", trigger: "Töleg möhleti gelende we müşderi jogap berende", prepares: "Basgançakly ýatlatma haty, töleg wadasynyň ýazgysy, satuw wekili üçin baryp görmek tabşyrygy", approval: "Her hat siziň tassyklamaňyz bilen iberilýär" },
 	],
-	next: { badge: "Indiki tapgyr", title: "Şertli sargyt agenti", text: "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar." },
-	principle_title: "Ýörelge",
-	principle: "Agentler tassyklamasyz hasap kitabyna ýazmaýar. Her teklip öz sebäbi we hasap kitabyna täsiri bilen gelýär. Her amal kimiň tassyklandygy bilen audit žurnalyna düşýär; gerek bolsa ters ýazgy bilen yzyna alynýar.",
+	next: { badge: "Soň", title: "Şertli sargyt agenti", text: "Ätiýaçlyk çäkden aşak düşende we baha şertiňiz ýerine ýetende sargyt taslamasyny taýýarlaýar." },
 };
 
 const tour = {
@@ -76,7 +74,7 @@ const homeAi = {
 		badge: "Pilot · V1 Mart 2027",
 		title: "Siziň tassyklamaňyz bolmasa bir setir hem ýazmaýan ERP.",
 		subtitle: "AgotaSoft ERP-de agentler bank, e-resminama, töleg ýygnamak we aý ahyry işlerini taýýarlaýar. Siz tassyklaýarsyňyz; hasap kitabyna täsirini ýazmazdan öň görýärsiňiz.",
-		cta_primary: "Irki elýeterlilik üçin habarlaşyň",
+		cta_primary: "Synaga ýüz tutuň",
 		cta_primary_url: contact,
 		cta_secondary: "Agentleri görüň",
 		cta_secondary_url: "#ajanlar",
@@ -126,6 +124,7 @@ const homeAi = {
 	modules,
 	trust: {
 		cards: [
+			{ eyebrow: "V1 gerimi", title: "Näme bar, näme ýok — bir tablisada", text: "V1-de näme bar, ondan soň näme geler we ERP bilkastlaýyn näme etmez.", link_label: "Gerim tablisasy", link: "/erp#kapsam" },
 			{ eyebrow: "Maliýe maslahatçylary üçin", title: "Müşderiňiziň aýy size taýýar gelsin", text: "Ýapyş sanawy, deslapky barlag we eksport. Maslahatçynyň bellikleri müşderiniň ekranynda görünýär.", link_label: "Maslahatçy sahypasy", link: "/musavir" },
 			{ eyebrow: "Howpsuzlyk we KVKK", title: "Näme edendigimizi we nämäni entek etmändigimizi ýazýarys", text: "Tassyklama ýörelgesi, audit žurnaly, rol hukuklary we kompaniýalaryň arasynda maglumat izolýasiýasy.", link_label: "Howpsuzlyk sahypasy", link: "/guvenlik" },
 		],
@@ -150,9 +149,9 @@ const erpAi = {
 	title: "AgotaSoft ERP",
 	hero: {
 		badge: "Pilot · V1 Mart 2027",
-		title: "AI esasly ERP: agentler taýýarlaýar, siz tassyklaýarsyňyz.",
+		title: "Satuw, ammar, bank we buhgalteriýa bir ulgamda.",
 		subtitle: "Satuw, ätiýaçlyk, satyn alyş, bank we buhgalteriýa bir ulgamda. Gaýtalanýan işleri agentler taýýarlaýar; siziň tassyklamaňyz bolmasa hasap kitabyna hiç zat ýazylmaýar.",
-		cta_primary: "Irki elýeterlilik üçin habarlaşyň",
+		cta_primary: "Synaga ýüz tutuň",
 		cta_primary_url: contact,
 		cta_secondary: "V1-iň çägi",
 		cta_secondary_url: "#kapsam",
@@ -207,22 +206,22 @@ const musavir = {
 		title: "Müşderiňiziň aýy size taýýar gelsin.",
 		subtitle: "Ýapyş agenti aý ahyrynyň işlerini sanawa düzýär, deslapky barlag ýalňyşlary döwür ýapylmazdan öň görkezýär, ýetmeýän resminamalary müşderä ýatladýar. Siz belligiňizi galdyrýarsyňyz, müşderi ony öz ekranynda görýär.",
 		cta_primary: "Maslahatçy pilodyna goşulyň",
-		cta_primary_url: "/contact-us?urun=agota-musavir#demo",
+		cta_primary_url: "/contact-us?urun=erp&rol=musavir#demo",
 		image: "/images/ai/musavir.png",
 		image_alt: "Maslahatçy ekrany: müşderiniň döwür ýagdaýy, deslapky barlag we bellikler",
 		caption: "Dizaýnyň deslapky görnüşi · mysal maglumat",
 	},
 	features_eyebrow: "Näme bar",
-	features_title: "Döwrüň ahyryndaky işi bölek-bölek däl, bütinleýin guraň.",
+	features_title: "Aýyň ahyrynda elinizde boljaklar",
 	features: [
 		{ icon: "fas fa-list-check", title: "Ýapyş sanawy", text: "Deňleşdirme, bank gabat getirmesi, walýuta kursy boýunça gaýtadan bahalandyrma we KDV barlagynyň ýagdaýy bir sanawda.", status: "V1-de" },
 		{ icon: "fas fa-magnifying-glass", title: "Deslapky barlag", text: "Kontragentsiz ýazgy, ýetmeýän resminama goşundysy, deňagramsyz ýazgy ýaly ýalňyşlar döwür ýapylmazdan öň sanawa çykarylýar.", status: "V1-de" },
 		{ icon: "fas fa-comment-dots", title: "Maslahatçynyň bellikleri", text: "Ýazga ýa-da döwre bellik galdyrýarsyňyz; müşderi ony öz ekranynda görýär we jogap berýär.", status: "V1-de" },
 		{ icon: "fas fa-file-export", title: "Eksport", text: "Žurnal umumy formatda faýl görnüşinde eksport edilýär; deňagramsyz ýazgy bar bolsa faýl döredilmeýär.", status: "V1-de" },
-		{ icon: "fas fa-paper-plane", title: "Ýetmeýän resminamalar barada ýatlatma", text: "Ýapyş agenti ýetmeýän resminamalary sanawa düzýär we müşderä ýatlatmany siziň tassyklamaňyz bilen iberýär.", status: "Işlenip düzülýär" },
-		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro formatlary", text: "Maksat programmaňyza göni eksport. Hakyky import faýlynyň mysalyna garaşýarys.", status: "Ýakynda" },
-		{ icon: "fas fa-table-cells", title: "Köp müşderili panel", text: "Ähli müşderileriň döwür ýagdaýy, deslapky barlag ýalňyşlary we açyk bellikleri bir ekranda.", status: "Ýol kartasy" },
-		{ icon: "fas fa-lock", title: "Deklarasiýa gulpy", text: "Maslahatçynyň gulplan döwri onuň tassyklamasy we sebäbi bolmasa açylyp bilinmeýär.", status: "Ýol kartasy" },
+		{ icon: "fas fa-paper-plane", title: "Ýetmeýän resminamalar barada ýatlatma", text: "Ýapyş agenti ýetmeýän resminamalary sanawa düzýär we müşderä ýatlatmany siziň tassyklamaňyz bilen iberýär.", status: "V1-de" },
+		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro formatlary", text: "Maksat programmaňyza göni eksport. Hakyky import faýlynyň mysalyna garaşýarys.", status: "Soň" },
+		{ icon: "fas fa-table-cells", title: "Köp müşderili panel", text: "Ähli müşderileriň döwür ýagdaýy, deslapky barlag ýalňyşlary we açyk bellikleri bir ekranda.", status: "Soň" },
+		{ icon: "fas fa-lock", title: "Deklarasiýa gulpy", text: "Maslahatçynyň gulplan döwri onuň tassyklamasy we sebäbi bolmasa açylyp bilinmeýär.", status: "Soň" },
 	],
 	access: {
 		title: "Maslahatçynyň maglumatlaryny kim görýär",
@@ -232,13 +231,13 @@ const musavir = {
 		title: "Mysal faýlyňyz bilen bize kömek ediň",
 		text: "Luca, Logo ýa-da Mikro programmasyna import edýän hakyky faýlyňyzyň mysaly eksport formatyny dogry gurmaga mümkinçilik berýär. Şahsy maglumatsyz mysal ýeterlik.",
 		button: "Biz bilen habarlaşyň",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 	cta: {
 		title: "Maslahatçy pilodyna goşulyň.",
 		text: "Müşderileriňiziň biri bilen V1-i bilelikde synap görüň. Töleg alynmaýar.",
 		button: "Biz bilen habarlaşyň",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 };
 
@@ -246,7 +245,7 @@ const guvenlik = {
 	title: "Howpsuzlyk we KVKK",
 	hero: {
 		badge: "Howpsuzlyk",
-		title: "Ynam sözde däl, dizaýnda.",
+		title: "Näme etdik, näme entek edilmedi.",
 		subtitle: "AgotaSoft ERP-de nämäniň nähili goralýandygyny we nämäni entek etmändigimizi açyk ýazýarys.",
 	},
 	principles_title: "Nähili taslandy",

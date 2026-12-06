@@ -6,6 +6,7 @@ import { withLocale } from "@/lib/i18n/config";
 import LanguageSwitcher from "@/components/common/header/LanguageSwitcher";
 import ResponsiveImage from "@/components/common/ResponsiveImage";
 import { ConsentLink } from "@/components/common/Analytics";
+import { isUnlistedPath } from "@/lib/solutions";
 
 function Footer() {
 	const cms = useCms();
@@ -60,7 +61,7 @@ function Footer() {
 					<div className="agf-footer-col">
 						<h2 className="agf-footer-title">{footer.col2_title || "Çözümlerimiz"}</h2>
 						<ul>
-							{(footer.col2_links || []).map((link) => (
+							{(footer.col2_links || []).filter((link) => !isUnlistedPath(link.url)).map((link) => (
 								<li key={link.url}>
 									<Link href={withLocale(link.url, prefix)}>{link.label}</Link>
 								</li>

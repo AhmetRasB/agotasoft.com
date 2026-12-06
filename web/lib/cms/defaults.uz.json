@@ -2122,7 +2122,7 @@
         "badge": "Pilot · V1 2027-yil mart",
         "title": "Tasdiqsiz birorta qator ham yozmaydigan ERP.",
         "subtitle": "AgotaSoft ERPda agentlar bank, e-hujjat, to'lovlarni undirish va oy oxiri ishlarini tayyorlaydi. Siz tasdiqlaysiz va saqlashdan oldin daftarga ta'sirini ko'rasiz.",
-        "cta_primary": "Erta kirish uchun bog'laning",
+        "cta_primary": "Sinovga ariza bering",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "Agentlarni ko'rish",
         "cta_secondary_url": "#ajanlar",
@@ -2204,7 +2204,7 @@
         "eyebrow": "Agentlar",
         "title": "Birinchi to'lqin agentlari",
         "subtitle": "Har bir agent bitta ishni o'z zimmasiga oladi: ma'lumotni yig'adi, taklifni tayyorlaydi va asosini yozib qo'yadi. Qaror sizda qoladi.",
-        "badge": "Ishlab chiqilmoqda",
+        "badge": "V1'da",
         "trigger_label": "Qachon ishga tushadi",
         "prepares_label": "Nima tayyorlaydi",
         "approval_label": "Tasdiqlash",
@@ -2247,12 +2247,10 @@
           }
         ],
         "next": {
-          "badge": "Keyingi to'lqin",
+          "badge": "Keyin",
           "title": "Shartli buyurtma agenti",
           "text": "Tovar qoldig'i chegaradan pastga tushganda va narx shartingiz bajarilganda buyurtma qoralamasini tayyorlaydi."
-        },
-        "principle_title": "Tamoyil",
-        "principle": "Agentlar tasdiqsiz daftarga yozmaydi. Har bir taklif asosi va daftarga ta'siri bilan keladi. Har bir amal kim tasdiqlagani bilan birga audit jurnaliga yoziladi; kerak bo'lsa, teskari yozuv (storno) bilan bekor qilinadi."
+        }
       },
       "tour": {
         "eyebrow": "Mahsulot bilan tanishuv",
@@ -2429,6 +2427,13 @@
       "trust": {
         "cards": [
           {
+            "eyebrow": "V1 qamrovi",
+            "title": "Nima bor, nima yo'qligini bitta jadvalda yozdik",
+            "text": "V1'da nima bor, undan keyin nima keladi va ERP ataylab nimani qilmaydi.",
+            "link_label": "Qamrov jadvali",
+            "link": "/erp#kapsam"
+          },
+          {
             "eyebrow": "Moliyaviy maslahatchilar uchun",
             "title": "Mijozingizning oyi sizga tayyor holda kelsin",
             "text": "Yopish ro'yxati, oldindan tekshiruv va eksport. Maslahatchi izohlari mijozning ekranida ko'rinadi.",
@@ -2491,9 +2496,9 @@
       "title": "AgotaSoft ERP",
       "hero": {
         "badge": "Pilot · V1 2027-yil mart",
-        "title": "AI-native ERP: agentlar tayyorlaydi, siz tasdiqlaysiz.",
+        "title": "Savdo, ombor, bank va buxgalteriya bitta tizimda.",
         "subtitle": "Sotuv, ombor, xarid, bank va buxgalteriya bitta tizimda. Takrorlanadigan ishlarni agentlar tayyorlaydi; sizning tasdig'ingizsiz daftarga hech narsa yozilmaydi.",
-        "cta_primary": "Erta kirish uchun bog'laning",
+        "cta_primary": "Sinovga ariza bering",
         "cta_primary_url": "/contact-us?urun=erp#demo",
         "cta_secondary": "V1 qamrovi",
         "cta_secondary_url": "#kapsam",
@@ -2553,7 +2558,7 @@
         "eyebrow": "Agentlar",
         "title": "Birinchi to'lqin agentlari",
         "subtitle": "Har bir agent bitta ishni o'z zimmasiga oladi: ma'lumotni yig'adi, taklifni tayyorlaydi va asosini yozib qo'yadi. Qaror sizda qoladi.",
-        "badge": "Ishlab chiqilmoqda",
+        "badge": "V1'da",
         "trigger_label": "Qachon ishga tushadi",
         "prepares_label": "Nima tayyorlaydi",
         "approval_label": "Tasdiqlash",
@@ -2596,12 +2601,10 @@
           }
         ],
         "next": {
-          "badge": "Keyingi to'lqin",
+          "badge": "Keyin",
           "title": "Shartli buyurtma agenti",
           "text": "Tovar qoldig'i chegaradan pastga tushganda va narx shartingiz bajarilganda buyurtma qoralamasini tayyorlaydi."
-        },
-        "principle_title": "Tamoyil",
-        "principle": "Agentlar tasdiqsiz daftarga yozmaydi. Har bir taklif asosi va daftarga ta'siri bilan keladi. Har bir amal kim tasdiqlagani bilan birga audit jurnaliga yoziladi; kerak bo'lsa, teskari yozuv (storno) bilan bekor qilinadi."
+        }
       },
       "tour": {
         "eyebrow": "Mahsulot bilan tanishuv",
@@ -2829,6 +2832,132 @@
         "text": "V1 ni cheklangan miqdordagi korxonalar bilan birgalikda ishga tushiryapmiz. To'lov olinmaydi; shaklni to'ldiring, biz sizga qo'ng'iroq qilamiz.",
         "button": "Biz bilan bog'laning",
         "url": "/contact-us?urun=erp#demo"
+      },
+      "scope_table": {
+        "eyebrow": "V1 qamrovi",
+        "title": "V1'da nima bor, nima yo'q",
+        "subtitle": "V1 2027-yil martida sinov korxonalari bilan ishga tushadi. Saytdagi barcha belgilar shu jadvalga mos.",
+        "cols": {
+          "area": "Soha",
+          "item": "Nima",
+          "status": "Holat"
+        },
+        "status": {
+          "v1": "V1'da",
+          "later": "Keyin",
+          "no": "Yo'q"
+        },
+        "legend": "Keyin: V1'dan so'ng, sinov korxonalari ehtiyojiga qarab; sana bermaymiz. Yo'q: ataylab qilinmaydi.",
+        "rows": [
+          {
+            "key": "sales",
+            "area": "Savdo",
+            "item": "Savdo hisob-fakturasi va qaytarish, klaviaturada tez hisob-faktura",
+            "status": "v1"
+          },
+          {
+            "key": "cari",
+            "area": "Kontragentlar",
+            "item": "Kontragent kartasi, ko'chirma, qarz muddati, tushum va to'lovlar",
+            "status": "v1"
+          },
+          {
+            "key": "stock",
+            "area": "Ombor",
+            "item": "Mahsulot, variant, omborlararo ko'chirish, inventarizatsiya, qabul va jo'natish",
+            "status": "v1"
+          },
+          {
+            "key": "purchase",
+            "area": "Xarid",
+            "item": "Xarid hisob-fakturasi; kech kelgan hujjat to'g'ri davrga yoziladi",
+            "status": "v1"
+          },
+          {
+            "key": "bank_file",
+            "area": "Bank va kassa",
+            "item": "Ko'chirmani fayldan import qilish, moslashtirish qoidalari, komissiya yozuvi",
+            "status": "v1"
+          },
+          {
+            "key": "ledger",
+            "area": "Buxgalteriya",
+            "item": "Jurnal, aylanma qaydnoma, QQS hisobga olish, davrni yopish",
+            "status": "v1"
+          },
+          {
+            "key": "reports",
+            "area": "Hisobotlar",
+            "item": "Tayyor hisobotlar va «So'rang»: oddiy tilda savol, manbasi bilan javob",
+            "status": "v1"
+          },
+          {
+            "key": "field",
+            "area": "Dala ishi",
+            "item": "Telefonda shtrix-kod bilan qabul, jo'natish va inventarizatsiya",
+            "status": "v1"
+          },
+          {
+            "key": "advisor",
+            "area": "Buxgalterlar",
+            "item": "Yopish ro'yxati, oldindan tekshiruv, buxgalter izohlari, jurnalni umumiy formatda eksport",
+            "status": "v1"
+          },
+          {
+            "key": "agents",
+            "area": "Agentlar",
+            "item": "Bank, kiruvchi e-hujjat, yopish va undirish agentlari; faqat taklif tayyorlaydi",
+            "status": "v1"
+          },
+          {
+            "key": "edoc",
+            "area": "E-faktura",
+            "item": "Integrator ulanishi. V1'da hujjatlar GİB portaliga qo'lda yuklanadi va ERP'da kuzatiladi",
+            "status": "later"
+          },
+          {
+            "key": "bank_api",
+            "area": "Bank",
+            "item": "Operatsiyalarni bankdan to'g'ridan-to'g'ri olish",
+            "status": "later"
+          },
+          {
+            "key": "export_formats",
+            "area": "Buxgalterlar",
+            "item": "Luca, Logo va Mikro formatlarida to'g'ridan-to'g'ri eksport",
+            "status": "later"
+          },
+          {
+            "key": "advisor_multi",
+            "area": "Buxgalterlar",
+            "item": "Barcha mijozlar paneli va deklaratsiya qulfi",
+            "status": "later"
+          },
+          {
+            "key": "cheque",
+            "area": "Moliya",
+            "item": "Chek va veksel portfeli, muddatlar taqvimi",
+            "status": "later"
+          },
+          {
+            "key": "modules",
+            "area": "Modullar",
+            "item": "Savdo agenti, Ombor, Jo'natish, Xarid, Taklif, Buyurtma, Diler, Ishlab chiqarish, Ish haqi",
+            "status": "later"
+          },
+          {
+            "key": "auto",
+            "area": "Agentlar",
+            "item": "Tasdiqsiz hisobga yozish. Har bir taklifni vakolatli shaxs tasdiqlaydi",
+            "status": "no"
+          },
+          {
+            "key": "filing",
+            "area": "Deklaratsiya",
+            "item": "Deklaratsiya tayyorlash va topshirish; bu buxgalteringiz dasturida qoladi",
+            "status": "no"
+          }
+        ]
       }
     },
     "musavir": {
@@ -2838,61 +2967,61 @@
         "title": "Mijozingizning oyi sizga tayyor holda kelsin.",
         "subtitle": "Yopish agenti oy oxiri ishlarini ro'yxatga oladi, oldindan tekshiruv xatolarni davr yopilishidan oldin ko'rsatadi, yetishmayotgan hujjatlarni mijozga eslatadi. Siz izoh qoldirasiz, mijoz uni o'z ekranida ko'radi.",
         "cta_primary": "Maslahatchilar pilotiga qo'shiling",
-        "cta_primary_url": "/contact-us?urun=agota-musavir#demo",
+        "cta_primary_url": "/contact-us?urun=erp&rol=musavir#demo",
         "image": "/images/ai/musavir.png",
         "image_alt": "Maslahatchi ekrani: mijozning davr holati, oldindan tekshiruv va izohlar",
         "caption": "Dizayn namoyishi · namunaviy ma'lumotlar"
       },
       "features_eyebrow": "Nimalar bor",
-      "features_title": "Davr oxiri ishini bo'laklab emas, yaxlit tashkil qiling.",
+      "features_title": "Oy oxirida qo'lingizda bo'ladiganlar",
       "features": [
         {
           "icon": "fas fa-list-check",
           "title": "Yopish ro'yxati",
           "text": "Solishtirma dalolatnoma, bank moslashtirish, valyuta qayta baholash va QQS tekshiruvi holati bitta ro'yxatda.",
-          "status": "V1 da"
+          "status": "V1'da"
         },
         {
           "icon": "fas fa-magnifying-glass",
           "title": "Oldindan tekshiruv",
           "text": "Kontragentsiz yozuv, ilova qilinmagan hujjat, muvozanatsiz yozuv kabi xatolar davr yopilishidan oldin ro'yxatga olinadi.",
-          "status": "V1 da"
+          "status": "V1'da"
         },
         {
           "icon": "fas fa-comment-dots",
           "title": "Maslahatchi izohlari",
           "text": "Yozuvga yoki davrga izoh qoldirasiz; mijoz uni o'z ekranida ko'radi va javob beradi.",
-          "status": "V1 da"
+          "status": "V1'da"
         },
         {
           "icon": "fas fa-file-export",
           "title": "Eksport",
           "text": "Jurnal umumiy formatdagi fayl sifatida eksport qilinadi; muvozanatsiz yozuv bo'lsa, fayl yaratilmaydi.",
-          "status": "V1 da"
+          "status": "V1'da"
         },
         {
           "icon": "fas fa-paper-plane",
           "title": "Yetishmayotgan hujjatlar haqida eslatma",
           "text": "Yopish agenti yetishmayotgan hujjatlarni ro'yxatga oladi va mijozga eslatmani sizning tasdig'ingiz bilan yuboradi.",
-          "status": "Ishlab chiqilmoqda"
+          "status": "V1'da"
         },
         {
           "icon": "fas fa-right-left",
           "title": "Luca, Logo, Mikro formatlari",
           "text": "Maqsadli dasturingizga to'g'ridan-to'g'ri eksport. Haqiqiy import namunasini kutyapmiz.",
-          "status": "Tez orada"
+          "status": "Keyin"
         },
         {
           "icon": "fas fa-table-cells",
           "title": "Ko'p mijozli panel",
           "text": "Barcha mijozlarning davr holati, oldindan tekshiruv xatolari va ochiq izohlari bitta ekranda.",
-          "status": "Yo'l xaritasi"
+          "status": "Keyin"
         },
         {
           "icon": "fas fa-lock",
           "title": "Deklaratsiya qulfi",
           "text": "Maslahatchi qulflagan davr uning tasdig'i va asoslantirilgan sababsiz ochilmaydi.",
-          "status": "Yo'l xaritasi"
+          "status": "Keyin"
         }
       ],
       "access": {
@@ -2903,20 +3032,20 @@
         "title": "Namuna fayl bilan bizga yordam bering",
         "text": "Luca, Logo yoki Mikro dasturiga import qiladigan haqiqiy fayl namunasi eksport formatini to'g'ri qurishimizga yordam beradi. Shaxsiy ma'lumotlarsiz namuna yetarli.",
         "button": "Biz bilan bog'laning",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       },
       "cta": {
         "title": "Maslahatchilar pilotiga qo'shiling.",
         "text": "V1 ni mijozlaringizdan biri bilan birgalikda sinab ko'ring. To'lov olinmaydi.",
         "button": "Biz bilan bog'laning",
-        "url": "/contact-us?urun=agota-musavir#demo"
+        "url": "/contact-us?urun=erp&rol=musavir#demo"
       }
     },
     "guvenlik": {
       "title": "Xavfsizlik va KVKK",
       "hero": {
         "badge": "Xavfsizlik",
-        "title": "Ishonch va'da bilan emas, dizayn bilan.",
+        "title": "Nima qildik, nima hali qilinmadi.",
         "subtitle": "AgotaSoft ERPda nima qanday himoyalanganini va nimani hali qilmaganimizni ochiq yozamiz."
       },
       "principles_title": "Qanday loyihalangan",

@@ -3,9 +3,9 @@ const contact = "/contact-us?urun=erp#demo";
 
 const agents = {
 	eyebrow: "Ajanlar",
-	title: "İlk dalga ajanlar",
-	subtitle: "Her ajan tek bir işi üstlenir: veriyi toplar, öneriyi hazırlar, gerekçesini yazar. Karar sizde kalır.",
-	badge: "Geliştiriliyor",
+	title: "V1'deki ajanlar",
+	subtitle: "Her ajanın tek bir işi var. Kaydı gerekçesiyle birlikte hazırlar; onaylayan sizsiniz.",
+	badge: "V1'de",
 	trigger_label: "Ne zaman çalışır",
 	prepares_label: "Ne hazırlar",
 	approval_label: "Onay",
@@ -32,7 +32,7 @@ const agents = {
 			key: "kapanis",
 			icon: "fas fa-calendar-check",
 			title: "Kapanış ve müşavir ajanı",
-			text: "Ay sonunu müşavire hazır hale getirir.",
+			text: "Ay sonu kapanış listesini ve müşavire gidecek dosyayı hazırlar.",
 			trigger: "Dönem sonu yaklaştığında ya da müşavir not bıraktığında",
 			prepares: "Kapanış kontrol listesi, KDV mahsup önizlemesi, eksik evrak listesi",
 			approval: "Dönemi yalnız yetkili kişi kapatır",
@@ -48,17 +48,15 @@ const agents = {
 		},
 	],
 	next: {
-		badge: "Sonraki dalga",
+		badge: "Sonra",
 		title: "Koşullu sipariş ajanı",
 		text: "Stok eşiğin altına düştüğünde ve fiyat koşulunuz sağlandığında sipariş taslağını hazırlar.",
 	},
-	principle_title: "İlke",
-	principle: "Ajanlar onaysız deftere yazmaz. Her öneri gerekçesi ve deftere etkisiyle gelir. Her işlem, kimin onayladığıyla birlikte denetim kaydına düşer; gerekirse ters kayıtla geri alınır.",
 };
 
 const tour = {
-	eyebrow: "Ürün turu",
-	title: "Ekranlar, V1 tasarımından",
+	eyebrow: "Ekranlar",
+	title: "V1 tasarımından ekranlar",
 	subtitle: "Masada klavyeyle, sahada telefonla. Aşağıdaki görüntüler V1 tasarımındandır ve örnek veri içerir.",
 	caption: "Tasarım önizlemesi · örnek veri",
 	tabs: [
@@ -73,7 +71,7 @@ const tour = {
 const modules = {
 	eyebrow: "Modüller",
 	title: "Tek ERP, ihtiyaca göre açılan modüller",
-	subtitle: "Yan ürünlerimiz ayrı programlar değil, aynı ERP'nin lisanslı modülleri. Tek veri, tek yetki, aynı ajan altyapısı.",
+	subtitle: "Yan ürünlerimiz aynı ERP'nin lisanslı modülleri; aynı veriyi ve aynı yetkileri kullanırlar.",
 	core_title: "ERP çekirdeği",
 	core_badge: "V1'de",
 	core: [
@@ -105,7 +103,7 @@ const homeAi = {
 		badge: "Pilot · V1 Mart 2027",
 		title: "Onaysız tek satır yazmayan ERP.",
 		subtitle: "AgotaSoft ERP'de ajanlar banka, e-belge, tahsilat ve ay sonu işini hazırlar. Siz onaylarsınız; deftere etkisini kaydetmeden önce görürsünüz.",
-		cta_primary: "Erken erişim için iletişime geçin",
+		cta_primary: "Pilota başvurun",
 		cta_primary_url: contact,
 		cta_secondary: "Ajanları gör",
 		cta_secondary_url: "#ajanlar",
@@ -155,6 +153,7 @@ const homeAi = {
 	modules,
 	trust: {
 		cards: [
+			{ eyebrow: "V1 kapsamı", title: "Neyin var, neyin olmadığını tek tabloda yazdık", text: "V1'de olanlar, V1'den sonra gelecekler ve tasarım gereği hiç yapılmayacaklar.", link_label: "Kapsam tablosu", link: "/erp#kapsam" },
 			{ eyebrow: "Müşavirler için", title: "Mükellefin ayı size hazır gelsin", text: "Kapanış listesi, ön kontrol ve dışa aktarım. Müşavir notları mükellefin ekranında görünür.", link_label: "Müşavir sayfası", link: "/musavir" },
 			{ eyebrow: "Güvenlik ve KVKK", title: "Neyi yaptığımızı, neyi henüz yapmadığımızı yazıyoruz", text: "Onay ilkesi, denetim kaydı, rol izinleri ve şirketler arası veri izolasyonu.", link_label: "Güvenlik sayfası", link: "/guvenlik" },
 		],
@@ -184,9 +183,9 @@ const erpAi = {
 	title: "AgotaSoft ERP",
 	hero: {
 		badge: "Pilot · V1 Mart 2027",
-		title: "AI-native ERP: ajanlar hazırlar, siz onaylarsınız.",
-		subtitle: "Satış, stok, alış, banka ve muhasebe tek sistemde. Tekrarlayan işi ajanlar hazırlar; deftere hiçbir şey sizin onayınız olmadan yazılmaz.",
-		cta_primary: "Erken erişim için iletişime geçin",
+		title: "Satış, stok, banka ve muhasebe tek sistemde.",
+		subtitle: "Banka hareketi, gelen fatura ve vadesi gelen alacak gibi her ay tekrarlanan işin kaydını ajanlar hazırlar. Kayıt, siz onaylayınca deftere yazılır.",
+		cta_primary: "Pilota başvurun",
 		cta_primary_url: contact,
 		cta_secondary: "V1 kapsamı",
 		cta_secondary_url: "#kapsam",
@@ -225,11 +224,11 @@ const erpAi = {
 	},
 	faq_title: "Sık sorulanlar",
 	faq: [
-		{ q: "ERP'yi bugün kullanabilir miyim?", a: "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişime geçebilirsiniz." },
+		{ q: "ERP'yi bugün kullanabilir miyim?", a: "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Pilota başvurmak için formu doldurabilirsiniz." },
 		{ q: "Fiyatı ne kadar?", a: "Fiyat pilot sonrasında açıklanacak. Şu an ödeme almıyoruz." },
 		{ q: "AI benim yerime kayıt atar mı?", a: "Hayır. Ajanlar öneri hazırlar; deftere yazmak için her zaman yetkili bir kişinin onayı gerekir." },
 		{ q: "Verilerim nerede, kim görür?", a: "Her şirketin verisi diğerlerinden ayrı tutulur, erişim rol izinleriyle sınırlanır. Ayrıntılar Güvenlik sayfasında." },
-		{ q: "Mevcut programımdan geçebilir miyim?", a: "Açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Kullandığınız programı formda belirtin." },
+		{ q: "Mevcut programımdan geçebilir miyim?", a: "Açılış bakiyeleri ve açık kalemlerin aktarımı V1 hedefleri arasında. Formda kullandığınız programı seçin; aktarımı ona göre planlayalım." },
 	],
 	cta: homeAi.cta,
 };
@@ -241,22 +240,22 @@ const musavir = {
 		title: "Mükellefin ayı size hazır gelsin.",
 		subtitle: "Kapanış ajanı ay sonunu listeler, ön kontrol hataları dönem kapanmadan gösterir, eksik evrakı mükellefe hatırlatır. Siz notunuzu bırakırsınız, mükellef kendi ekranında görür.",
 		cta_primary: "Müşavir pilotuna katılın",
-		cta_primary_url: "/contact-us?urun=agota-musavir#demo",
+		cta_primary_url: "/contact-us?urun=erp&rol=musavir#demo",
 		image: "/images/ai/musavir.png",
 		image_alt: "Müşavir ekranı: mükellef dönem durumu, ön kontrol ve notlar",
 		caption: "Tasarım önizlemesi · örnek veri",
 	},
 	features_eyebrow: "Neler var",
-	features_title: "Dönem sonu işini parça parça değil, bütün olarak düzenleyin.",
+	features_title: "Ay sonunda elinizde olacaklar",
 	features: [
 		{ icon: "fas fa-list-check", title: "Kapanış listesi", text: "Mutabakat, banka eşleştirme, kur değerlemesi ve KDV kontrolünün durumu tek listede.", status: "V1'de" },
 		{ icon: "fas fa-magnifying-glass", title: "Ön kontrol", text: "Carisiz fiş, eksik belge eki, dengesiz kayıt gibi hatalar dönem kapanmadan listelenir.", status: "V1'de" },
 		{ icon: "fas fa-comment-dots", title: "Müşavir notları", text: "Kayda ya da döneme not bırakırsınız; mükellef ekranında görür, yanıtlar.", status: "V1'de" },
 		{ icon: "fas fa-file-export", title: "Dışa aktarım", text: "Yevmiye, genel biçimde dosya olarak dışa aktarılır; dengesiz fişte dosya üretilmez.", status: "V1'de" },
-		{ icon: "fas fa-paper-plane", title: "Eksik evrak hatırlatma", text: "Kapanış ajanı eksik evrakı listeler, mükellefe hatırlatmayı sizin onayınızla gönderir.", status: "Geliştiriliyor" },
-		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro biçimleri", text: "Hedef programınıza doğrudan aktarım. Gerçek içe aktarım örneği bekliyoruz.", status: "Yakında" },
-		{ icon: "fas fa-table-cells", title: "Çoklu mükellef panosu", text: "Bütün mükelleflerin dönem durumu, ön kontrol hatası ve açık notları tek ekranda.", status: "Yol haritası" },
-		{ icon: "fas fa-lock", title: "Beyan kilidi", text: "Müşavirin kilitlediği dönem, onayı ve gerekçesi olmadan açılamaz.", status: "Yol haritası" },
+		{ icon: "fas fa-paper-plane", title: "Eksik evrak hatırlatma", text: "Kapanış ajanı eksik evrakı listeler, mükellefe hatırlatmayı sizin onayınızla gönderir.", status: "V1'de" },
+		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro biçimleri", text: "Hedef programınıza doğrudan aktarım. Gerçek içe aktarım örneği bekliyoruz.", status: "Sonra" },
+		{ icon: "fas fa-table-cells", title: "Çoklu mükellef panosu", text: "Bütün mükelleflerin dönem durumu, ön kontrol hatası ve açık notları tek ekranda.", status: "Sonra" },
+		{ icon: "fas fa-lock", title: "Beyan kilidi", text: "Müşavirin kilitlediği dönem, onayı ve gerekçesi olmadan açılamaz.", status: "Sonra" },
 	],
 	access: {
 		title: "Müşavir verisi kime açık",
@@ -266,13 +265,13 @@ const musavir = {
 		title: "Örnek dosyanızla bize yardım edin",
 		text: "Luca, Logo ya da Mikro'ya içe aktardığınız gerçek bir dosya örneği, aktarım biçimini doğru kurmamızı sağlar. Kişisel veri içermeyen bir örnek yeterli.",
 		button: "İletişime geçin",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 	cta: {
 		title: "Müşavir pilotuna katılın.",
 		text: "Mükelleflerinizden biriyle V1'i birlikte deneyin. Ödeme alınmıyor.",
 		button: "İletişime geçin",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 };
 
@@ -280,8 +279,8 @@ const guvenlik = {
 	title: "Güvenlik ve KVKK",
 	hero: {
 		badge: "Güvenlik",
-		title: "Güven, iddiayla değil tasarımla.",
-		subtitle: "AgotaSoft ERP'de neyin nasıl korunduğunu ve henüz neyi yapmadığımızı açıkça yazıyoruz.",
+		title: "Ne yaptık, ne yapmadık.",
+		subtitle: "AgotaSoft ERP'de verinizin nasıl korunduğu ve henüz yapmadığımız işler.",
 	},
 	principles_title: "Nasıl tasarlandı",
 	principles: [

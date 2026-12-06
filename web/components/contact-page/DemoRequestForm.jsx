@@ -5,7 +5,7 @@ import { useCms } from "@/hooks/useCms";
 import { useLocale } from "@/hooks/useLocale";
 import { fill, findProduct, getCatalog } from "@/lib/solutions";
 import { getAttribution, hasConsent, newEventId, pushEvent } from "@/lib/analytics";
-import { DEMO_FORM, PRICING_PRODUCT_SLUG } from "@/lib/i18n/demoForm";
+import { DEMO_FORM, PRICING_PRODUCT_SLUG, SOFTWARE } from "@/lib/i18n/demoForm";
 
 function contactApi() {
 	const base = process.env.NEXT_PUBLIC_CMS_API || "";
@@ -31,11 +31,13 @@ export default function DemoRequestForm() {
 		const params = new URLSearchParams(window.location.search);
 		const slug = params.get("urun") || PRICING_PRODUCT_SLUG[params.get("product")] || "";
 		const pkg = params.get("package") || "";
+		const role = params.get("rol") === "musavir" ? copy.roles[2] : "";
 		const found = slug ? findProduct(getCatalog(locale), slug) : null;
-		if (!found && !pkg) return;
+		if (!found && !pkg && !role) return;
 		const template = params.get("waitlist") ? copy.waitlistMsg : getCatalog(locale).ui.contact_message;
 		const base = found ? fill(template, { product: found.product.name }) : "";
 		setPreset({
+			role,
 			name: found?.product.name || "",
 			message: [base, pkg ? `${copy.package}: ${pkg.slice(0, 80)}` : ""].filter(Boolean).join("\n"),
 		});
@@ -47,6 +49,15 @@ export default function DemoRequestForm() {
 		setStatus("");
 		setSubmitting(true);
 		const form = event.currentTarget;
+		// Role, current software and accountant go into the message, so the API and table stay as they are.
+		const profile = [
+			[copy.role, form.role.value],
+			[copy.software, form.software.value],
+			[copy.advisor, form.advisor.value],
+		]
+			.filter(([, value]) => value)
+			.map(([label, value]) => `${label}: ${value}`)
+			.join("\n");
 		const data = {
 			name: form.name.value,
 			company: form.company.value,
@@ -54,8 +65,8 @@ export default function DemoRequestForm() {
 			phone: form.phone.value,
 			subject: form.subject.value,
 			employees: form.employees.value,
-			message: form.message.value,
-			newsletter: form.newsletter.checked ? 1 : 0,
+			message: [profile, form.message.value].filter(Boolean).join("\n\n").slice(0, 5000),
+			newsletter: 0,
 			privacy: form.privacy.checked ? 1 : 0,
 			website: form.website.value,
 			locale,
@@ -99,7 +110,7 @@ export default function DemoRequestForm() {
 				{page.form_intro || copy.intro}
 			</p>
 
-			<form onSubmit={onSubmit} key={preset?.name || preset?.message || "default"}>
+			<form onSubmit={onSubmit} key={preset ? `${preset.name}|${preset.role}|${preset.message}` : "default"}>
 				<input type="text" name="website" tabIndex={-1} autoComplete="off" style={{ display: "none" }} />
 
 				<div className="agf-form-row">
@@ -154,6 +165,46 @@ export default function DemoRequestForm() {
 					</div>
 				</div>
 
+				<div className="agf-form-row">
+					<div className="agf-field">
+						<label htmlFor="demo-role">{copy.role}</label>
+						<select id="demo-role" name="role" defaultValue={preset?.role || ""}>
+							<option value="">{copy.choose}</option>
+							{copy.roles.map((role) => (
+								<option key={role} value={role}>
+									{role}
+								</option>
+							))}
+						</select>
+					</div>
+					<div className="agf-field">
+						<label htmlFor="demo-software">{copy.software}</label>
+						<select id="demo-software" name="software" defaultValue="">
+							<option value="">{copy.choose}</option>
+							{SOFTWARE.map((name) => (
+								<option key={name} value={name}>
+									{name}
+								</option>
+							))}
+							<option value={copy.excel}>{copy.excel}</option>
+							<option value={copy.none}>{copy.none}</option>
+							<option value={copy.otherSw}>{copy.otherSw}</option>
+						</select>
+					</div>
+				</div>
+
+				<div className="agf-field">
+					<label htmlFor="demo-advisor">{copy.advisor}</label>
+					<select id="demo-advisor" name="advisor" defaultValue="">
+						<option value="">{copy.choose}</option>
+						{copy.advisors.map((item) => (
+							<option key={item} value={item}>
+								{item}
+							</option>
+						))}
+					</select>
+				</div>
+
 				<div className="agf-field">
 					<label htmlFor="demo-message">{copy.message}</label>
 					<textarea id="demo-message" name="message" rows="5" defaultValue={preset?.message || ""} placeholder={copy.messagePh}></textarea>
@@ -167,11 +218,6 @@ export default function DemoRequestForm() {
 						</a>
 						{copy.privacyRest} *
 					</span>
-				</label>
-
-				<label className="agf-checkbox">
-					<input type="checkbox" id="newsletter" name="newsletter" />
-					<span>{copy.newsletter}</span>
 				</label>
 
 				<button type="submit" className="agf-btn agf-btn--primary" disabled={submitting}>

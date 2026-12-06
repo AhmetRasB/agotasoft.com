@@ -24,8 +24,8 @@ function PriceCard({ entry, copy, catalog, locale, prefix, href }) {
 			<p>{product.tagline}</p>
 			<p className="ai-price-value">{entry.noPrice ? copy.noPrice : formatPrice(entry.price, copy.units[entry.price.per], locale)}</p>
 			<div className="ai-price-actions">
-				<a className={`agf-btn ${entry.noPrice ? "agf-btn--ghost" : "agf-btn--primary"}`} href={href(`/contact-us?urun=${entry.slug}#demo`)}>
-					{entry.noPrice ? copy.join : copy.contact}
+				<a className="agf-btn agf-btn--ghost" href={href(`/contact-us?urun=${entry.slug}#demo`)}>
+					{copy.contact}
 				</a>
 				<a className="ai-link" href={productHref(product, prefix)}>
 					{copy.cta} <i className="fas fa-arrow-right" aria-hidden="true"></i>

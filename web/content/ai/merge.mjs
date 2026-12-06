@@ -8,6 +8,7 @@ import ru from "./ru.mjs";
 import uz from "./uz.mjs";
 import tk from "./tk.mjs";
 import * as legalTr from "./legal.tr.mjs";
+import { scopeTable } from "./scope.mjs";
 
 const root = path.resolve(process.argv[2] || ".");
 
@@ -113,13 +114,13 @@ const FOOTER = {
 };
 
 const FAQ_DEMO = {
-	tr: { match: /demo/i, answer: "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin. Şu an ödeme almıyoruz." },
-	en: { match: /demo/i, answer: "Most of our live products offer a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access. We are not taking payments right now." },
+	tr: { match: /demo/i, answer: "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: pilota başvurmak için formu doldurun. Şu an ödeme almıyoruz." },
+	en: { match: /demo/i, answer: "Most of our live products offer a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: fill in the form to apply. We are not taking payments right now." },
 };
 
 const CONTACT = {
-	tr: { form_title: "İletişim formu", form_intro: "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve erken erişim sorularınızı da buradan iletebilirsiniz." },
-	en: { form_title: "Contact form", form_intro: "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here." },
+	tr: { form_title: "İletişim formu", form_intro: "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve pilot sorularınızı da buradan iletebilirsiniz." },
+	en: { form_title: "Contact form", form_intro: "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and the pilot here." },
 	ru: { form_title: "Форма обратной связи", form_intro: "Заполните форму, и мы скоро свяжемся с вами. Мы не принимаем оплату; здесь же можно спросить о ценах и раннем доступе." },
 	uz: { form_title: "Aloqa shakli", form_intro: "Shaklni to'ldiring, tez orada siz bilan bog'lanamiz. Biz to'lov qabul qilmayapmiz; narxlar va erta kirish haqida ham shu yerda so'rashingiz mumkin." },
 	tk: { form_title: "Habarlaşma formy", form_intro: "Formy dolduryň, gysga wagtda size jogap bereris. Häzir töleg kabul etmeýäris; bahalar we irki elýeterlilik barada hem şu ýerden sorap bilersiňiz." },
@@ -130,12 +131,12 @@ const PAGE_TEXT = {
 	tr: {
 		team: { hero_title: "AgotaSoft'u geliştiren ekip", hero_subtitle: "İki kurucu ortaklı küçük bir ekibiz. Ürünleri kendimiz tasarlıyor, yazıyor ve destekliyoruz." },
 		portfolio: { hero_title: "Müşterilerimiz için yaptığımız projeler", hero_subtitle: "Bunlar özel yazılım projeleridir; AgotaSoft ERP kurulumu değildir.", more_label: "Projeyi incele" },
-		contact: { hero_subtitle: "Ürünlerimiz, erken erişim ya da bir proje için yazın.", quick_title: "Diğer yollar", quick_subtitle: "Form yerine doğrudan ulaşmak isterseniz." },
+		contact: { hero_subtitle: "Ürünlerimiz, ERP pilotu ya da bir proje için yazın.", quick_title: "Diğer yollar", quick_subtitle: "Form yerine doğrudan ulaşmak isterseniz." },
 	},
 	en: {
 		team: { hero_title: "The team building AgotaSoft", hero_subtitle: "We are a small team of two co-founders. We design, build and support our products ourselves." },
 		portfolio: { hero_title: "Projects we built for our clients", hero_subtitle: "These are custom software projects, not AgotaSoft ERP installations.", more_label: "View project" },
-		contact: { hero_subtitle: "Write to us about our products, early access or a project.", quick_title: "Other ways", quick_subtitle: "If you would rather reach us directly than use the form." },
+		contact: { hero_subtitle: "Write to us about our products, the ERP pilot or a project.", quick_title: "Other ways", quick_subtitle: "If you would rather reach us directly than use the form." },
 	},
 	ru: {
 		team: { hero_title: "Команда, которая делает AgotaSoft", hero_subtitle: "Мы небольшая команда из двух сооснователей. Сами проектируем, разрабатываем и поддерживаем наши продукты." },
@@ -207,8 +208,8 @@ const SEO = {
 		},
 		"/pricing": {
 			title: "Fiyatlandırma | AgotaSoft",
-			description: "Yayındaki hazır ürünlerin başlangıç fiyatları; AgotaSoft ERP, CRM ve LMS için bekleme listesi. Online ödeme alınmaz, bizimle iletişime geçin.",
-			keywords: "AgotaSoft fiyat, ön muhasebe fiyat, ERP bekleme listesi",
+			description: "Yayındaki hazır ürünlerin başlangıç fiyatları. AgotaSoft ERP pilot aşamasında; fiyatı pilottan sonra açıklanacak. Online ödeme alınmaz.",
+			keywords: "AgotaSoft fiyat, ön muhasebe fiyat, ERP pilot",
 		},
 	},
 };
@@ -233,6 +234,7 @@ function apply(data, locale, withContent) {
 		data.pages = data.pages || {};
 		// New page content ships only in the defaults; published JSON keeps just the DB-backed keys.
 		if (withContent) for (const [slug, page] of Object.entries(content)) data.pages[slug] = page;
+		if (withContent && data.pages.erp_ai) data.pages.erp_ai.scope_table = scopeTable(locale);
 		// The old ERP page image was a copy of another project's UI (Brain erp #18).
 		if (data.pages.erp) {
 			data.pages.erp.hero_image = "/images/ai/genel-bakis.png";

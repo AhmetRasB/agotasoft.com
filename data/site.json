@@ -699,7 +699,7 @@
   "faq": [
     {
       "question": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
-      "answer": "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Erken erişim için iletişim formundan yazın.",
+      "answer": "Henüz hayır. AgotaSoft ERP pilot aşamasında; V1 Mart 2027'de çıkacak. Pilota başvurmak için iletişim formunu doldurun.",
       "column": "1",
       "title": "AgotaSoft ERP'yi bugün kullanabilir miyim?",
       "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
@@ -747,7 +747,7 @@
     },
     {
       "question": "Ücretsiz demo veya deneme süresi var mı?",
-      "answer": "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: erken erişim için bizimle iletişime geçin.",
+      "answer": "Yayındaki ürünlerimizin çoğunda ücretsiz demo ya da deneme var; süre ürüne göre değişir. AgotaSoft ERP pilot aşamasında: pilota başvurmak için formu doldurun.",
       "column": "2",
       "title": "Ücretsiz demo veya deneme süresi var mı?",
       "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
@@ -867,9 +867,9 @@
     "contact": {
       "title": "İletişim",
       "hero_title": "Bizimle İletişime Geçin",
-      "hero_subtitle": "Ürünlerimiz, erken erişim ya da bir proje için yazın.",
+      "hero_subtitle": "Ürünlerimiz, ERP pilotu ya da bir proje için yazın.",
       "form_title": "İletişim formu",
-      "form_intro": "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve erken erişim sorularınızı da buradan iletebilirsiniz.",
+      "form_intro": "Formu doldurun, en kısa sürede size dönelim. Ödeme almıyoruz; fiyat ve pilot sorularınızı da buradan iletebilirsiniz.",
       "quick_title": "Diğer yollar",
       "quick_subtitle": "Form yerine doğrudan ulaşmak isterseniz.",
       "chat_title": "Canlı Destek",
@@ -2384,8 +2384,8 @@
       "path": "/pricing",
       "label": "Fiyatlandırma",
       "title": "Fiyatlandırma | AgotaSoft",
-      "description": "Yayındaki hazır ürünlerin başlangıç fiyatları; AgotaSoft ERP, CRM ve LMS için bekleme listesi. Online ödeme alınmaz, bizimle iletişime geçin.",
-      "keywords": "AgotaSoft fiyat, ön muhasebe fiyat, ERP bekleme listesi",
+      "description": "Yayındaki hazır ürünlerin başlangıç fiyatları. AgotaSoft ERP pilot aşamasında; fiyatı pilottan sonra açıklanacak. Online ödeme alınmaz.",
+      "keywords": "AgotaSoft fiyat, ön muhasebe fiyat, ERP pilot",
       "author": "AgotaSoft",
       "robots": "index, follow",
       "canonical": "https://agotasoft.com/pricing",

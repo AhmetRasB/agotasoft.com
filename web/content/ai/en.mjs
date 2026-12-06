@@ -3,25 +3,23 @@ const contact = "/contact-us?urun=erp#demo";
 
 const agents = {
 	eyebrow: "Agents",
-	title: "The four repetitive jobs in accounting and finance",
-	subtitle: "Each agent owns one job: it gathers the data, drafts the proposal and writes down why. The decision stays with you.",
-	badge: "In development",
+	title: "Agents in V1",
+	subtitle: "Each agent has one job. It drafts the entry with its reasoning; you are the one who approves it.",
+	badge: "In V1",
 	trigger_label: "Runs when",
 	prepares_label: "Prepares",
 	approval_label: "Approval",
 	items: [
 		{ key: "banka", icon: "fas fa-building-columns", title: "Bank agent", text: "Matches bank transactions to invoices and accounts.", trigger: "A bank statement is imported", prepares: "Match proposals, fee and commission entry drafts", approval: "Saved once you approve; rule-based matches come as a batch" },
 		{ key: "ebelge", icon: "fas fa-file-invoice", title: "Incoming e-document agent", text: "Reads incoming e-invoices and receipts and drafts the entry.", trigger: "An e-invoice, e-archive invoice or receipt arrives", prepares: "Journal proposal with account codes, stock item match, duplicate warning", approval: "You review the entry and click \"Approve and post\"" },
-		{ key: "kapanis", icon: "fas fa-calendar-check", title: "Close and advisor agent", text: "Gets month-end ready for your accountant.", trigger: "The period end approaches or the accountant leaves a note", prepares: "Close checklist, VAT offset preview, missing document list", approval: "Only an authorised person closes the period" },
+		{ key: "kapanis", icon: "fas fa-calendar-check", title: "Close and advisor agent", text: "Prepares the month-end checklist and the file for your accountant.", trigger: "The period end approaches or the accountant leaves a note", prepares: "Close checklist, VAT offset preview, missing document list", approval: "Only an authorised person closes the period" },
 		{ key: "tahsilat", icon: "fas fa-hand-holding-dollar", title: "Collections agent", text: "Reminds customers of due receivables and tracks payment promises.", trigger: "A due date arrives or a customer replies", prepares: "Stepped reminder message, payment promise record, visit task for the sales rep", approval: "Every message goes out with your approval" },
 	],
-	next: { badge: "Next wave", title: "Conditional order agent", text: "Drafts a purchase order when stock falls below the threshold and your price condition is met." },
-	principle_title: "Principle",
-	principle: "Agents never write to the ledger without approval. Every proposal comes with its reason and its effect on the ledger. Every action is logged with who approved it, and can be undone with a reversing entry.",
+	next: { badge: "Later", title: "Conditional order agent", text: "Drafts a purchase order when stock falls below the threshold and your price condition is met." },
 };
 
 const tour = {
-	eyebrow: "Product tour",
+	eyebrow: "Screens",
 	title: "Screens from the V1 design",
 	subtitle: "Keyboard-first at the desk, phone-first in the field. These images come from the V1 design and use sample data.",
 	caption: "Design preview · sample data",
@@ -37,7 +35,7 @@ const tour = {
 const modules = {
 	eyebrow: "Modules",
 	title: "A solid core today, modular growth tomorrow",
-	subtitle: "Our side products are not separate programs but licensed modules of the same ERP. One dataset, one set of permissions, the same agent infrastructure.",
+	subtitle: "Our side products are licensed modules of the same ERP; they use the same data and the same permissions.",
 	core_title: "ERP core",
 	core_badge: "In V1",
 	core: [
@@ -76,7 +74,7 @@ const homeAi = {
 		badge: "Pilot · V1 March 2027",
 		title: "The ERP that never writes a line without your approval.",
 		subtitle: "In AgotaSoft ERP, agents prepare the bank, e-document, collections and month-end work. You approve, and you see the effect on the ledger before anything is posted.",
-		cta_primary: "Contact us for early access",
+		cta_primary: "Apply for the pilot",
 		cta_primary_url: contact,
 		cta_secondary: "See the agents",
 		cta_secondary_url: "#ajanlar",
@@ -126,6 +124,7 @@ const homeAi = {
 	modules,
 	trust: {
 		cards: [
+			{ eyebrow: "V1 scope", title: "What is in, and what is not, in one table", text: "What ships in V1, what comes after it, and what the ERP will not do by design.", link_label: "Scope table", link: "/erp#kapsam" },
 			{ eyebrow: "For accountants", title: "Your client's month, ready for you", text: "Close checklist, pre-checks and export. Accountant notes show up on the client's screen.", link_label: "Accountant page", link: "/musavir" },
 			{ eyebrow: "Security and privacy", title: "What we do, and what we have not done yet", text: "Approval principle, audit log, role permissions and data isolation between companies.", link_label: "Security page", link: "/guvenlik" },
 		],
@@ -150,9 +149,9 @@ const erpAi = {
 	title: "AgotaSoft ERP",
 	hero: {
 		badge: "Pilot · V1 March 2027",
-		title: "AI-native ERP: agents prepare, you approve.",
-		subtitle: "Sales, stock, purchasing, bank and accounting in one system. Agents prepare the repetitive work; nothing is written to the ledger without your approval.",
-		cta_primary: "Contact us for early access",
+		title: "Sales, stock, bank and accounting in one system.",
+		subtitle: "Agents draft the entries for the work that repeats every month: bank transactions, incoming invoices, receivables that fall due. An entry reaches the books once you approve it.",
+		cta_primary: "Apply for the pilot",
 		cta_primary_url: contact,
 		cta_secondary: "V1 scope",
 		cta_secondary_url: "#kapsam",
@@ -191,11 +190,11 @@ const erpAi = {
 	},
 	faq_title: "Frequently asked",
 	faq: [
-		{ q: "Can I use the ERP today?", a: "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. Contact us for early access." },
+		{ q: "Can I use the ERP today?", a: "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. Fill in the form to apply for the pilot." },
 		{ q: "How much does it cost?", a: "Pricing will be announced after the pilot. We are not taking payments right now." },
 		{ q: "Will the AI post entries for me?", a: "No. Agents prepare proposals; writing to the ledger always needs approval from an authorised person." },
 		{ q: "Where is my data and who sees it?", a: "Each company's data is kept apart from the others and access is limited by role permissions. Details are on the Security page." },
-		{ q: "Can I move from my current software?", a: "Moving opening balances and open items is among the V1 goals. Tell us which software you use in the form." },
+		{ q: "Can I move from my current software?", a: "Moving opening balances and open items is among the V1 goals. Pick the software you use in the form and we will plan the move around it." },
 	],
 	cta,
 };
@@ -207,22 +206,22 @@ const musavir = {
 		title: "Your client's month, ready for you.",
 		subtitle: "The close agent lists the month-end work, pre-checks show errors before the period closes, and missing documents are chased with the client. You leave a note; your client sees it on their own screen.",
 		cta_primary: "Join the accountant pilot",
-		cta_primary_url: "/contact-us?urun=agota-musavir#demo",
+		cta_primary_url: "/contact-us?urun=erp&rol=musavir#demo",
 		image: "/images/ai/musavir.png",
 		image_alt: "Accountant screen: client period status, pre-checks and notes",
 		caption: "Design preview · sample data",
 	},
 	features_eyebrow: "What is included",
-	features_title: "Organise month-end as a whole, not piece by piece.",
+	features_title: "What you will have at month-end",
 	features: [
 		{ icon: "fas fa-list-check", title: "Close checklist", text: "Reconciliation, bank matching, FX revaluation and VAT check status on one list.", status: "In V1" },
 		{ icon: "fas fa-magnifying-glass", title: "Pre-checks", text: "Entries without an account, missing attachments and unbalanced entries are listed before the period closes.", status: "In V1" },
 		{ icon: "fas fa-comment-dots", title: "Accountant notes", text: "Leave a note on an entry or a period; your client sees and answers it.", status: "In V1" },
 		{ icon: "fas fa-file-export", title: "Export", text: "The journal is exported as a file in a generic format; no file is produced for an unbalanced entry.", status: "In V1" },
-		{ icon: "fas fa-paper-plane", title: "Missing document reminders", text: "The close agent lists missing documents and sends reminders to the client with your approval.", status: "In development" },
-		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro formats", text: "Direct export to your target software. We are waiting for real import samples.", status: "Coming soon" },
-		{ icon: "fas fa-table-cells", title: "Multi-client board", text: "Period status, pre-check errors and open notes for all your clients on one screen.", status: "Roadmap" },
-		{ icon: "fas fa-lock", title: "Filing lock", text: "A period the accountant has locked cannot be reopened without their approval and a reason.", status: "Roadmap" },
+		{ icon: "fas fa-paper-plane", title: "Missing document reminders", text: "The close agent lists missing documents and sends reminders to the client with your approval.", status: "In V1" },
+		{ icon: "fas fa-right-left", title: "Luca, Logo, Mikro formats", text: "Direct export to your target software. We are waiting for real import samples.", status: "Later" },
+		{ icon: "fas fa-table-cells", title: "Multi-client board", text: "Period status, pre-check errors and open notes for all your clients on one screen.", status: "Later" },
+		{ icon: "fas fa-lock", title: "Filing lock", text: "A period the accountant has locked cannot be reopened without their approval and a reason.", status: "Later" },
 	],
 	access: {
 		title: "Who can see accountant data",
@@ -232,13 +231,13 @@ const musavir = {
 		title: "Help us with a sample file",
 		text: "A real file you import into Luca, Logo or Mikro lets us build the export format correctly. A sample without personal data is enough.",
 		button: "Contact us",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 	cta: {
 		title: "Join the accountant pilot.",
 		text: "Try V1 with one of your clients. No payment is taken.",
 		button: "Contact us",
-		url: "/contact-us?urun=agota-musavir#demo",
+		url: "/contact-us?urun=erp&rol=musavir#demo",
 	},
 };
 
@@ -246,7 +245,7 @@ const guvenlik = {
 	title: "Security and privacy",
 	hero: {
 		badge: "Security",
-		title: "Trust by design, not by claim.",
+		title: "What we have done, and what we have not.",
 		subtitle: "We state plainly how AgotaSoft ERP protects your data, and what we have not done yet.",
 	},
 	principles_title: "How it is designed",

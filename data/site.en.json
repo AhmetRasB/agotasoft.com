@@ -699,7 +699,7 @@
   "faq": [
     {
       "question": "Can I use AgotaSoft ERP today?",
-      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. For early access, write to us through the contact form.",
+      "answer": "Not yet. AgotaSoft ERP is in pilot; V1 ships in March 2027. To apply for the pilot, fill in the contact form.",
       "column": "1",
       "title": "Can I use AgotaSoft ERP today?",
       "slug": "agotasoft-erp-yi-bugun-kullanabilir-miyim",
@@ -747,7 +747,7 @@
     },
     {
       "question": "Is there a free demo or trial?",
-      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: contact us for early access.",
+      "answer": "Most of our live products have a free demo or trial; the length depends on the product. AgotaSoft ERP is in pilot: fill in the form to apply.",
       "column": "2",
       "title": "Is there a free demo or trial?",
       "slug": "ucretsiz-demo-veya-deneme-suresi-var-mi",
@@ -867,9 +867,9 @@
     "contact": {
       "title": "Contact",
       "hero_title": "Get in Touch With Us",
-      "hero_subtitle": "Write to us about our products, early access or a project.",
+      "hero_subtitle": "Write to us about our products, the ERP pilot or a project.",
       "form_title": "Contact form",
-      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and early access here.",
+      "form_intro": "Fill in the form and we will get back to you shortly. We are not taking payments; you can also ask about pricing and the pilot here.",
       "quick_title": "Other ways",
       "quick_subtitle": "If you would rather reach us directly than use the form.",
       "chat_title": "Live Support",
