@@ -124,7 +124,7 @@
 	width: 6px;
 	height: 6px;
 	border-radius: 50%;
-	background: var(--ink);
+	background: var(--brand);
 }
 
 .ai-hero-sub {
@@ -278,7 +278,7 @@
 	font-size: 11px;
 	font-weight: 600;
 	color: #fff;
-	background: var(--ink);
+	background: var(--brand);
 	border-radius: 5px;
 	padding: 4px 8px;
 }
@@ -473,7 +473,7 @@
 }
 
 .ai-tag--solid {
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 }
 
@@ -581,7 +581,7 @@
 }
 
 .ai-tab.is-active {
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 }
 
@@ -705,7 +705,7 @@
 }
 
 .ai-chip:hover {
-	border-color: var(--ink);
+	border-color: var(--brand);
 }
 
 .ai-chip small {
@@ -744,7 +744,7 @@
 }
 
 .ai-trust:hover {
-	border-color: var(--ink);
+	border-color: var(--brand);
 }
 
 .ai-trust h3 {
@@ -898,7 +898,7 @@
 }
 
 .ai-roadmap li.is-now::before {
-	background: var(--ink);
+	background: var(--brand);
 }
 
 .ai-roadmap-when {
@@ -965,7 +965,7 @@
 
 /* ---------- final CTA ---------- */
 .ai-cta {
-	background: #0a0a0a;
+	background: var(--brand);
 	color: #fff;
 	padding: 72px 0;
 }
@@ -983,7 +983,7 @@
 
 .ai-cta p {
 	margin: 12px 0 0;
-	color: rgba(255, 255, 255, 0.72);
+	color: rgba(255, 255, 255, 0.9);
 	max-width: 560px;
 }
 
@@ -1161,7 +1161,7 @@
 	width: 22px;
 	height: 22px;
 	border-radius: 999px;
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 	font-size: 10px;
 	display: inline-flex;
@@ -1197,7 +1197,7 @@
 	top: 0.65em;
 	width: 6px;
 	height: 1px;
-	background: var(--ink);
+	background: var(--brand);
 }
 
 .ai-aside {

@@ -11,9 +11,17 @@
 	--ink-faint: #676c77; /* ≥4.5:1 on white and the soft greys (WCAG AA) */
 	--border: #e7e8ec;
 	--border-strong: #d7d9df;
-	--accent: #5b4fe8;
-	--accent-ink: #ffffff;
-	--accent-soft: #f1effe;
+	/* Brand primary: cobalt (ADR-0080 in AgotaSoft ERP, Ahmet 6 Dec 2026). Same OKLCH tokens as the ERP:
+	   --agota-primary oklch(0.48 0.19 262), hover oklch(0.42 0.18 262), subtle oklch(0.95 0.018 262). */
+	--brand: #1853c6;
+	--brand-hover: #0a41ad;
+	--brand-ink: #ffffff;
+	--brand-soft: #e8effb;
+	--brand-soft-ink: #0f3f9c;
+	--focus-ring: #245fd4;
+	--accent: var(--brand);
+	--accent-ink: var(--brand-ink);
+	--accent-soft: var(--brand-soft);
 	--success: #1f9d63;
 	--radius-sm: 8px;
 	--radius-md: 14px;
@@ -147,12 +155,12 @@ a {
 }
 
 .agf-btn--primary {
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 }
 
 .agf-btn--primary:hover {
-	background: #000;
+	background: var(--brand-hover);
 	box-shadow: var(--shadow-md);
 }
 
@@ -172,7 +180,7 @@ a {
 }
 
 .agf-btn--ghost:hover {
-	border-color: var(--ink);
+	border-color: var(--brand);
 }
 
 .agf-btn--sm {
@@ -741,7 +749,7 @@ a {
 
 /* ---------- final CTA ---------- */
 .agf-cta-banner {
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 	border-radius: var(--radius-lg);
 	padding: 64px 40px;
@@ -753,7 +761,7 @@ a {
 }
 
 .agf-cta-banner p {
-	color: rgba(255, 255, 255, 0.68);
+	color: rgba(255, 255, 255, 0.9);
 	max-width: 520px;
 	margin: 12px auto 28px;
 }
@@ -847,7 +855,7 @@ a {
 }
 
 .agf-social-icon:hover {
-	border-color: var(--ink);
+	border-color: var(--brand);
 	color: var(--ink);
 }
 
@@ -1221,13 +1229,13 @@ a {
 }
 
 .agf-tab:hover {
-	border-color: var(--ink);
+	border-color: var(--brand);
 	color: var(--ink);
 }
 
 .agf-tab--active {
-	background: var(--ink);
-	border-color: var(--ink);
+	background: var(--brand);
+	border-color: var(--brand);
 	color: #fff;
 }
 
@@ -1242,7 +1250,7 @@ a {
 }
 
 .agf-price-card--popular {
-	border-color: var(--ink);
+	border-color: var(--brand);
 	box-shadow: var(--shadow-md);
 }
 
@@ -1250,7 +1258,7 @@ a {
 	position: absolute;
 	top: -12px;
 	right: 20px;
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 	font-size: 11px;
 	font-weight: 700;
@@ -1355,7 +1363,7 @@ a {
 	width: 44px;
 	height: 44px;
 	border-radius: 50%;
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 	display: flex;
 	align-items: center;
@@ -1458,7 +1466,7 @@ a {
 }
 
 .agf-social-row a:hover {
-	background: var(--ink);
+	background: var(--brand);
 	color: #fff;
 }
 
