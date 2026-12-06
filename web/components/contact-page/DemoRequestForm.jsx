@@ -162,7 +162,7 @@ export default function DemoRequestForm() {
 				<label className="agf-checkbox">
 					<input type="checkbox" id="privacy" name="privacy" required />
 					<span>
-						<a href="/privacy-policy" target="_blank" rel="noopener">
+						<a href={copy.privacyHref || "/privacy-policy"} target="_blank" rel="noopener">
 							{copy.privacyLink}
 						</a>
 						{copy.privacyRest} *

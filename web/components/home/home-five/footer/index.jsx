@@ -96,6 +96,8 @@ function Footer() {
 						<a href={footer.privacy_url || "/privacy-policy"}>{footer.privacy_label || "Gizlilik Politikası"}</a>
 						<a href={footer.terms_url || "/terms-and-condition"}>{footer.terms_label || "Kullanım Şartları"}</a>
 						<a href={footer.cookies_url || "/cookies-policy"}>{footer.cookies_label || "Çerez Politikası"}</a>
+						{footer.kvkk_label ? <a href={footer.kvkk_url || "/kvkk"}>{footer.kvkk_label}</a> : null}
+						{footer.refund_label ? <a href={footer.refund_url || "/iade-ve-iptal"}>{footer.refund_label}</a> : null}
 						<ConsentLink />
 					</div>
 					<LanguageSwitcher />

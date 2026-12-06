@@ -7,6 +7,7 @@ import en from "./en.mjs";
 import ru from "./ru.mjs";
 import uz from "./uz.mjs";
 import tk from "./tk.mjs";
+import * as legalTr from "./legal.tr.mjs";
 
 const root = path.resolve(process.argv[2] || ".");
 
@@ -70,22 +71,42 @@ const SETTINGS = {
 
 const FOOTER = {
 	tr: {
+		kvkk_label: "KVKK Aydınlatma Metni",
+		kvkk_url: "/kvkk",
+		refund_label: "İade ve İptal",
+		refund_url: "/iade-ve-iptal",
 		about: "AgotaSoft, Türk KOBİ'leri için AI-native ERP geliştiriyor. ERP pilot aşamasında; V1 Mart 2027'de.",
 		about_alt: "AgotaSoft ERP'de ajanlar hazırlar, siz onaylarsınız. Yan ürünlerimiz aynı ERP'nin modülleridir.",
 	},
 	en: {
+		kvkk_label: "KVKK Privacy Notice",
+		kvkk_url: "/kvkk",
+		refund_label: "Refunds & Cancellation",
+		refund_url: "/iade-ve-iptal",
 		about: "AgotaSoft builds an AI-native ERP for Turkish SMEs. The ERP is in pilot; V1 ships in March 2027.",
 		about_alt: "In AgotaSoft ERP, agents prepare and you approve. Our side products are modules of the same ERP.",
 	},
 	ru: {
+		kvkk_label: "Уведомление KVKK",
+		kvkk_url: "/kvkk",
+		refund_label: "Возврат и отмена",
+		refund_url: "/iade-ve-iptal",
 		about: "AgotaSoft разрабатывает AI-native ERP для малого и среднего бизнеса в Турции. ERP на этапе пилота; V1 выйдет в марте 2027 года.",
 		about_alt: "В AgotaSoft ERP агенты готовят, вы утверждаете. Наши отдельные продукты — модули той же ERP.",
 	},
 	uz: {
+		kvkk_label: "KVKK bildirishnomasi",
+		kvkk_url: "/kvkk",
+		refund_label: "Qaytarish va bekor qilish",
+		refund_url: "/iade-ve-iptal",
 		about: "AgotaSoft Turkiyadagi kichik va o'rta biznes uchun AI-native ERP ishlab chiqmoqda. ERP pilot bosqichida; V1 2027-yil martida chiqadi.",
 		about_alt: "AgotaSoft ERP'da agentlar tayyorlaydi, siz tasdiqlaysiz. Alohida mahsulotlarimiz shu ERP modullaridir.",
 	},
 	tk: {
+		kvkk_label: "KVKK habarnamasy",
+		kvkk_url: "/kvkk",
+		refund_label: "Gaýtarmak we ýatyrmak",
+		refund_url: "/iade-ve-iptal",
 		about: "AgotaSoft Türkiýedäki kiçi we orta kärhanalar üçin AI esasly ERP döredýär. ERP pilot tapgyrynda; V1 2027-nji ýylyň mart aýynda çykar.",
 		about_alt: "AgotaSoft ERP-de agentler taýýarlaýar, siz tassyklaýarsyňyz. Aýratyn önümlerimiz şol bir ERP-iň modullarydyr.",
 	},
@@ -238,6 +259,16 @@ function apply(data, locale, withContent) {
 	}
 	if (SETTINGS[locale]) data.settings = { ...data.settings, ...SETTINGS[locale] };
 	if (FOOTER[locale]) data.footer = { ...data.footer, ...FOOTER[locale] };
+	// Legal pages are Turkish only. KVKK and refund pages ship in the defaults; the cookie policy
+	// is a DB-backed page, so it is also written to the published JSON (SQL keeps the DB in step).
+	if (locale === "tr") {
+		data.pages = data.pages || {};
+		if (withContent) {
+			data.pages.kvkk = legalTr.kvkk;
+			data.pages.refund = legalTr.refund;
+		}
+		data.pages.cookies = legalTr.cookies;
+	}
 	return data;
 }
 

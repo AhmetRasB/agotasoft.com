@@ -48,7 +48,8 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 
 ## Yarım / açık
 - ru/uz/tk çevirileri yapay zekâyla yapıldı, ana dili konuşan biri okumadı. Ön Muhasebe adı çevirilerde "AgotaSoft Ön Muhasebe", katalogda (uz/tk) "Buxgalteriya/Buhgalteriýa": tek ada bağlanmalı. /solutions kataloğu (86 ürün) ve canlı ürün sayfaları (Ön Muhasebe, Kârlılık, QR Menü) yeniden yazılmadı, yalnız ortak sayfa başlığı stili değişti.
-- **Sizde (yapılmadı):** eski `public_html/sofax/` klasörü hâlâ erişilebilir (`/sofax/public/data/site.json`), Çöp Kutusu'na taşınmalı; Cloudflare > Purge Everything (eski `ronex-tekstil.png`, `/portfolio` ve `/team` sayfaları önbellekte kalabilir); canlı admin şifresi değişmeli (varsayılan şifre git geçmişinde ve repo public); yedek tablolar ve `backup-20261006` klasörü işiniz bitince silinebilir.
+- 6 Ara 2026: `sofax/` Çöp Kutusu'na taşındı, Cloudflare Purge Everything yapıldı, admin şifresi DB'de yenilendi (Ahmet panelden kendi şifresini koyacak). Eski varsayılan şifre git geçmişinden temizlendi (filter-repo, main ve feat/ai-native-site force-push); GitHub'daki `refs/pull/1/head` eski commit'i tutuyor, silmek için GitHub Support gerekir. Yedek tablolar ve `backup-20261006` klasörü işiniz bitince silinebilir.
+- Yasal: `/kvkk` (KVKK aydınlatma metni) ve `/iade-ve-iptal` yayında (yalnız TR, içerik `web/content/ai/legal.tr.mjs`); çerez politikası GA4/GTM/PostHog'u adıyla sayıyor (`2026-12-legal-pages.sql` çalıştırıldı). Ticari unvan / MERSIS / açık adres gelince veri sorumlusu bölümü güncellenmeli; hukukçu kontrolü önerilir.
 - Doğrulanmadı: giriş kilidinin canlıdaki çalışması, iletişim formu hız sınırı ve "Kaynak" alanının admin mesajında görünmesi (bir test talebi gönderip bakın).
 - Karar bekleyenler: Brain fiyat önerisinin kalanı (Kârlılık orta paketi, ücretsiz katmanlar, yıllıkta 2 ay hediye), başvuru önerileri (Aikido, Porter, CircleCI, Auth0, Notion, Framer: ortaklık olmadan partner alanına eklenmez), 76 "Yakında" ürünün vitrini, ana sayfa konumlandırması (ERP mi, hazır ürünler mi), admin için Cloudflare Access/IP kısıtı, diğer dillerde yasal metin, veri sorumlusunun tescilli unvanı ve mesaj saklama süresi.
 - Ölçüm canlı (6 Ara 2026): GTM-NJPZZRWM + GA4 G-VRRX15WM7G, PostHog EU (onaydan sonra), Search Console ve Bing site haritası gönderildi (`docs/OLCUM.md`). Meta Pixel / Google Ads etiketleri yok; KVKK aydınlatma metni ve iade/iptal sayfaları yok (reklam onayı için gerekli).
@@ -59,7 +60,7 @@ ERP odaklı sade site; 5 dil (tr/en/ru/uz/tk). Brain projesi: `agotasoft-web` (b
 - `web/agotasoft-website-final/data/` ve `.claude/`, `web/.claude/` yerel, commit dışı.
 
 ## Sıradaki ilk adım
-Sizde kalan 3 adım (Purge yeni yayından sonra da gerekli): `sofax/` klasörünü kaldır, Cloudflare Purge Everything, admin şifresini değiştir. Sonra Cloudflare Cache Rule + canlıda Lighthouse; fiyat sayfası ve ana sayfa konumlandırması kararları.
+Sonraki: Ahmet admin şifresini panelden değiştirir, şirket bilgilerini verir (KVKK metni). Sonra Cloudflare Cache Rule + canlıda Lighthouse; fiyat sayfası ve ana sayfa konumlandırması kararları.
 
 ## Denenip işe yaramayanlar
 - phpMyAdmin Import düğmesi bazen göndermiyor: dosyayı seç, `fi.files[0].text()` ile `index.php?route=/import` AJAX'ına POST et. SQL'i AJAX ile `sql_query` parametresiyle de çalıştırmak mümkün (`CommonParams.get('token')`); phpMyAdmin sonuç tablolarını 25 satırla sınırlar, sorguya `LIMIT` ekle.

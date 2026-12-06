@@ -8,7 +8,7 @@ export const DEMO_FORM = {
 		subject: "İlgilendiğiniz Çözüm", choose: "Seçiniz", all: "Tüm Çözümler", other: "Diğer",
 		employees: "Çalışan Sayısı", people: "kişi", message: "Mesajınız",
 		messagePh: "Projeniz, ihtiyaçlarınız veya sorularınız hakkında detaylar...",
-		privacyLink: "Gizlilik Politikası", privacyRest: "'nı okudum ve kabul ediyorum.",
+		privacyLink: "KVKK Aydınlatma Metni", privacyHref: "/kvkk", privacyRest: "'ni okudum.",
 		newsletter: "AgotaSoft'tan güncellemeler ve özel teklifler almak istiyorum.",
 		submit: "Gönder", sending: "Gönderiliyor...", package: "Paket",
 		ok: "Talebiniz alındı. En kısa sürede sizinle iletişime geçeceğiz.",
